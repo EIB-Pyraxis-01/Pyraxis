@@ -514,8 +514,10 @@
 	else
 		STOP_PROCESSING(SSbellies, src)
 	if(owner)
+	/* PY EDIT - NO NIF
 		if(owner.soulgem?.linked_belly == src)
 			owner.soulgem.update_linked_belly(null)
+	*/
 		owner.vore_organs?.Remove(src)
 		owner = null
 	for(var/mob/observer/G in src)
