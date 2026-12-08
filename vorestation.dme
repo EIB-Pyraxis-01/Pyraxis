@@ -5161,6 +5161,7 @@
 #include "modular_pyraxis\code\modules\planet\weather\blizzard.dm"
 #include "modular_pyraxis\code\modules\planet\weather\clear.dm"
 #include "modular_pyraxis\code\modules\planet\weather\downpour.dm"
+#include "modular_pyraxis\code\modules\planet\weather\fog.dm"
 #include "modular_pyraxis\code\modules\planet\weather\hail.dm"
 #include "modular_pyraxis\code\modules\planet\weather\light_snow.dm"
 #include "modular_pyraxis\code\modules\planet\weather\overcast.dm"
