@@ -12,7 +12,7 @@
 		freezer.forceMove(get_turf(src))
 	qdel(src)
 
-/obj/structure/closet/secure_closet/freezer/proc/make_alive()
+/obj/structure/closet/secure_closet/freezer/proc/makeAlive()
 	var/mob/living/simple_mob/fridge/alive_fridge = new(get_turf(src))
 	forceMove(alive_fridge)
 	return
