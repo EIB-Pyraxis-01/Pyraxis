@@ -1,5 +1,5 @@
 /datum/looping_sound/weather/rainrumble
-	mid_sounds = 'sound/effects/weather/downpour/rainrumble.ogg'
+	mid_sounds = 'modular_pyraxis/sound/effects/weather/downpour/rainrumble.ogg'
 	mid_length = 35 SECONDS
 
 /datum/looping_sound/weather/rainrumble/indoors

@@ -1,3 +1,19 @@
+/datum/weather/pyraxis/downpourwarning
+	name = "early extreme monsoon"
+	light_modifier = 0.4
+	timer_low_bound = 1
+	timer_high_bound = 2
+
+	transition_chances = list(
+		WEATHER_DOWNPOUR = 100
+	)
+	observed_message = "It looks like a very bad storm is about to approach."
+	transition_messages = list(
+		span_danger("Inky black clouds cover the sky in a eerie rumble, get to cover!")
+	)
+	outdoor_sounds_type = /datum/looping_sound/weather/rainrumble
+	indoor_sounds_type = /datum/looping_sound/weather/rainrumble/indoors
+
 /datum/weather/pyraxis/downpour
 	name = "extreme monsoon"
 	icon_state = "downpour"
