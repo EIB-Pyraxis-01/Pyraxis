@@ -62,7 +62,7 @@
 	unit_test_z_levels = list(
 		Z_LEVEL_PYRAXIS_UNDERGROUND,
 		Z_LEVEL_PYRAXIS_FLOOR,
-		Z_LEVLE_PYRAXIS_UPPER
+		Z_LEVEL_PYRAXIS_UPPER
 	)
 
 	lateload_z_levels = list(

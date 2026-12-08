@@ -5,7 +5,7 @@
 /* FOR LIVE SERVER   */
 /*********************/
 
-#define USE_MAP_GROUNDBASE
+//#define USE_MAP_GROUNDBASE
 #define USE_MAP_PYRAXIS
 
 // Debug
