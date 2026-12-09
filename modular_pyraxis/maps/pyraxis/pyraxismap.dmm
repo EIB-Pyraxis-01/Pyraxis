@@ -5430,6 +5430,17 @@
 /obj/machinery/door/airlock,
 /turf/simulated/floor/tiled/white,
 /area/space)
+"nW" = (
+/obj/machinery/power/apc{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24
+	},
+/obj/structure/cable/green{
+	icon_state = "0-9"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "nX" = (
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Engineering"
@@ -7473,6 +7484,9 @@
 /obj/machinery/door/airlock{
 	name = "Showers"
 	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/space)
 "tf" = (
@@ -7496,6 +7510,9 @@
 /obj/machinery/door/airlock/glass_command{
 	name = "Bridge Operations"
 	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "tj" = (
@@ -7513,6 +7530,9 @@
 "tl" = (
 /obj/machinery/door/airlock/glass_command{
 	name = "Bridge Operations"
+	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled/steel,
 /area/space)
@@ -7996,6 +8016,9 @@
 /area/space)
 "uu" = (
 /obj/item/radio/beacon,
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "uv" = (
@@ -8770,6 +8793,9 @@
 	name = "Colony Director's Quarters";
 	req_one_access = list(19,20,40)
 	},
+/obj/structure/cable/green{
+	icon_state = "1-10"
+	},
 /turf/simulated/floor/wood,
 /area/space)
 "wu" = (
@@ -8778,6 +8804,9 @@
 	},
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -8788,6 +8817,9 @@
 	name = "Captain's Desk";
 	dir = 4
 	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/wood,
 /area/space)
 "ww" = (
@@ -8795,6 +8827,14 @@
 	dir = 10
 	},
 /obj/structure/table/hardwoodtable,
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/machinery/power/apc{
+	dir = 8;
+	name = "west bump";
+	pixel_x = -24
+	},
 /turf/simulated/floor/carpet,
 /area/space)
 "wx" = (
@@ -11073,6 +11113,29 @@
 /obj/structure/table/glass,
 /turf/simulated/floor/tiled/white,
 /area/space)
+"BW" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-9"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-10"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"BX" = (
+/obj/structure/cable/green{
+	icon_state = "0-6"
+	},
+/obj/machinery/power/apc{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "BY" = (
 /obj/structure/cable{
 	icon_state = "1-10"
@@ -11172,6 +11235,16 @@
 	pixel_y = 6
 	},
 /turf/simulated/floor/tiled,
+/area/space)
+"Ci" = (
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/effect/wingrille_spawn/reinforced_phoron,
+/turf/simulated/floor,
 /area/space)
 "Cj" = (
 /obj/structure/cable/yellow{
@@ -12020,6 +12093,16 @@
 /obj/item/tape_roll,
 /obj/item/material/knife/butch,
 /turf/simulated/floor/grass,
+/area/space)
+"Ep" = (
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/obj/structure/cable/green{
+	icon_state = "0-1"
+	},
+/obj/effect/wingrille_spawn/reinforced_phoron,
+/turf/simulated/floor,
 /area/space)
 "Eq" = (
 /obj/effect/wingrille_spawn,
@@ -19216,17 +19299,319 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"Vz" = (
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
+/obj/effect/wingrille_spawn/reinforced_phoron,
+/turf/simulated/floor,
+/area/space)
 "VA" = (
 /obj/effect/overlay/snow/floor,
 /turf/simulated/floor,
+/area/space)
+"VB" = (
+/obj/structure/cable/green{
+	icon_state = "0-1"
+	},
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/obj/effect/wingrille_spawn/reinforced_phoron,
+/turf/simulated/floor,
+/area/space)
+"VC" = (
+/obj/structure/cable/green{
+	icon_state = "0-1"
+	},
+/obj/machinery/power/apc{
+	name = "south bump";
+	pixel_y = -24
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/space)
+"VD" = (
+/obj/structure/cable/green{
+	icon_state = "0-1"
+	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/effect/wingrille_spawn/reinforced_phoron,
+/turf/simulated/floor,
+/area/space)
+"VE" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/space)
+"VF" = (
+/obj/structure/cable/green{
+	icon_state = "0-8"
+	},
+/obj/structure/cable/green{
+	icon_state = "2-8"
+	},
+/obj/effect/wingrille_spawn/reinforced_phoron,
+/turf/simulated/floor,
+/area/space)
+"VG" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/space)
+"VH" = (
+/obj/structure/cable/green{
+	icon_state = "0-8"
+	},
+/obj/machinery/power/apc{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/space)
+"VI" = (
+/obj/structure/cable/green{
+	icon_state = "6-9"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/space)
+"VJ" = (
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-9"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"VK" = (
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"VL" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/obj/structure/cable/green{
+	icon_state = "5-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/space)
+"VM" = (
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/machinery/power/apc{
+	dir = 8;
+	name = "west bump";
+	pixel_x = -24
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/space)
+"VN" = (
+/obj/machinery/door/airlock{
+	name = "Toilet"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"VO" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"VP" = (
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"VQ" = (
+/obj/effect/floor_decal/spline/fancy/wood/corner{
+	dir = 8
+	},
+/obj/effect/floor_decal/spline/fancy/wood/corner,
+/obj/structure/cable/green{
+	icon_state = "2-5"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VR" = (
+/obj/effect/floor_decal/spline/fancy/wood/corner,
+/obj/structure/cable/green{
+	icon_state = "5-10"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VS" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "0-10"
+	},
+/obj/machinery/power/apc{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VT" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	icon_state = "4-9"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VU" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	icon_state = "5-8"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VV" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "6-9"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VW" = (
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/machinery/power/apc{
+	dir = 8;
+	name = "west bump";
+	pixel_x = -24
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"VX" = (
+/obj/effect/floor_decal/spline/fancy/wood/corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/spline/fancy/wood/corner{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VY" = (
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"VZ" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"Wa" = (
+/obj/structure/cable/green{
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/carpet,
 /area/space)
 "Wb" = (
 /obj/machinery/sleep_console,
 /turf/simulated/floor/tiled/techmaint,
 /area/space)
+"Wc" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"Wd" = (
+/obj/machinery/door/airlock/glass_command{
+	name = "Bridge"
+	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"We" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/obj/machinery/power/apc{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"Wf" = (
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "Wg" = (
 /obj/structure/window/basic/full,
 /turf/simulated/floor,
+/area/space)
+"Wh" = (
+/obj/structure/window/maintenance_panel{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"Wi" = (
+/obj/machinery/door/airlock/glass_command{
+	name = "Bridge"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "Wk" = (
 /obj/machinery/vending/coffee{
@@ -255481,10 +255866,10 @@ PW
 PW
 dz
 nr
-PW
+BX
 Ob
-PW
-PW
+Pb
+Pi
 PW
 PW
 PW
@@ -255784,10 +256169,10 @@ PW
 dA
 nr
 PW
-Ob
+BW
 PW
 gn
-PW
+nW
 PW
 PW
 QZ
@@ -260306,10 +260691,10 @@ Lr
 Lr
 Lp
 nr
-PW
-PW
-PW
-gn
+ah
+ir
+ah
+nr
 CJ
 PW
 SJ
@@ -260551,9 +260936,9 @@ nr
 aK
 aK
 aK
+VM
 aK
 aK
-aK
 nr
 nr
 nr
@@ -260598,7 +260983,6 @@ Lt
 Lt
 Lt
 Lt
-nr
 nr
 nr
 nr
@@ -260610,7 +260994,8 @@ nr
 nr
 nr
 PW
-nr
+PW
+PW
 nr
 nr
 nr
@@ -260853,7 +261238,7 @@ nr
 aZ
 aZ
 aK
-aK
+fP
 aK
 aK
 nr
@@ -260909,11 +261294,11 @@ Lt
 Lt
 Lt
 Lt
-Lt
-Lt
-Lt
-Lt
-Lt
+nr
+PW
+PW
+PW
+nr
 Lt
 Lt
 Lt
@@ -261155,7 +261540,7 @@ nr
 nr
 nr
 nr
-bf
+VN
 nr
 nr
 nr
@@ -261211,11 +261596,11 @@ Lt
 Lt
 Lt
 Lt
-Lt
-Lt
-Lt
-Lt
-Lt
+nr
+ah
+iq
+ah
+nr
 Lt
 Lt
 Lt
@@ -261457,7 +261842,7 @@ nr
 ct
 ct
 ct
-ct
+NI
 ct
 tg
 nr
@@ -261759,7 +262144,7 @@ aH
 ct
 ct
 ct
-ct
+NI
 ct
 th
 nr
@@ -262061,7 +262446,7 @@ nr
 oV
 ct
 ct
-ct
+VO
 ct
 ct
 nr
@@ -262364,12 +262749,12 @@ nr
 nr
 nr
 ct
-ct
-ct
+VJ
+LT
 te
-gu
-gu
-gu
+VE
+VE
+VC
 nr
 Lt
 Lt
@@ -262666,7 +263051,7 @@ PW
 PW
 ah
 ct
-ct
+NI
 ct
 nr
 tb
@@ -262968,7 +263353,7 @@ PW
 PW
 ig
 ct
-ct
+NI
 ct
 nr
 tc
@@ -263270,7 +263655,7 @@ PW
 PW
 ah
 ct
-ct
+NI
 aV
 nr
 td
@@ -263572,7 +263957,7 @@ nr
 nr
 nr
 ct
-ct
+NI
 aV
 nr
 nr
@@ -263869,12 +264254,12 @@ PW
 PW
 PW
 nr
-TJ
-TJ
-yP
+Lu
+Lr
+VP
 LV
 LT
-ct
+VK
 ah
 nr
 jA
@@ -264478,7 +264863,7 @@ nr
 nr
 nr
 if
-aO
+VL
 aO
 aO
 aO
@@ -264779,9 +265164,9 @@ rc
 eq
 nr
 jK
+TK
 aO
-aO
-aO
+VI
 aO
 aO
 jv
@@ -265078,13 +265463,13 @@ hu
 gY
 gY
 gY
-rI
+VQ
 tl
+TO
 aO
 aO
 aO
-aO
-aO
+MO
 jB
 jw
 aO
@@ -265379,19 +265764,19 @@ hB
 hv
 ho
 gY
-rd
+VR
 oC
 nr
 tj
 aO
 aO
 aO
-aO
+Pq
 jC
 jx
 aO
 aO
-ah
+Ci
 Lt
 Lt
 Lt
@@ -265680,7 +266065,7 @@ hC
 ky
 hw
 hp
-ky
+VS
 jO
 nr
 nr
@@ -265688,12 +266073,12 @@ nr
 jM
 jI
 aO
-aO
+Pq
 dg
 jy
 aO
 sI
-ah
+Ci
 Lt
 Lt
 Lt
@@ -265990,12 +266375,12 @@ nr
 nr
 jJ
 jG
-aO
+VG
 ju
 aO
 aO
 sI
-ah
+Ci
 Lt
 Lt
 Lt
@@ -266292,12 +266677,12 @@ TJ
 nr
 nr
 jH
-aO
-aO
+VH
+MO
 sI
 sI
-ah
-ah
+Vz
+Ep
 Lt
 Lt
 Lt
@@ -266595,10 +266980,10 @@ nr
 nr
 nr
 nr
-ah
-ah
-ah
-ah
+VF
+VD
+VD
+VB
 Lt
 Lt
 Lt
@@ -351152,7 +351537,7 @@ ct
 ct
 ah
 ct
-ct
+VW
 ct
 ct
 nr
@@ -351447,14 +351832,14 @@ PW
 PW
 ig
 ct
-ct
-ct
-ct
-ct
-ct
-ig
-ct
-ct
+OG
+LT
+LT
+Wf
+LT
+Wd
+LT
+VK
 ct
 ct
 ah
@@ -351749,14 +352134,14 @@ PW
 PW
 ah
 ct
+NI
 ct
 ct
-ct
-ct
+NI
 ct
 ah
 ct
-ct
+NI
 ct
 ct
 ah
@@ -352051,14 +352436,14 @@ PW
 PW
 nr
 nr
-ig
+Wi
 nr
 nr
-nr
+Wh
 nr
 nr
 ct
-ct
+NI
 ct
 QS
 ah
@@ -352353,14 +352738,14 @@ PW
 PW
 nr
 xm
-PW
+Ob
 wZ
 nr
-TJ
+yL
 TJ
 nr
 ct
-ct
+NI
 ct
 QS
 nr
@@ -352655,10 +353040,10 @@ PW
 PW
 nr
 oe
-PW
+Ob
 xa
 nr
-TJ
+yL
 nr
 nr
 ah
@@ -352960,11 +353345,11 @@ xn
 uu
 PW
 nr
-TJ
+yL
 nr
 wG
 PC
-pp
+VX
 PC
 eh
 pW
@@ -353259,14 +353644,14 @@ PW
 PW
 nr
 xo
-PW
-PW
+UC
+Uy
 nr
-TJ
+yL
 nr
 wH
 gY
-gY
+om
 px
 wi
 wf
@@ -353564,11 +353949,11 @@ xp
 PW
 PW
 nr
-TJ
+yL
 nr
-nG
-gY
-gY
+We
+Wc
+VY
 wp
 wk
 wg
@@ -353866,7 +354251,7 @@ xr
 PW
 PW
 nr
-TJ
+yL
 nr
 wI
 wA
@@ -354168,11 +354553,11 @@ xt
 xe
 xb
 nr
-TJ
+yL
 nr
 wJ
 gY
-gY
+om
 ws
 wn
 ph
@@ -354470,11 +354855,11 @@ ct
 ct
 ct
 nr
-jU
+LX
 nr
 wM
 gY
-gY
+VZ
 pC
 pg
 oU
@@ -354777,7 +355162,7 @@ nr
 wN
 ky
 ky
-ky
+VV
 rm
 rc
 eh
@@ -355080,7 +355465,7 @@ nr
 wC
 nr
 nr
-nG
+VT
 gY
 tZ
 tS
@@ -355382,7 +355767,7 @@ wO
 wD
 ww
 nr
-nG
+VU
 tZ
 Pz
 Pw
@@ -355682,7 +356067,7 @@ qD
 nr
 wQ
 eN
-eN
+Wa
 wt
 wo
 ue
