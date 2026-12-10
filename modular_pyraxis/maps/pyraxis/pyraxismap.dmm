@@ -324,6 +324,13 @@
 	},
 /turf/simulated/open,
 /area/space)
+"aW" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = eng_engine_west
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "aX" = (
 /obj/structure/urinal{
 	pixel_y = 32
@@ -350,6 +357,13 @@
 	},
 /obj/structure/window/reinforced/tinted,
 /turf/simulated/floor/tiled/kafel_full,
+/area/space)
+"ba" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = eng_engine_east
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "bb" = (
 /obj/structure/table/standard{
@@ -586,6 +600,13 @@
 "bM" = (
 /obj/structure/closet/crate/freezer,
 /turf/simulated/floor/tiled/freezer/cold,
+/area/space)
+"bN" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = eng_aux_entrance
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "bO" = (
 /obj/structure/sink/kitchen{
@@ -6350,6 +6371,14 @@
 /obj/structure/table/oak,
 /turf/simulated/floor/carpet/sblucarpet,
 /area/space)
+"qe" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = eng_main_entrance
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
+/area/space)
 "qf" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 4
@@ -6991,6 +7020,15 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood,
+/area/space)
+"rO" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
+	id_tag = sec_main_entrance_right
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
 /area/space)
 "rP" = (
 /obj/effect/floor_decal/carpet{
@@ -8336,6 +8374,13 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
+/area/space)
+"va" = (
+/obj/machinery/alarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "vb" = (
 /obj/machinery/vending/tool,
@@ -10402,6 +10447,11 @@
 	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/space)
+"zH" = (
+/obj/machinery/door/airlock/glass_external,
+/obj/effect/map_helper/airlock/door/int_door,
+/turf/simulated/floor/tiled/techmaint,
+/area/space)
 "zI" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -10910,6 +10960,7 @@
 /area/space)
 "AV" = (
 /obj/machinery/door/airlock/glass_external,
+/obj/effect/map_helper/airlock/door/ext_door,
 /turf/simulated/floor/tiled/techmaint,
 /area/space)
 "AW" = (
@@ -11387,6 +11438,14 @@
 	},
 /turf/simulated/floor,
 /area/space)
+"Cp" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = sec_main_entrance_left
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
+/area/space)
 "Cq" = (
 /obj/structure/cable/yellow{
 	icon_state = "6-9"
@@ -11413,6 +11472,12 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor,
+/area/space)
+"Cu" = (
+/obj/vehicle/train/rover/engine{
+	paint_color = "#FFFFFF"
+	},
+/turf/simulated/floor/outdoors/road,
 /area/space)
 "Cv" = (
 /obj/structure/cable/yellow{
@@ -12902,6 +12967,15 @@
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow,
 /turf/simulated/floor/plating,
 /area/space)
+"Gi" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
+	id_tag = civ_main_entrance_right
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
+/area/space)
 "Gj" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 9
@@ -12963,6 +13037,14 @@
 	dir = 4
 	},
 /turf/simulated/floor/wood,
+/area/space)
+"Gr" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
+	id_tag = civ_airlock_east
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "Gs" = (
 /obj/machinery/atmospherics/omni/atmos_filter{
@@ -14490,6 +14572,14 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"Jp" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
+	id_tag = cargo_airlock_east
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "Jq" = (
 /obj/machinery/computer/secure_data{
 	dir = 1;
@@ -14823,6 +14913,14 @@
 /obj/fiftyspawner/tritium,
 /obj/fiftyspawner/tritium,
 /turf/simulated/floor/tiled/techfloor,
+/area/space)
+"Kg" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = civ_main_entrance_left
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
 /area/space)
 "Kh" = (
 /obj/machinery/power/grounding_rod,
@@ -15889,9 +15987,25 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
+"Nq" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 8;
+	id_tag = cargo_airlock_north_right;
+	pixel_x = 26
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "Nr" = (
 /obj/structure/closet/secure_closet/personal/cabinet,
 /turf/simulated/floor/wood,
+/area/space)
+"Ns" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 4;
+	id_tag = cargo_airlock_north_left;
+	pixel_x = -26
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "Nt" = (
 /obj/effect/floor_decal/industrial/warning,
@@ -16776,6 +16890,14 @@
 	dir = 8
 	},
 /turf/simulated/floor/glass/reinforced,
+/area/space)
+"Px" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
+	id_tag = civ_airlock_north
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "Py" = (
 /obj/effect/floor_decal/spline/plain/corner,
@@ -207528,7 +207650,7 @@ Ms
 Mk
 Mk
 Mx
-Mp
+Cu
 Mk
 Ms
 Mk
@@ -211464,11 +211586,11 @@ Lt
 Lt
 nr
 nr
-Vm
-Vm
+ij
+ij
 nr
-Vm
-Vm
+ij
+ij
 nr
 nr
 Lt
@@ -212067,13 +212189,13 @@ nr
 nr
 nr
 nr
-PW
+Cp
 PW
 PW
 nr
 PW
 PW
-PW
+rO
 nr
 nr
 nr
@@ -212370,11 +212492,11 @@ Zd
 Zd
 nr
 nr
-Vm
-Vm
+is
+is
 nr
-Vm
-Vm
+is
+is
 nr
 nr
 Zd
@@ -214187,7 +214309,7 @@ BQ
 xN
 sh
 ct
-ct
+va
 nr
 Zd
 Zd
@@ -218381,7 +218503,7 @@ WX
 WX
 WX
 ca
-PW
+Nq
 PW
 PW
 ca
@@ -219891,7 +220013,7 @@ WX
 WX
 WX
 ca
-PW
+Ns
 PW
 PW
 ca
@@ -223548,7 +223670,7 @@ nr
 AJ
 NI
 ct
-AV
+zH
 fK
 fK
 AV
@@ -224144,9 +224266,9 @@ ah
 nr
 nr
 nr
-Vm
+is
 ah
-Vm
+is
 nr
 nr
 nr
@@ -225634,7 +225756,7 @@ PW
 da
 nr
 nr
-Tg
+ir
 nr
 nr
 Lt
@@ -226239,7 +226361,7 @@ UV
 nr
 PW
 PW
-PW
+Jp
 nr
 Lt
 Lt
@@ -226540,7 +226662,7 @@ Lt
 Lt
 nr
 nr
-Tg
+iq
 nr
 nr
 Lt
@@ -250176,7 +250298,7 @@ nr
 nr
 nr
 nr
-PW
+qe
 PW
 PW
 ah
@@ -250697,7 +250819,7 @@ Lt
 Lt
 Lt
 nr
-PW
+Kg
 PW
 nr
 gG
@@ -250707,7 +250829,7 @@ gG
 gG
 nr
 PW
-PW
+Gi
 nr
 Lt
 Lt
@@ -255026,7 +255148,7 @@ Ck
 Ob
 BS
 nr
-PW
+aW
 BS
 nr
 SC
@@ -258650,7 +258772,7 @@ PW
 Ob
 PW
 nr
-PW
+ba
 PW
 nr
 Lt
@@ -262565,7 +262687,7 @@ nr
 nr
 nr
 nr
-PW
+bN
 PW
 PW
 nr
@@ -264873,7 +264995,7 @@ WX
 nr
 PW
 PW
-PW
+Px
 nr
 PW
 Pb
@@ -268823,7 +268945,7 @@ nr
 nr
 PW
 PW
-PW
+Gr
 nr
 nr
 nr
