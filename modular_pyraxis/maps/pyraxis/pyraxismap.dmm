@@ -1,78 +1,94 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "aaa" = (
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "32-2"
+	},
+/obj/structure/disposalpipe/up,
+/turf/simulated/floor/plating,
+/area/space)
+"aab" = (
+/obj/structure/lattice,
+/obj/structure/cable/green{
+	icon_state = "32-8"
+	},
+/obj/structure/disposalpipe/down{
+	dir = 8
+	},
+/turf/simulated/open,
+/area/space)
+"aac" = (
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"aad" = (
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "32-2"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"aae" = (
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled,
+/area/space)
+"aaf" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled,
+/area/space)
+"aag" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/sortjunction{
+	dir = 1;
+	sortType = "HoP Office";
+	name = "HoP Office"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"aah" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
 	id_tag = eng_engine_west
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aab" = (
+"aai" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
 	id_tag = eng_engine_east
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aac" = (
+"aaj" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
 	id_tag = eng_aux_entrance
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aad" = (
+"aak" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
 	id_tag = eng_main_entrance
-	},
-/obj/structure/table/rack,
-/turf/simulated/floor/tiled,
-/area/space)
-"aae" = (
-/obj/machinery/door/airlock/glass_external,
-/obj/effect/map_helper/airlock/door/ext_door,
-/turf/simulated/floor/tiled/techmaint,
-/area/space)
-"aaf" = (
-/obj/machinery/embedded_controller/radio/airlock/access_controller{
-	dir = 1;
-	pixel_y = -26;
-	id_tag = sec_main_entrance_right
-	},
-/obj/structure/table/rack,
-/turf/simulated/floor/tiled,
-/area/space)
-"aag" = (
-/obj/machinery/alarm{
-	dir = 1;
-	pixel_y = -26
-	},
-/turf/simulated/floor/tiled/dark,
-/area/space)
-"aah" = (
-/obj/machinery/door/airlock/glass_external,
-/obj/effect/map_helper/airlock/door/int_door,
-/turf/simulated/floor/tiled/techmaint,
-/area/space)
-"aai" = (
-/obj/machinery/embedded_controller/radio/airlock/access_controller{
-	pixel_y = 26;
-	id_tag = sec_main_entrance_left
-	},
-/obj/structure/table/rack,
-/turf/simulated/floor/tiled,
-/area/space)
-"aaj" = (
-/obj/vehicle/train/rover/engine{
-	paint_color = "#FFFFFF"
-	},
-/turf/simulated/floor/outdoors/road,
-/area/space)
-"aak" = (
-/obj/machinery/embedded_controller/radio/airlock/access_controller{
-	dir = 1;
-	pixel_y = -26;
-	id_tag = civ_main_entrance_right
 	},
 /obj/structure/table/rack,
 /turf/simulated/floor/tiled,
@@ -81,11 +97,55 @@
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
+	id_tag = sec_main_entrance_right
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
+/area/space)
+"aam" = (
+/obj/machinery/alarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"aan" = (
+/obj/machinery/door/airlock/glass_external,
+/obj/effect/map_helper/airlock/door/int_door,
+/turf/simulated/floor/tiled/techmaint,
+/area/space)
+"aao" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	pixel_y = 26;
+	id_tag = sec_main_entrance_left
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
+/area/space)
+"aap" = (
+/obj/vehicle/train/rover/engine{
+	paint_color = "#FFFFFF"
+	},
+/turf/simulated/floor/outdoors/road,
+/area/space)
+"aaq" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
+	id_tag = civ_main_entrance_right
+	},
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled,
+/area/space)
+"aar" = (
+/obj/machinery/embedded_controller/radio/airlock/access_controller{
+	dir = 1;
+	pixel_y = -26;
 	id_tag = civ_airlock_east
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aam" = (
+"aas" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
@@ -93,7 +153,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aan" = (
+"aat" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
 	id_tag = civ_main_entrance_left
@@ -101,7 +161,7 @@
 /obj/structure/table/rack,
 /turf/simulated/floor/tiled,
 /area/space)
-"aao" = (
+"aau" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 8;
 	id_tag = cargo_airlock_north_right;
@@ -109,7 +169,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aap" = (
+"aav" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 4;
 	id_tag = cargo_airlock_north_left;
@@ -117,7 +177,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aaq" = (
+"aaw" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
@@ -1029,6 +1089,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-5"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/space)
 "aZr" = (
@@ -18782,6 +18843,9 @@
 /obj/machinery/door/airlock/maintenance/command{
 	name = "Command SMES"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/space)
 "tNy" = (
@@ -19342,6 +19406,11 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
+/area/space)
+"uwT" = (
+/obj/machinery/door/airlock/glass_external,
+/obj/effect/map_helper/airlock/door/ext_door,
+/turf/simulated/floor/tiled/techmaint,
 /area/space)
 "uxy" = (
 /obj/structure/closet/athletic_mixed,
@@ -22118,6 +22187,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-10"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/space)
 "xwr" = (
@@ -22321,6 +22391,10 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "1-4"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/plating,
 /area/space)
@@ -177003,7 +177077,7 @@ pZa
 qzj
 dFF
 qzj
-hep
+aaa
 aqt
 mwK
 nJi
@@ -209002,7 +209076,7 @@ ogW
 sqY
 sqY
 dOR
-aaj
+aap
 vTL
 ogW
 sqY
@@ -213541,13 +213615,13 @@ dFF
 dFF
 dFF
 dFF
-aai
+aao
 qra
 qra
 dFF
 qra
 qra
-aaf
+aal
 dFF
 dFF
 dFF
@@ -215661,7 +215735,7 @@ car
 mBf
 nVd
 wiP
-aag
+aam
 dFF
 mCR
 mCR
@@ -219855,7 +219929,7 @@ eEZ
 eEZ
 eEZ
 wGK
-aao
+aau
 qra
 qra
 wGK
@@ -221365,7 +221439,7 @@ eEZ
 eEZ
 eEZ
 wGK
-aap
+aav
 qra
 qra
 wGK
@@ -225022,10 +225096,10 @@ dFF
 tIn
 bLO
 wiP
-aah
+aan
 snO
 snO
-aae
+uwT
 eEZ
 eEZ
 eEZ
@@ -227713,7 +227787,7 @@ oWx
 dFF
 qra
 qra
-aam
+aas
 dFF
 pFO
 pFO
@@ -251650,7 +251724,7 @@ dFF
 dFF
 dFF
 dFF
-aad
+aak
 qra
 qra
 lUh
@@ -252171,7 +252245,7 @@ pFO
 pFO
 pFO
 dFF
-aan
+aat
 qra
 dFF
 qAv
@@ -252181,7 +252255,7 @@ qAv
 qAv
 dFF
 qra
-aak
+aaq
 dFF
 pFO
 pFO
@@ -256500,7 +256574,7 @@ nMy
 wDW
 nIh
 dFF
-aaa
+aah
 nIh
 dFF
 tRv
@@ -260124,7 +260198,7 @@ qra
 wDW
 qra
 dFF
-aab
+aai
 qra
 dFF
 pFO
@@ -264039,7 +264113,7 @@ dFF
 dFF
 dFF
 dFF
-aac
+aaj
 qra
 qra
 dFF
@@ -266347,7 +266421,7 @@ eEZ
 dFF
 qra
 qra
-aaq
+aaw
 dFF
 qra
 uNa
@@ -266374,27 +266448,27 @@ qAv
 rFc
 qra
 qra
-qra
+ioW
 aZj
-iZY
+aaf
 xvA
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-oEA
-qra
-qra
-qra
-qra
-qra
-qra
+aaf
+aaf
+aaf
+aaf
+aaf
+aaf
+aag
+aaf
+aaf
+aaf
+aae
+ioW
+ioW
+ioW
+ioW
+ioW
+aac
 qra
 qra
 ikF
@@ -266696,7 +266770,7 @@ qra
 qra
 qra
 qra
-qra
+qTP
 qra
 qra
 lUh
@@ -267300,8 +267374,8 @@ qra
 qra
 qra
 dFF
-hep
-cdH
+aad
+aqt
 xFk
 iOK
 fvT
@@ -267604,7 +267678,7 @@ lUh
 dFF
 dFF
 dFF
-nfG
+aab
 dFF
 lUh
 rFk
@@ -270297,7 +270371,7 @@ dFF
 dFF
 qra
 qra
-aal
+aar
 dFF
 dFF
 dFF
