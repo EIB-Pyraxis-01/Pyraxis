@@ -28,3 +28,8 @@
 2026-12-09:
   TheCaramelion:
   - rscadd: Adds Pyraxis weather
+2026-12-10:
+  Kashargul:
+  - bugfix: some sunlight issues on TurfChange
+  ReoDaProtovali:
+  - qol: removes case insensitivity on emote input
