@@ -11,6 +11,9 @@
 
 	zlevel_datum_type = /datum/map_z_level/pyraxis
 
+	lobby_screens = list('html/lobby/logo1.png')
+	id_hud_icons = 'icons/mob/hud_jobs_vr.dmi'
+
 	station_name = "EIB Pyraxis 01"
 	station_short = "Pyraxis 01"
 	dock_name = "Pyraxis"
@@ -102,7 +105,7 @@
 	. += "Though Pyraxis seems like a peaceful colony, there seems to be something off about it."
 	return jointext(., "<br>")
 
-/datum/skybox_settings/cetus
+/datum/skybox_settings/pyraxis
 	icon_state = "dyable"
 
 /datum/map_template/pyraxis_lateload
