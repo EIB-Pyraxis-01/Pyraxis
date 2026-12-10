@@ -1,4 +1,69 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aaa" = (
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "32-2"
+	},
+/obj/structure/disposalpipe/up,
+/turf/simulated/floor/plating,
+/area/space)
+"aab" = (
+/obj/structure/lattice,
+/obj/structure/cable/green{
+	icon_state = "32-8"
+	},
+/obj/structure/disposalpipe/down{
+	dir = 8
+	},
+/turf/simulated/open,
+/area/space)
+"aac" = (
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"aad" = (
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "32-2"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"aae" = (
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled,
+/area/space)
+"aaf" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled,
+/area/space)
+"aag" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/sortjunction{
+	dir = 1;
+	sortType = "HoP Office";
+	name = "HoP Office"
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "aaG" = (
 /obj/machinery/seed_storage/garden{
 	dir = 1
@@ -903,6 +968,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-5"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/space)
 "aZr" = (
@@ -18656,6 +18722,9 @@
 /obj/machinery/door/airlock/maintenance/command{
 	name = "Command SMES"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/space)
 "tNy" = (
@@ -21996,6 +22065,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-10"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/space)
 "xwr" = (
@@ -22199,6 +22269,10 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "1-4"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/plating,
 /area/space)
@@ -176881,7 +176955,7 @@ pZa
 qzj
 dFF
 qzj
-hep
+aaa
 aqt
 mwK
 nJi
@@ -266252,27 +266326,27 @@ qAv
 rFc
 qra
 qra
-qra
+ioW
 aZj
-iZY
+aaf
 xvA
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-iZY
-oEA
-qra
-qra
-qra
-qra
-qra
-qra
+aaf
+aaf
+aaf
+aaf
+aaf
+aaf
+aag
+aaf
+aaf
+aaf
+aae
+ioW
+ioW
+ioW
+ioW
+ioW
+aac
 qra
 qra
 ikF
@@ -266574,7 +266648,7 @@ qra
 qra
 qra
 qra
-qra
+qTP
 qra
 qra
 lUh
@@ -267178,8 +267252,8 @@ qra
 qra
 qra
 dFF
-hep
-cdH
+aad
+aqt
 xFk
 iOK
 fvT
@@ -267482,7 +267556,7 @@ lUh
 dFF
 dFF
 dFF
-nfG
+aab
 dFF
 lUh
 rFk
