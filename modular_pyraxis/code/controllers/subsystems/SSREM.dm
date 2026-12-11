@@ -178,10 +178,11 @@ SUBSYSTEM_DEF(rem)
 		return FALSE
 
 	var/datum/event/event_holder = new E.event_path
+	var/severity = clamp(floor(mode / 2), EVENT_LEVEL_MUNDANE, EVENT_LEVEL_MAJOR)
 
-	var/datum/event_meta/meta = new
-	meta.severity = floor(mode/2)
+	var/datum/event_meta/meta = new(severity, E.name, E.event_path)
 	new E.event_path(meta)
+
 	last_event = E.type
 
 	if(event_holder.endWhen)
