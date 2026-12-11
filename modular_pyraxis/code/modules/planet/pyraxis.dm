@@ -75,7 +75,7 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
     if(weather_holder && weather_holder.current_weather)
         weather_light_modifier = weather_holder.current_weather.light_modifier
 
-    var/new_brightness = clamp((LERP(low_brightness, high_brightness, interpolate_weight) + season_brightness_mod) * weather_light_modifier, 0, 1)
+    var/new_brightness = (LERP(low_brightness, high_brightness, interpolate_weight) ) * weather_light_modifier
 
     var/new_color = null
     if(weather_holder && weather_holder.current_weather && weather_holder.current_weather.light_color)
