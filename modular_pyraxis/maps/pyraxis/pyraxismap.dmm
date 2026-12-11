@@ -5953,37 +5953,40 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/genetics)
 "api" = (
+/obj/effect/landmark/map_data{
+	height = 3
+	},
+/turf/unsimulated/mineral,
+/area/space)
+"apj" = (
 /turf/simulated/wall/r_wall,
 /area/engineering/break_room)
-"apj" = (
+"apk" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood,
 /area/engineering/break_room)
-"apk" = (
+"apl" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
 /obj/machinery/medical_kiosk,
 /turf/simulated/floor/wood,
 /area/engineering/break_room)
-"apl" = (
+"apm" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 10
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/engineering/break_room)
-"apm" = (
+"apn" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
 /turf/simulated/floor/wood,
 /area/engineering/break_room)
-"apn" = (
+"apo" = (
 /obj/structure/table/oak,
 /turf/simulated/floor/carpet/oracarpet,
-/area/engineering/break_room)
-"apo" = (
-/turf/simulated/floor/wood,
 /area/engineering/break_room)
 "app" = (
 /obj/structure/table/rack,
@@ -5994,68 +5997,71 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "apq" = (
+/turf/simulated/floor/wood,
+/area/engineering/break_room)
+"apr" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
 /turf/simulated/floor/wood,
 /area/engineering/break_room)
-"apr" = (
+"aps" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 9
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/engineering/break_room)
-"aps" = (
+"apt" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
 /area/engineering/break_room)
-"apt" = (
+"apu" = (
 /turf/simulated/wall,
 /area/engineering/break_room)
-"apu" = (
+"apv" = (
 /obj/effect/wingrille_spawn,
 /turf/simulated/floor,
 /area/engineering/break_room)
-"apv" = (
+"apw" = (
 /turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/dummy)
-"apw" = (
+"apx" = (
 /turf/simulated/wall/r_wall,
 /area/engineering/engine_smes)
-"apx" = (
+"apy" = (
 /turf/simulated/floor,
 /area/engineering/engine_smes)
-"apy" = (
+"apz" = (
 /obj/structure/cable/orange{
 	icon_state = "1-4"
 	},
 /turf/simulated/floor,
 /area/engineering/engine_smes)
-"apz" = (
+"apA" = (
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
 /turf/simulated/floor,
 /area/engineering/engine_smes)
-"apA" = (
+"apB" = (
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
 /turf/simulated/floor,
 /area/engineering/engine_smes)
-"apB" = (
+"apC" = (
 /turf/simulated/wall,
 /area/engineering/locker_room)
-"apC" = (
+"apD" = (
 /obj/structure/disposalpipe/segment{
 	icon_state = "pipe-c";
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/engineering/locker_room)
-"apD" = (
+"apE" = (
 /obj/structure/cable/green{
 	icon_state = "0-8"
 	},
@@ -6065,24 +6071,20 @@
 	},
 /turf/simulated/floor/tiled,
 /area/engineering/locker_room)
-"apE" = (
+"apF" = (
 /turf/simulated/floor/tiled,
 /area/engineering/locker_room)
-"apF" = (
+"apG" = (
 /turf/simulated/wall,
 /area/crew_quarters/gym)
-"apG" = (
+"apH" = (
 /obj/effect/wingrille_spawn,
 /turf/simulated/floor/plating,
 /area/crew_quarters/gym)
-"apH" = (
+"apI" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 10
 	},
-/turf/simulated/floor/wood,
-/area/crew_quarters/gym)
-"apI" = (
-/obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
 "apJ" = (
@@ -6090,32 +6092,36 @@
 /turf/simulated/floor,
 /area/space)
 "apK" = (
-/obj/structure/table/glass,
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
 "apL" = (
+/obj/structure/table/glass,
+/obj/effect/floor_decal/spline/fancy/wood,
+/turf/simulated/floor/wood,
+/area/crew_quarters/gym)
+"apM" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apM" = (
+"apN" = (
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apN" = (
+"apO" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apO" = (
+"apP" = (
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apP" = (
+"apQ" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 4
 	},
@@ -6124,25 +6130,25 @@
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apQ" = (
+"apR" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apR" = (
+"apS" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apS" = (
+"apT" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apT" = (
+"apU" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
@@ -6156,21 +6162,18 @@
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/gym)
-"apU" = (
-/turf/simulated/wall/r_wall,
-/area/tcommsat/chamber)
 "apV" = (
 /turf/simulated/wall/r_wall,
-/area/tcomfoyer)
+/area/tcommsat/chamber)
 "apW" = (
 /turf/simulated/wall/r_wall,
-/area/tcommsat/powercontrol)
+/area/tcomfoyer)
 "apX" = (
+/turf/simulated/wall/r_wall,
+/area/tcommsat/powercontrol)
+"apY" = (
 /turf/simulated/floor/tiled/techfloor,
 /area/tcomfoyer)
-"apY" = (
-/turf/simulated/floor/plating,
-/area/tcommsat/powercontrol)
 "apZ" = (
 /obj/structure/window/reinforced/holiday{
 	dir = 1
@@ -6178,52 +6181,55 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aqa" = (
+/turf/simulated/floor/plating,
+/area/tcommsat/powercontrol)
+"aqb" = (
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
 /turf/simulated/floor/plating,
 /area/tcommsat/powercontrol)
-"aqb" = (
+"aqc" = (
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
 /turf/simulated/floor/plating,
 /area/tcommsat/powercontrol)
-"aqc" = (
+"aqd" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/plating,
 /area/tcommsat/powercontrol)
-"aqd" = (
+"aqe" = (
 /turf/simulated/wall/r_wall,
 /area/tcommsat/computer)
-"aqe" = (
+"aqf" = (
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/entrance/actually)
-"aqf" = (
+"aqg" = (
 /turf/simulated/wall/r_wall,
 /area/tcommsat/entrance/actually)
-"aqg" = (
+"aqh" = (
 /obj/effect/wingrille_spawn/reinforced,
 /turf/simulated/floor/plating,
 /area/tcommsat/chamber)
-"aqh" = (
+"aqi" = (
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/computer)
-"aqi" = (
+"aqj" = (
 /obj/structure/cable/green{
 	icon_state = "6-8"
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/entrance/actually)
-"aqj" = (
+"aqk" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/entrance/actually)
-"aqk" = (
+"aql" = (
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
@@ -170221,14 +170227,14 @@ acM
 wVR
 acL
 iAa
-apt
+apu
 cJS
 uDl
-apm
-apm
+apn
+apn
 dsU
 fxj
-api
+apj
 jLl
 qzj
 hRB
@@ -170523,14 +170529,14 @@ acN
 hRB
 oke
 aaC
+apu
 apt
 aps
-apr
 pJm
 kBa
-apl
+apm
+apk
 apj
-api
 jLl
 qzj
 hRB
@@ -170831,8 +170837,8 @@ aUA
 wqC
 txC
 aYn
+apk
 apj
-api
 jLl
 qzj
 hRB
@@ -171127,14 +171133,14 @@ yhu
 hRB
 oke
 rbS
-apu
-aps
+apv
+apt
 ppV
-apn
-apn
+apo
+apo
 nGk
 dCp
-api
+apj
 jLl
 qzj
 hRB
@@ -171429,14 +171435,14 @@ wgR
 hRB
 oke
 rbS
-apu
-aps
+apv
+apt
 fNj
 gVB
 gfJ
 cqB
+apk
 apj
-api
 jLl
 qzj
 qzj
@@ -171731,14 +171737,14 @@ wgR
 hRB
 oke
 rbS
-apu
-aps
-apo
-apo
-apo
+apv
+apt
+apq
+apq
+apq
 acB
 acA
-api
+apj
 lCa
 pVC
 qTx
@@ -172033,14 +172039,14 @@ dFF
 dFF
 oke
 rbS
-apt
+apu
 fBe
 qqO
 emL
-apq
+apr
 hNX
-apk
-api
+apl
+apj
 qzj
 qzj
 jLl
@@ -227016,7 +227022,7 @@ qPx
 pFO
 pFO
 pFO
-apv
+apw
 pFO
 pFO
 pFO
@@ -259313,11 +259319,11 @@ etP
 vRI
 dFF
 pFO
-apw
-apw
-apw
-apw
-apw
+apx
+apx
+apx
+apx
+apx
 pFO
 pFO
 pFO
@@ -259615,11 +259621,11 @@ dFF
 dFF
 dFF
 dFF
-apw
+apx
 xnV
-apA
-apy
-apw
+apB
+apz
+apx
 pFO
 pFO
 pFO
@@ -259917,11 +259923,11 @@ ioW
 gqv
 ioW
 aee
-apw
-dNb
 apx
-apz
-apw
+dNb
+apy
+apA
+apx
 pFO
 pFO
 pFO
@@ -260219,13 +260225,13 @@ qra
 wDW
 qra
 qra
-apw
-kKV
 apx
-apz
-apw
-apw
-apw
+kKV
+apy
+apA
+apx
+apx
+apx
 pFO
 pFO
 pFO
@@ -260521,13 +260527,13 @@ rxB
 wDW
 qra
 gPh
-apw
+apx
 gsC
-apA
+apB
 tpW
 eqG
+apy
 apx
-apw
 pFO
 pFO
 pFO
@@ -260823,13 +260829,13 @@ uXp
 wHA
 qra
 cKB
-apw
+apx
 nev
 fgA
 fco
 aQf
+apy
 apx
-apw
 pFO
 pFO
 pFO
@@ -261125,13 +261131,13 @@ fyC
 wDW
 aiO
 bFc
-apw
+apx
 uDP
 fgA
 rJj
+apy
+apy
 apx
-apx
-apw
 pFO
 pFO
 pFO
@@ -261427,13 +261433,13 @@ gPh
 wDW
 qra
 gPh
-apw
+apx
 rFY
 vHN
 aGl
 ssT
+apy
 apx
-apw
 pFO
 pFO
 pFO
@@ -261729,13 +261735,13 @@ dFF
 eIA
 dFF
 dFF
-apw
-apw
-apw
+apx
+apx
+apx
 vDu
 vRG
-apw
-apw
+apx
+apx
 dFF
 dFF
 pFO
@@ -263827,12 +263833,12 @@ oke
 dFF
 hRB
 maK
-apB
-apB
-apB
-apB
-apB
-apB
+apC
+apC
+apC
+apC
+apC
+apC
 wDW
 abo
 qra
@@ -264129,12 +264135,12 @@ dFF
 dFF
 qzj
 qzj
-apB
+apC
 mIz
-apE
-apE
+apF
+apF
 nAv
-apB
+apC
 pgI
 qTP
 cik
@@ -264431,11 +264437,11 @@ gfd
 dFF
 qzj
 qzj
-apB
-mIz
-apE
-apE
 apC
+mIz
+apF
+apF
+apD
 rFz
 ioW
 aem
@@ -264733,12 +264739,12 @@ bbI
 dFF
 qzj
 qzj
-apB
+apC
 mIz
-apE
-apE
+apF
+apF
 aes
-apB
+apC
 qra
 qTP
 qra
@@ -265035,12 +265041,12 @@ qzj
 dFF
 qzj
 qzj
-apB
+apC
 mIz
+apF
+apF
 apE
-apE
-apD
-apB
+apC
 qra
 qTP
 qra
@@ -265337,12 +265343,12 @@ qzj
 dFF
 qzj
 qzj
-apB
+apC
 bXB
-apE
-apE
-apE
-apB
+apF
+apF
+apF
+apC
 qra
 qTP
 qra
@@ -265639,12 +265645,12 @@ dFF
 dFF
 qzj
 qzj
-apB
-apB
-apB
-apB
-apB
-apB
+apC
+apC
+apC
+apC
+apC
+apC
 qra
 qTP
 qra
@@ -301673,7 +301679,7 @@ piI
 piI
 piI
 piI
-piI
+api
 "}
 (2,1,4) = {"
 mvl
@@ -336810,17 +336816,17 @@ mvl
 mvl
 mvl
 qPx
-apU
-apU
-apU
-apU
-apU
-apU
-apU
-apU
-apU
-apU
-apU
+apV
+apV
+apV
+apV
+apV
+apV
+apV
+apV
+apV
+apV
+apV
 qPx
 qPx
 qPx
@@ -337112,7 +337118,7 @@ mvl
 mvl
 qPx
 qPx
-apU
+apV
 lrz
 cLp
 hCt
@@ -337122,7 +337128,7 @@ dUL
 iEE
 cLp
 ndm
-apU
+apV
 qPx
 qzj
 qPx
@@ -337414,7 +337420,7 @@ mvl
 qPx
 qPx
 qPx
-apU
+apV
 cLp
 cLp
 cLp
@@ -337424,7 +337430,7 @@ cLp
 cLp
 cLp
 cLp
-apU
+apV
 qzj
 qzj
 qPx
@@ -337716,7 +337722,7 @@ mvl
 qPx
 qPx
 qPx
-apU
+apV
 ndm
 cLp
 ndm
@@ -337726,7 +337732,7 @@ mHU
 esq
 cLp
 mXJ
-apU
+apV
 qzj
 qzj
 qPx
@@ -338018,7 +338024,7 @@ mvl
 qPx
 qPx
 qPx
-apU
+apV
 awy
 cLp
 evO
@@ -338028,7 +338034,7 @@ ndm
 mJh
 cLp
 agP
-apU
+apV
 qzj
 qzj
 qPx
@@ -338320,7 +338326,7 @@ mvl
 qPx
 qPx
 qPx
-apU
+apV
 cLp
 cLp
 gpn
@@ -338330,7 +338336,7 @@ ndm
 ndm
 cLp
 cLp
-apU
+apV
 qzj
 qzj
 qPx
@@ -338622,7 +338628,7 @@ qPx
 qPx
 qPx
 qPx
-apU
+apV
 ktN
 cLp
 xgN
@@ -338632,7 +338638,7 @@ ndm
 ejc
 cLp
 mkb
-apU
+apV
 qzj
 qzj
 qzj
@@ -338924,7 +338930,7 @@ qPx
 qPx
 qPx
 qPx
-apU
+apV
 cLp
 cLp
 cLp
@@ -338934,7 +338940,7 @@ cLp
 cLp
 cLp
 lCw
-apU
+apV
 qzj
 qzj
 qzj
@@ -339226,7 +339232,7 @@ qPx
 qPx
 qPx
 qPx
-apU
+apV
 ndm
 cLp
 ndm
@@ -339236,7 +339242,7 @@ ndm
 fHE
 cLp
 ste
-apU
+apV
 qzj
 qzj
 qzj
@@ -339528,17 +339534,17 @@ qPx
 qPx
 qPx
 qPx
-apU
-apU
-aqg
-aqg
-aqg
-apU
-apU
-apU
+apV
+apV
+aqh
+aqh
+aqh
+apV
+apV
+apV
 kPg
-apU
-apU
+apV
+apV
 qzj
 qzj
 qzj
@@ -339830,17 +339836,17 @@ qPx
 qPx
 qPx
 qPx
-aqd
+aqe
 kan
 jvT
 wpq
 rbw
 qSm
-apV
+apW
 nbH
 nCF
-apX
-apV
+apY
+apW
 qzj
 qzj
 qzj
@@ -340132,17 +340138,17 @@ qPx
 qPx
 qPx
 qzj
-aqd
-aqh
-aqh
+aqe
+aqi
+aqi
 oVu
-aqh
+aqi
 frN
 mFf
 oti
-apX
+apY
 gZJ
-apV
+apW
 qzj
 qzj
 qzj
@@ -340434,17 +340440,17 @@ qPx
 qPx
 qPx
 qzj
-aqd
+aqe
 urI
-aqh
+aqi
 tnz
 sOb
 bCM
-apV
+apW
 ebq
 xEC
-apX
-apV
+apY
+apW
 qzj
 qzj
 qzj
@@ -340736,17 +340742,17 @@ qPx
 qPx
 qPx
 qzj
-aqd
-aqd
-aqd
-aqd
+aqe
+aqe
+aqe
+aqe
 rxU
-aqd
-apV
-apV
-apV
-apV
-apV
+aqe
+apW
+apW
+apW
+apW
+apW
 qzj
 qzj
 qPx
@@ -341040,15 +341046,15 @@ qPx
 qzj
 qzj
 qzj
+aqg
 aqf
-aqe
-aqi
-aqe
-apW
+aqj
+aqf
+apX
 pnD
+aqb
 aqa
-apY
-apW
+apX
 qzj
 qzj
 qPx
@@ -341342,15 +341348,15 @@ qPx
 qzj
 qzj
 qzj
-aqf
+aqg
+aql
 aqk
-aqj
 jJI
 wFe
+aqd
 aqc
-aqb
-apY
-apW
+aqa
+apX
 qzj
 qzj
 qPx
@@ -341644,15 +341650,15 @@ qPx
 qPx
 fOZ
 qzj
+aqg
 aqf
-aqe
 crP
-aqe
-apW
-apY
-apY
-apY
-apW
+aqf
+apX
+aqa
+aqa
+aqa
+apX
 qzj
 qzj
 qPx
@@ -341946,15 +341952,15 @@ qPx
 qPx
 fOZ
 fOZ
-aqf
-aqf
+aqg
+aqg
 kST
-aqf
-apW
-apW
-apW
-apW
-apW
+aqg
+apX
+apX
+apX
+apX
+apX
 qzj
 qzj
 qPx
@@ -361008,15 +361014,15 @@ qzj
 qzj
 qzj
 qzj
-apF
-apR
-apP
+apG
+apS
+apQ
 rJN
 sSD
 eCi
-apL
-apH
-apF
+apM
+apI
+apG
 qra
 qTP
 qra
@@ -361310,15 +361316,15 @@ qzj
 qzj
 qzj
 qzj
-apF
-apS
-apM
-apM
-apM
-apM
-apM
-apI
 apG
+apT
+apN
+apN
+apN
+apN
+apN
+apK
+apH
 qra
 agM
 ioW
@@ -361612,15 +361618,15 @@ hRB
 hRB
 iKp
 qzj
-apF
-apS
-kxC
-apM
-apM
-apM
-apM
-nDi
 apG
+apT
+kxC
+apN
+apN
+apN
+apN
+nDi
+apH
 qra
 qTP
 qra
@@ -361914,15 +361920,15 @@ nuu
 hRB
 hRB
 qzj
-apF
-apS
-nGy
-apM
-apM
-apM
-apM
-apK
 apG
+apT
+nGy
+apN
+apN
+apN
+apN
+apL
+apH
 qra
 agN
 ioW
@@ -362216,15 +362222,15 @@ qra
 qra
 hRB
 qzj
-apF
-apS
-kxC
-apM
-apM
-apM
-apM
-nDi
 apG
+apT
+kxC
+apN
+apN
+apN
+apN
+nDi
+apH
 qra
 qTP
 qra
@@ -362518,15 +362524,15 @@ cTn
 qra
 hRB
 qzj
-apF
-apT
-apQ
-apO
-apM
-apM
-apM
-qjs
 apG
+apU
+apR
+apP
+apN
+apN
+apN
+qjs
+apH
 qra
 qTP
 qra
@@ -362820,15 +362826,15 @@ wDW
 qra
 hRB
 qzj
-apF
+apG
 hDp
 agU
 agR
-apN
-apN
-apN
+apO
+apO
+apO
 uxy
-apF
+apG
 qra
 qTP
 qra
@@ -363122,15 +363128,15 @@ wDW
 qra
 hRB
 aLV
-apF
-apF
 apG
+apG
+apH
 dbO
+apH
+apH
+apH
 apG
 apG
-apG
-apF
-apF
 qra
 qTP
 qra
