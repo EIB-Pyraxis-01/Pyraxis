@@ -165,8 +165,6 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 				continue
 			var/turf/T = pick(holder.our_planet.planet_floors)
 			if(T.is_outdoors() && isfloor(T))
-				var/turf/simulated/floor/floor = T
-
 				if(istype(T, /turf/simulated/floor/outdoors/ice))
 					T.ChangeTurf(/turf/simulated/floor/water)
 				if(istype(T, /turf/simulated/floor/outdoors/snow))
