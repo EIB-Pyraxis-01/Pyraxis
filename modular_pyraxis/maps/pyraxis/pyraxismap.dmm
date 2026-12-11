@@ -1,4 +1,14 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aaa" = (
+/obj/structure/cable/orange,
+/obj/structure/cable/heavyduty{
+	icon_state = "0-4"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-8"
+	},
+/turf/simulated/floor,
+/area/space)
 "aak" = (
 /obj/structure/stairs/spawner/south,
 /obj/structure/railing/grey{
@@ -9936,17 +9946,20 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/surgery)
 "hFI" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "2-8"
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "2-4"
-	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 1
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-8"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-4"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-2"
 	},
 /turf/simulated/floor,
 /area/space)
@@ -14581,11 +14594,14 @@
 /turf/simulated/floor/tiled/milspec,
 /area/bridge)
 "ljY" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
 /obj/structure/cable/orange{
 	icon_state = "0-2"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-4"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-8"
 	},
 /turf/simulated/floor/plating,
 /area/space)
@@ -18521,15 +18537,16 @@
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/civilian_hallway_fore)
 "ozP" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /obj/structure/cable/heavyduty{
-	icon_state = "1-8"
+	icon_state = "0-8"
 	},
 /obj/structure/cable/heavyduty{
 	icon_state = "0-4"
 	},
-/obj/structure/disposalpipe/segment,
-/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/cable/heavyduty,
 /turf/simulated/floor,
 /area/space)
 "ozT" = (
@@ -22748,14 +22765,15 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/resleeving)
 "rNZ" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "1-8"
-	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
 /obj/structure/cable/heavyduty{
 	icon_state = "0-4"
 	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
-/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/structure/cable/heavyduty{
+	icon_state = "0-8"
+	},
+/obj/structure/cable/heavyduty,
 /turf/simulated/floor,
 /area/space)
 "rOo" = (
@@ -24926,8 +24944,9 @@
 /turf/simulated/floor/plating,
 /area/space)
 "tCf" = (
+/obj/structure/cable/heavyduty,
 /obj/structure/cable/heavyduty{
-	icon_state = "1-8"
+	icon_state = "0-8"
 	},
 /obj/structure/cable/heavyduty{
 	icon_state = "0-4"
@@ -26772,10 +26791,13 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "vgI" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
 /obj/structure/cable/orange,
+/obj/structure/cable/heavyduty{
+	icon_state = "0-8"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-4"
+	},
 /turf/simulated/floor,
 /area/space)
 "vgJ" = (
@@ -33628,7 +33650,7 @@ dqv
 dqv
 dqv
 dqv
-vgI
+aaa
 bSy
 xqZ
 xqZ
