@@ -1,7 +1,7 @@
 /turf/simulated/floor/outdoors/grass/sif/seasonal
 	var/snow_chance = 10
 
-/turf/simulated/floor/outdoors/grass/sif/seasonal/Initialize(mapload)
+/turf/simulated/floor/outdoors/grass/sif/seasonal/LateInitialize()
 
 	switch(GLOB.world_time_season)
 		if("spring")
