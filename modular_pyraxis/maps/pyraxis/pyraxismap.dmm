@@ -3239,6 +3239,12 @@
 	},
 /turf/simulated/floor/wood,
 /area/space)
+"ahi" = (
+/obj/effect/landmark/map_data{
+	height = 3
+	},
+/turf/unsimulated/mineral,
+/area/space)
 "ahv" = (
 /obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/visible/universal{
@@ -298507,7 +298513,7 @@ piI
 piI
 piI
 piI
-piI
+ahi
 "}
 (2,1,4) = {"
 mvl
