@@ -70,28 +70,28 @@
 "aah" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
-	id_tag = eng_engine_west
+	id_tag = "eng_engine_west"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
 "aai" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
-	id_tag = eng_engine_east
+	id_tag = "eng_engine_east"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
 "aaj" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
-	id_tag = eng_aux_entrance
+	id_tag = "eng_aux_entrance"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
 "aak" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
-	id_tag = eng_main_entrance
+	id_tag = "eng_main_entrance"
 	},
 /obj/structure/table/rack,
 /turf/simulated/floor/tiled,
@@ -139,7 +139,7 @@
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
-	id_tag = civ_main_entrance_right
+	id_tag = "civ_main_entrance_right"
 	},
 /obj/structure/table/rack,
 /turf/simulated/floor/tiled,
@@ -148,7 +148,7 @@
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
-	id_tag = civ_airlock_east
+	id_tag = "civ_airlock_east"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -156,14 +156,14 @@
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
-	id_tag = cargo_airlock_east
+	id_tag = "cargo_airlock_east"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
 "aat" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	pixel_y = 26;
-	id_tag = civ_main_entrance_left
+	id_tag = "civ_main_entrance_left"
 	},
 /obj/structure/table/rack,
 /turf/simulated/floor/tiled,
@@ -171,7 +171,7 @@
 "aau" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 8;
-	id_tag = cargo_airlock_north_right;
+	id_tag = "cargo_airlock_north_right";
 	pixel_x = 26
 	},
 /turf/simulated/floor/tiled,
@@ -179,7 +179,7 @@
 "aav" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 4;
-	id_tag = cargo_airlock_north_left;
+	id_tag = "cargo_airlock_north_left";
 	pixel_x = -26
 	},
 /turf/simulated/floor/tiled,
@@ -188,7 +188,7 @@
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
 	pixel_y = -26;
-	id_tag = civ_airlock_north
+	id_tag = "civ_airlock_north"
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -13323,7 +13323,7 @@
 /obj/structure/bed/chair/bay/comfy/teal{
 	dir = 8;
 	name = "Lawyer's Chair";
-	override_name = 1
+	
 	},
 /obj/effect/floor_decal/spline/plain{
 	dir = 5
@@ -15392,7 +15392,6 @@
 "jzQ" = (
 /obj/structure/bed/chair/bay/comfy/yellow{
 	name = "Chief Engineer's Chair";
-	override_name = 1;
 	dir = 4
 	},
 /obj/effect/floor_decal/spline/plain{
@@ -17933,7 +17932,6 @@
 "mbT" = (
 /obj/structure/bed/chair/bay/comfy/green{
 	name = "Head of Personnel's Chair";
-	override_name = 1;
 	dir = 8
 	},
 /obj/effect/floor_decal/spline/plain{
@@ -19360,7 +19358,7 @@
 /obj/structure/bed/chair/bay/comfy/red{
 	dir = 4;
 	name = "Head of Security's Chair";
-	override_name = 1
+	
 	},
 /obj/effect/floor_decal/spline/plain{
 	dir = 8
@@ -23145,7 +23143,7 @@
 "rJz" = (
 /obj/machinery/power/smes/buildable/engine_default{
 	RCon_tag = "Substation - Telecomms";
-	is_critical = 1
+	
 	},
 /obj/structure/cable/orange{
 	icon_state = "0-2"
@@ -28442,7 +28440,7 @@
 /obj/structure/bed/chair/bay/comfy/blue{
 	dir = 8;
 	name = "Chief Medical Officer's Chair";
-	override_name = 1
+	
 	},
 /obj/effect/floor_decal/spline/plain{
 	dir = 6
@@ -28850,7 +28848,7 @@
 /obj/structure/bed/chair/bay/comfy/brown{
 	dir = 4;
 	name = "Quartermaster's Chair";
-	override_name = 1
+	
 	},
 /obj/effect/floor_decal/spline/plain{
 	dir = 10

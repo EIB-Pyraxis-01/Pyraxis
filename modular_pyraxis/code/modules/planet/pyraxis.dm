@@ -71,12 +71,6 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
             max = 1.00
 
     var/interpolate_weight = (sun_position - min) / (max - min)
-
-    // Season modifier
-    var/list/season_mod = get_season_modifier()
-    var/season_brightness_mod = season_mod["brightness"]
-    var/season_color = season_mod["color"]
-
     var/weather_light_modifier = 1
     if(weather_holder && weather_holder.current_weather)
         weather_light_modifier = weather_holder.current_weather.light_modifier
@@ -102,29 +96,8 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
         var/new_b = LERP(low_b, high_b, interpolate_weight)
 
         new_color = rgb(new_r, new_g, new_b)
-        new_color = blend_color(new_color, season_color, 0.25) // seasonal tint, 25% strength
 
-    spawn(1)
-        update_sun_deferred(new_brightness, new_color)
-
-/datum/planet/pyraxis/proc/get_season_modifier()
-    var/season_order = GLOB.world_time_season
-    var/days_per_season = 365 / 4
-    var/day_in_year = GLOB.world_time_day % 365
-
-    var/season_idx = round(day_in_year / days_per_season) % 4
-    var/current = season_order[season_idx + 1]
-    var/next = season_order[(season_idx + 1) % 4 + 1]
-
-    var/progress = (day_in_year % days_per_season) / days_per_season
-
-    var/cur_mod = GLOB.season_modifiers[current]
-    var/next_mod = GLOB.season_modifiers[next]
-
-    var/brightness_mod = cur_mod["brightness"] + (next_mod["brightness"] - cur_mod["brightness"]) * progress
-    var/color = blend_color(cur_mod["color"], next_mod["color"], progress)
-
-    return list("brightness" = brightness_mod, "color" = color)
+    update_sun_deferred(new_brightness, new_color)
 
 /proc/get_pyraxis_time()
 	if(GLOB.planet_pyraxis)
