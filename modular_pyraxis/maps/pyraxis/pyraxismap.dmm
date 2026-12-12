@@ -7585,6 +7585,25 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/plating,
 /area/space)
+"awP" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 8
+	},
+/obj/machinery/firealarm{
+	dir = 8;
+	pixel_x = -26
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"awQ" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/wood,
+/area/space)
 "awR" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -7597,6 +7616,38 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/patientroom/pr_a)
+"awS" = (
+/obj/effect/floor_decal/spline/fancy/wood,
+/obj/machinery/alarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/wood,
+/area/space)
+"awT" = (
+/obj/machinery/firealarm{
+	dir = 4;
+	pixel_x = 26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/tcomfoyer)
+"awU" = (
+/obj/machinery/firealarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/tcommsat/entrance/actually)
+"awV" = (
+/obj/machinery/firealarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/tiled/dark{
+	nitrogen = 100;
+	oxygen = 0;
+	temperature = 80
+	},
+/area/tcommsat/chamber)
 "axb" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
@@ -8527,6 +8578,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/space)
 "bik" = (
@@ -23530,6 +23582,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/space)
 "miY" = (
@@ -26793,6 +26846,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/space)
 "oPo" = (
@@ -28411,6 +28465,10 @@
 /obj/item/stock_parts/subspace/crystal,
 /obj/item/stock_parts/subspace/crystal,
 /obj/item/multitool,
+/obj/machinery/firealarm{
+	dir = 4;
+	pixel_x = 26
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/computer)
 "pUj" = (
@@ -28555,6 +28613,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/space)
 "qae" = (
@@ -35346,6 +35405,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/space)
 "vmF" = (
@@ -36386,6 +36446,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
 /area/space)
 "vWF" = (
@@ -202567,7 +202628,7 @@ xqZ
 xqZ
 xqZ
 xII
-oXb
+awV
 iKv
 oXb
 oXb
@@ -204897,7 +204958,7 @@ wMn
 wCm
 pmC
 uAy
-qnb
+awT
 wCm
 fkm
 fkm
@@ -205925,7 +205986,7 @@ fkm
 tVS
 hBn
 pKv
-hBn
+awU
 oZf
 muL
 muL
@@ -216008,7 +216069,7 @@ fkm
 bSy
 xtX
 jmT
-jmT
+awP
 qoQ
 xwZ
 bSy
@@ -216792,7 +216853,7 @@ ukm
 bSy
 uFp
 fJi
-jmT
+awP
 jmT
 mdu
 bSy
@@ -217042,7 +217103,7 @@ feb
 fpm
 bSy
 hOp
-hGB
+awS
 bSy
 ukm
 dtZ
@@ -217814,7 +217875,7 @@ fkm
 bSy
 xtX
 jmT
-jmT
+awP
 fJi
 xwZ
 bSy
@@ -217822,7 +217883,7 @@ ukm
 dtZ
 ukm
 bSy
-aEb
+awQ
 fFB
 bSy
 ekB
@@ -218598,7 +218659,7 @@ ukm
 bSy
 uFp
 fJi
-jmT
+awP
 jmT
 mdu
 bSy
@@ -218848,7 +218909,7 @@ feb
 fpm
 bSy
 hOp
-hGB
+awS
 bSy
 ukm
 dtZ
@@ -219620,7 +219681,7 @@ fkm
 bSy
 xtX
 jmT
-jmT
+awP
 fJi
 xwZ
 bSy
@@ -219628,7 +219689,7 @@ ukm
 dtZ
 ukm
 bSy
-aEb
+awQ
 fFB
 bSy
 ekB
@@ -220654,7 +220715,7 @@ feb
 fpm
 bSy
 hOp
-hGB
+awS
 bSy
 ukm
 dtZ
