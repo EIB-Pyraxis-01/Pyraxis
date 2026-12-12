@@ -37,6 +37,5 @@
 			)
 	. = ..()
 
-/datum/weather/pyraxis/clear/process_effects()
-	..()
+/datum/weather/pyraxis/clear/handle_weather_events()
 	clear_effect(25)

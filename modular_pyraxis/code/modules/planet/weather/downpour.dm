@@ -40,8 +40,7 @@
 	outdoor_sounds_type = /datum/looping_sound/weather/rainheavy
 	indoor_sounds_type = /datum/looping_sound/weather/rainindoors
 
-/datum/weather/pyraxis/downpour/process_effects()
-	..()
+/datum/weather/pyraxis/downpour/planet_effect(mob/living/L)
 	for(var/mob/living/L as anything in GLOB.living_mob_list)
 		if(L.z in holder.our_planet.expected_z_levels)
 			var/turf/T = get_turf(L)
@@ -65,14 +64,15 @@
 			if(show_message)
 				to_chat(L, effect_message)
 
-	handle_lightning()
+	handle_weather_events()
 
-/datum/weather/pyraxis/downpour/handle_lightning()
+/datum/weather/pyraxis/downpour/handle_weather_events()
 	if(world.time < next_lightning_strike)
 		return // It's too soon to strike again.
 	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
 	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
 	lightning_strike(T)
+	clear_effect(0)
 
 /datum/weather/pyraxis/downpourfatal
 	name = "fatal monsoon"
@@ -98,8 +98,7 @@
 	outdoor_sounds_type = /datum/looping_sound/weather/rainextreme
 	indoor_sounds_type = /datum/looping_sound/weather/rainindoors
 
-/datum/weather/pyraxis/downpourfatal/process_effects()
-	..()
+/datum/weather/pyraxis/downpourfatal/planet_effect(mob/living/L)
 	for(var/mob/living/L as anything in GLOB.living_mob_list)
 		if(L.z in holder.our_planet.expected_z_levels)
 			var/turf/T = get_turf(L)
@@ -131,12 +130,12 @@
 			if(show_message)
 				to_chat(L, effect_message)
 
-	clear_effect(0)
-	handle_lightning()
+	handle_weather_events()
 
-/datum/weather/pyraxis/downpourfatal/handle_lightning()
+/datum/weather/pyraxis/downpourfatal/handle_weather_events()
 	if(world.time < next_lightning_strike)
 		return // It's too soon to strike again.
 	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
 	var/turf/T = pick(holder.our_planet.planet_floors) // This has the chance to 'strike' the sky, but that might be a good thing, to scare reckless pilots.
 	lightning_strike(T)
+	clear_effect(0)

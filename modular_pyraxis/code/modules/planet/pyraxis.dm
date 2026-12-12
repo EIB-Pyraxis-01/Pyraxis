@@ -90,10 +90,6 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 
 	update_sun_deferred(new_brightness, new_color)
 
-/proc/get_pyraxis_time()
-	if(GLOB.planet_pyraxis)
-		return GLOB.planet_pyraxis.current_time
-
 /datum/time/pyraxis
 	seconds_in_day = 60 * 60 * 27 * 10 // 972000 seconds - 27 hours
 
@@ -125,10 +121,3 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 					T.ChangeTurf(/turf/simulated/floor/water)
 				if(istype(T, /turf/simulated/floor/outdoors/snow))
 					T.ChangeTurf(/turf/simulated/floor/outdoors/grass/sif)
-
-/datum/weather/pyraxis/proc/handle_lightning()
-	if(world.time < next_lightning_strike)
-		return
-	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
-	var/turf/T = pick(holder.our_planet.planet_floors)
-	lightning_strike(T)

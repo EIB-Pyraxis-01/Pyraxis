@@ -80,6 +80,5 @@
 		if(show_message)
 			to_chat(H, effect_message)
 
-/datum/weather/pyraxis/hail/process_effects()
-	..()
+/datum/weather/pyraxis/hail/handle_weather_events()
 	snow_effect(75)

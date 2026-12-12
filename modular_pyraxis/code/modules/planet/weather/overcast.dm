@@ -51,6 +51,5 @@
 			)
 	. = ..()
 
-/datum/weather/pyraxis/overcast/process_effects()
-	..()
+/datum/weather/pyraxis/overcast/handle_weather_events()
 	clear_effect(85)
