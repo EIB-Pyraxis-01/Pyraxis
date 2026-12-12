@@ -1,115 +1,98 @@
-GLOBAL_LIST_INIT(season_modifiers, list(
-    "spring" = list("brightness" = 0.05, "color" = "#CCFFCC"),
-    "summer" = list("brightness" = 0.15, "color" = "#FFCC66"),
-    "autumn" = list("brightness" = -0.05, "color" = "#CC8844"),
-    "winter" = list("brightness" = -0.15, "color" = "#4477AA")
-))
-
 GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 
 /datum/planet/pyraxis
 	name = "Pyraxis"
 	desc = "A frigid planet, in the edge of SolGov's controlled space. Some stories talk about anomalous activities in it, but it's yet to be proven."
-	current_time = new /datum/time/pyraxis
+	current_time = new /datum/time/pyraxis()
 	planetary_wall_type = /turf/unsimulated/wall/planetary/sif
 	cryogenic_temp_shift = TRUE
 
 /datum/planet/pyraxis/New()
+	..()
+	GLOB.planet_pyraxis = src
 	weather_holder = new /datum/weather_holder/pyraxis(src)
 
 /datum/planet/pyraxis/update_sun()
-    ..()
-    var/datum/time/time = current_time
-    var/length_of_day = time.seconds_in_day / 10 / 60 / 60 // 32
-    var/noon = length_of_day / 2
-    var/distance_from_noon = abs(text2num(time.show_time("hh")) - noon)
-    sun_position = 1 - (distance_from_noon / noon)
+	..()
+	var/datum/time/time = current_time
+	var/length_of_day = time.seconds_in_day / 10 / 60 / 60
+	var/noon = length_of_day / 2
+	var/distance_from_noon = abs(text2num(time.show_time("hh")) - noon)
+	sun_position = distance_from_noon / noon
+	sun_position = abs(sun_position - 1)
 
-    var/low_brightness = null
-    var/high_brightness = null
+	var/low_brightness = null
+	var/high_brightness = null
 
-    var/low_color = null
-    var/high_color = null
-    var/min = 0
-    var/max = 0
+	var/low_color = null
+	var/high_color = null
+	var/min = 0
 
-    switch(sun_position)
-        if(0 to 0.40) // Night
-            low_brightness = 0.15
-            low_color = "#19195c"
+	switch(sun_position)
+		if(0 to 0.40) // Night
+			low_brightness = 0.2
+			low_color = "#000066"
 
-            high_brightness = 0.3
-            high_color = "#66004D"
-            min = 0
-            max = 0.40
+			high_brightness = 0.5
+			high_color = "#66004D"
+			min = 0
 
-        if(0.40 to 0.50) // Twilight
-            low_brightness = 0.3
-            low_color = "#66004D"
+		if(0.40 to 0.50) // Twilight
+			low_brightness = 0.6
+			low_color = "#66004D"
 
-            high_brightness = 0.65
-            high_color = "#CC3300"
-            min = 0.40
-            max = 0.50
+			high_brightness = 0.8
+			high_color = "#CC3300"
+			min = 0.40
 
-        if(0.50 to 0.60) // Sunrise/set
-            low_brightness = 0.65
-            low_color = "#CC3300"
+		if(0.50 to 0.70) // Sunrise/set
+			low_brightness = 0.8
+			low_color = "#CC3300"
 
-            high_brightness = 0.9
-            high_color = "#FF9933"
-            min = 0.50
-            max = 0.60
+			high_brightness = 0.9
+			high_color = "#FF9933"
+			min = 0.50
 
-        if(0.60 to 1.00) // Noon
-            low_brightness = 0.9
-            low_color = "#DDDDDD"
+		if(0.70 to 1.00) // Noon
+			low_brightness = 0.9
+			low_color = "#DDDDDD"
 
-            high_brightness = 1.0
-            high_color = "#FFFFFF"
-            min = 0.60
-            max = 1.00
+			high_brightness = 1.0
+			high_color = "#FFFFFF"
+			min = 0.70
 
-    var/interpolate_weight = (sun_position - min) / (max - min)
-    var/weather_light_modifier = 1
-    if(weather_holder && weather_holder.current_weather)
-        weather_light_modifier = weather_holder.current_weather.light_modifier
+	var/interpolate_weight = (abs(min - sun_position)) * 4
+	var/weather_light_modifier = 1
+	if(weather_holder && weather_holder.current_weather)
+		weather_light_modifier = weather_holder.current_weather.light_modifier
 
-    var/new_brightness = (LERP(low_brightness, high_brightness, interpolate_weight) ) * weather_light_modifier
+	var/new_brightness = (LERP(low_brightness, high_brightness, interpolate_weight) ) * weather_light_modifier
 
-    var/new_color = null
-    if(weather_holder && weather_holder.current_weather && weather_holder.current_weather.light_color)
-        new_color = weather_holder.current_weather.light_color
-    else
-        var/list/low_color_list = hex2rgb(low_color)
-        var/low_r = low_color_list[1]
-        var/low_g = low_color_list[2]
-        var/low_b = low_color_list[3]
+	var/new_color = null
+	if(weather_holder && weather_holder.current_weather && weather_holder.current_weather.light_color)
+		new_color = weather_holder.current_weather.light_color
+	else
+		var/list/low_color_list = hex2rgb(low_color)
+		var/low_r = low_color_list[1]
+		var/low_g = low_color_list[2]
+		var/low_b = low_color_list[3]
 
-        var/list/high_color_list = hex2rgb(high_color)
-        var/high_r = high_color_list[1]
-        var/high_g = high_color_list[2]
-        var/high_b = high_color_list[3]
+		var/list/high_color_list = hex2rgb(high_color)
+		var/high_r = high_color_list[1]
+		var/high_g = high_color_list[2]
+		var/high_b = high_color_list[3]
 
-        var/new_r = LERP(low_r, high_r, interpolate_weight)
-        var/new_g = LERP(low_g, high_g, interpolate_weight)
-        var/new_b = LERP(low_b, high_b, interpolate_weight)
+		var/new_r = LERP(low_r, high_r, interpolate_weight)
+		var/new_g = LERP(low_g, high_g, interpolate_weight)
+		var/new_b = LERP(low_b, high_b, interpolate_weight)
 
-        new_color = rgb(new_r, new_g, new_b)
+		new_color = rgb(new_r, new_g, new_b)
 
-    update_sun_deferred(new_brightness, new_color)
+	update_sun_deferred(new_brightness, new_color)
 
 /proc/get_pyraxis_time()
 	if(GLOB.planet_pyraxis)
 		return GLOB.planet_pyraxis.current_time
-
-/proc/blend_color(color_a, color_b, weight)
-    var/list/a = hex2rgb(color_a)
-    var/list/b = hex2rgb(color_b)
-    var/r = LERP(a[1], b[1], weight)
-    var/g = LERP(a[2], b[2], weight)
-    var/bl = LERP(a[3], b[3], weight)
-    return rgb(r, g, bl)
 
 /datum/time/pyraxis
 	seconds_in_day = 60 * 60 * 27 * 10 // 972000 seconds - 27 hours

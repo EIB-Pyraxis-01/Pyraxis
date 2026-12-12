@@ -3,16 +3,16 @@
 	full_name = "EIB Pyraxis 01"
 	path = "pyraxis"
 
+	zlevel_datum_type = /datum/map_z_level/pyraxis
+
+	lobby_screens = list('html/lobby/logo1.png')
+	id_hud_icons = 'icons/mob/hud_jobs_vr.dmi'
+
 	holomap_smoosh = list(list(
 		Z_LEVEL_PYRAXIS_UNDERGROUND,
 		Z_LEVEL_PYRAXIS_FLOOR,
 		Z_LEVEL_PYRAXIS_UPPER
 	))
-
-	zlevel_datum_type = /datum/map_z_level/pyraxis
-
-	lobby_screens = list('html/lobby/logo1.png')
-	id_hud_icons = 'icons/mob/hud_jobs_vr.dmi'
 
 	station_name = "EIB Pyraxis 01"
 	station_short = "Pyraxis 01"
@@ -60,7 +60,11 @@
 	allowed_spawns = list("Town")
 	default_skybox = /datum/skybox_settings/pyraxis
 
-	planet_datums_to_make = list(/datum/planet/pyraxis)
+	planet_datums_to_make = list(
+		/datum/planet/pyraxis
+		)
+
+	meteor_strike_areas = list(/area/pyraxis/station/outside)
 
 	unit_test_z_levels = list(
 		Z_LEVEL_PYRAXIS_UNDERGROUND,
@@ -134,20 +138,22 @@
 	holomap_legend_x = 255
 	holomap_legend_y = 255
 
-/datum/map_z_level/pyraxis/floor
-	z = Z_LEVEL_PYRAXIS_FLOOR
-	name = "Underground"
+/datum/map_z_level/pyraxis/underground
+	z = Z_LEVEL_PYRAXIS_UNDERGROUND
+	name = Z_NAME_PYRAXIS_UNDERGROUND
 	base_turf = /turf/simulated/floor/outdoors/rocks
 	holomap_offset_x = PYRAXIS_HOLOMAP_MARGIN_X
 	holomap_offset_y = PYRAXIS_HOLOMAP_MARGIN_Y - PYRAXIS_MAP_CENTER_GUTTER / 2
 
-/datum/map_z_level/pyraxis/ground
-	name = "Ground"
+/datum/map_z_level/pyraxis/floor
+	z = Z_LEVEL_PYRAXIS_FLOOR
+	name = Z_NAME_PYRAXIS_FLOOR
 	base_turf = /turf/simulated/open
 	holomap_offset_y = PYRAXIS_HOLOMAP_MARGIN_Y - PYRAXIS_MAP_CENTER_GUTTER / 2 + PYRAXIS_MAP_SIZE
 
 /datum/map_z_level/pyraxis/upper
-	name = "Upper"
+	z = Z_LEVEL_PYRAXIS_UPPER
+	name = Z_NAME_PYRAXIS_UPPER
 	base_turf = /turf/simulated/open
 	holomap_offset_y = PYRAXIS_HOLOMAP_MARGIN_Y - PYRAXIS_MAP_CENTER_GUTTER / 2 + PYRAXIS_MAP_SIZE
 
@@ -160,3 +166,12 @@
 	name = Z_NAME_PYRAXIS_TOWN
 	flags = MAP_LEVEL_CONTACT|MAP_LEVEL_PLAYER|MAP_LEVEL_SEALED|MAP_LEVEL_VORESPAWN
 	base_turf = /turf/simulated/floor/outdoors/rocks
+
+/datum/planet/pyraxis
+	expected_z_levels = list(
+		Z_LEVEL_PYRAXIS_UNDERGROUND,
+		Z_LEVEL_PYRAXIS_FLOOR,
+		Z_LEVEL_PYRAXIS_UPPER,
+		Z_LEVEL_PYRAXIS_TRANSIT,
+		Z_LEVEL_PYRAXIS_TOWN
+	)
