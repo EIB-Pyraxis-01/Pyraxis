@@ -73,9 +73,14 @@
 	)
 
 	lateload_z_levels = list(
-		list(Z_NAME_PYRAXIS_MISC),
-		list(Z_NAME_PYRAXIS_TOWN),
-		list(Z_NAME_PYRAXIS_TRANSIT)
+		list(Z_NAME_PYRAXIS_TRANSIT, Z_NAME_PYRAXIS_TOWN)
+	)
+
+	ai_shell_restricted = TRUE
+	ai_shell_allowed_levels = list(
+		Z_LEVEL_PYRAXIS_UNDERGROUND,
+		Z_LEVEL_PYRAXIS_FLOOR,
+		Z_LEVEL_PYRAXIS_UPPER
 	)
 
 /*
@@ -112,22 +117,6 @@
 /datum/skybox_settings/pyraxis
 	icon_state = "dyable"
 
-/datum/map_template/pyraxis_lateload
-	allow_duplicates = FALSE
-	var/associated_map_datum
-
-/datum/map_template/pyraxis_lateload/on_map_loaded(z)
-	if(!associated_map_datum || !ispath(associated_map_datum))
-		log_game("Extra z-level [src] has no associated map datum")
-		return
-
-	new associated_map_datum(using_map, z)
-	return ..()
-
-/datum/map_z_level/pyraxis_lateload/New(datum/map/map, mapZ)
-	z = mapZ
-	return ..(map)
-
 #define PYRAXIS_MAP_SIZE 255
 #define PYRAXIS_MAP_CENTER_GUTTER 40
 #define PYRAXIS_HOLOMAP_MARGIN_X ((HOLOMAP_ICON_SIZE - (2*PYRAXIS_MAP_SIZE) - PYRAXIS_MAP_CENTER_GUTTER) / 2)
@@ -157,10 +146,40 @@
 	base_turf = /turf/simulated/open
 	holomap_offset_y = PYRAXIS_HOLOMAP_MARGIN_Y - PYRAXIS_MAP_CENTER_GUTTER / 2 + PYRAXIS_MAP_SIZE
 
+/datum/map_template/pyraxis_lateload
+	allow_duplicates = FALSE
+	var/associated_map_datum
+
+/datum/map_template/pyraxis_lateload/on_map_loaded(z)
+	if(!associated_map_datum || !ispath(associated_map_datum))
+		log_game("Extra z-level [src] has no associated map datum")
+		return
+
+	new associated_map_datum(using_map, z)
+	return ..()
+
+/datum/map_z_level/pyraxis_lateload/New(datum/map/map, mapZ)
+	z = mapZ
+	return ..(map)
+
+/datum/map_template/pyraxis_lateload/transit
+	name = Z_NAME_PYRAXIS_TRANSIT
+	desc = "The road between the town and the station."
+	mappath = "modular_pyraxis/maps/pyraxis/transit.dmm"
+
+	associated_map_datum = /datum/map_z_level/pyraxis/transit
+
 /datum/map_z_level/pyraxis/transit
 	name = Z_NAME_PYRAXIS_TRANSIT
 	flags = MAP_LEVEL_CONTACT|MAP_LEVEL_PLAYER|MAP_LEVEL_SEALED|MAP_LEVEL_VORESPAWN
 	base_turf = /turf/simulated/floor/outdoors/rocks
+
+/datum/map_template/pyraxis_lateload/town
+	name = Z_NAME_PYRAXIS_TOWN
+	desc = "The town where most, if not all, workers reside."
+	mappath = "modular_pyraxis/maps/pyraxis/town.dmm"
+
+	associated_map_datum = /datum/map_z_level/pyraxis/town
 
 /datum/map_z_level/pyraxis/town
 	name = Z_NAME_PYRAXIS_TOWN
