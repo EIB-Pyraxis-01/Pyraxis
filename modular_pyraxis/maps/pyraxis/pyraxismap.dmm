@@ -20,6 +20,12 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/pyraxis/station/inside/restroom/engineering/breakroom)
 "aac" = (
@@ -863,6 +869,10 @@
 "aca" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
 	},
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/engineering/storage/overflow)
@@ -2269,10 +2279,16 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/tool)
 "agK" = (
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -2391,6 +2407,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/control)
 "ahh" = (
@@ -2429,6 +2448,12 @@
 "aho" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
 	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/firstaid/engineering)
@@ -2492,6 +2517,12 @@
 	icon_state = "4-8"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -2677,6 +2708,12 @@
 	},
 /obj/structure/disposalpipe/junction{
 	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
@@ -4540,6 +4577,12 @@
 /obj/structure/disposalpipe/junction/yjunction{
 	dir = 1
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "aoS" = (
@@ -4592,6 +4635,9 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 1
 	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
 "ape" = (
@@ -4619,6 +4665,12 @@
 	dir = 1;
 	name = "Engineering";
 	sortType = "Engineering"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -5062,7 +5114,7 @@
 	pixel_y = 5
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "aqH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
@@ -5791,6 +5843,108 @@
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood,
 /area/crew_quarters/fitness)
+"asq" = (
+/turf/simulated/wall/r_wall,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asr" = (
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"ass" = (
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/anomaly)
+"ast" = (
+/obj/machinery/alarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering/breakroom)
+"asu" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asv" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asw" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asx" = (
+/obj/effect/floor_decal/industrial/stand_clear/yellow,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asy" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asz" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asA" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering/breakroom)
+"asB" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asC" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering/breakroom)
+"asD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering/breakroom)
+"asE" = (
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/turf/simulated/floor,
+/area/space)
 "asF" = (
 /obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/visible/red{
@@ -5799,6 +5953,88 @@
 /obj/machinery/door/firedoor/glass,
 /turf/space,
 /area/engineering/atmos)
+"asG" = (
+/obj/structure/cable/orange{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"asH" = (
+/obj/structure/cable/orange{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"asI" = (
+/obj/structure/cable/orange{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor,
+/area/pyraxis/station/inside/engineering/smes/engineering)
+"asJ" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 8
+	},
+/obj/machinery/alarm{
+	dir = 4;
+	pixel_x = -26
+	},
+/turf/simulated/floor/wood,
+/area/pyraxis/station/inside/breakroom/engineering)
+"asK" = (
+/obj/structure/table/oak,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/carpet/oracarpet,
+/area/pyraxis/station/inside/breakroom/engineering)
+"asL" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering/breakroom)
+"asM" = (
+/obj/machinery/alarm{
+	dir = 4;
+	pixel_x = -26
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asN" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor,
+/area/space)
+"asO" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
 "asP" = (
 /obj/machinery/embedded_controller/radio/airlock/access_controller{
 	dir = 1;
@@ -5807,6 +6043,285 @@
 	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/cargo/hallway/mail)
+"asQ" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asR" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asS" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asT" = (
+/obj/machinery/power/apc{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24
+	},
+/obj/structure/cable/green{
+	icon_state = "0-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asU" = (
+/turf/simulated/wall,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asV" = (
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/anomaly)
+"asW" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/storage)
+"asX" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/turf/simulated/floor/tiled/techfloor,
+/area/space)
+"asY" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/space)
+"asZ" = (
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/space)
+"ata" = (
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "32-2"
+	},
+/obj/machinery/atmospherics/pipe/zpipe/up/scrubbers,
+/obj/machinery/atmospherics/pipe/zpipe/up/supply,
+/turf/simulated/floor/plating,
+/area/space)
+"atb" = (
+/obj/machinery/power/thermoregulator,
+/obj/machinery/alarm{
+	dir = 4;
+	pixel_x = -26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/storage)
+"atc" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/storage/overflow)
+"atd" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/storage/overflow)
+"ate" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/storage/overflow)
+"atf" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/storage/overflow)
+"atg" = (
+/obj/machinery/alarm{
+	dir = 8;
+	pixel_x = 26
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/storage/overflow)
+"ath" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/alarm{
+	dir = 4;
+	pixel_x = -26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/space)
+"ati" = (
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/plating,
+/area/engineering/atmos/gas_storage)
+"atj" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/eva)
+"atk" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atl" = (
+/obj/structure/cable/green{
+	icon_state = "4-9"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atm" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/eva)
+"atn" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/eva)
+"ato" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/eva)
+"atp" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/eva)
+"atq" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/tool)
+"atr" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"ats" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"att" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering)
+"atu" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/tool)
+"atv" = (
+/obj/machinery/alarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/control)
+"atw" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/tool)
 "atx" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -5814,6 +6329,39 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/icu)
+"aty" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/tool)
+"atz" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/tool)
+"atA" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/control)
+"atB" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/control)
 "atC" = (
 /obj/machinery/door/airlock/glass_command{
 	name = "Bridge"
@@ -5832,10 +6380,186 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/command/bridge/hallway/upper)
+"atD" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/control)
+"atE" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atF" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atG" = (
+/obj/structure/table/reinforced,
+/obj/machinery/firealarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/control)
+"atH" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/firstaid/engineering)
+"atI" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/firstaid/engineering)
+"atJ" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/lounge)
+"atK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/lounge)
+"atL" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atM" = (
+/obj/structure/cable/green{
+	icon_state = "2-5"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled,
+/area/space)
 "atN" = (
 /obj/structure/filingcabinet,
 /turf/simulated/floor/tiled/freezer,
 /area/space)
+"atO" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atP" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atQ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"atR" = (
+/turf/simulated/wall/r_wall,
+/area/pyraxis/station/inside/engineering/circuitry)
+"atS" = (
+/obj/effect/wingrille_spawn/reinforced,
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/circuitry)
+"atT" = (
+/turf/simulated/wall,
+/area/pyraxis/station/inside/engineering/circuitry)
+"atU" = (
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/circuitry)
+"atV" = (
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/circuitry)
+"atW" = (
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/particle)
+"atX" = (
+/obj/machinery/power/apc{
+	name = "south bump";
+	pixel_y = -24
+	},
+/obj/structure/cable/green{
+	icon_state = "0-1"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/particle)
+"atY" = (
+/obj/structure/cable/green{
+	icon_state = "2-5"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/particle)
+"atZ" = (
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/particle)
+"aua" = (
+/obj/structure/cable/green{
+	icon_state = "4-10"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/pyraxis/station/inside/engineering/particle)
 "aub" = (
 /obj/structure/table/rack/shelf,
 /obj/structure/window/phoronreinforced{
@@ -5864,6 +6588,9 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"aud" = (
+/turf/simulated/floor/reinforced,
+/area/pyraxis/station/inside/engineering/particle)
 "auI" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 9
@@ -6576,6 +7303,12 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/space)
 "baO" = (
@@ -6663,7 +7396,7 @@
 "bdl" = (
 /obj/machinery/power/port_gen/pacman/mrs,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "bdv" = (
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/breakroom/engineering)
@@ -6762,6 +7495,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "bgM" = (
@@ -6805,7 +7544,7 @@
 /obj/structure/table/steel,
 /obj/item/integrated_circuit_printer,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "bhH" = (
 /obj/structure/cable/orange{
 	icon_state = "2-5"
@@ -7000,6 +7739,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
 /turf/simulated/floor/plating,
 /area/space)
 "brD" = (
@@ -7148,7 +7893,7 @@
 	pixel_y = 9
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "bxV" = (
 /obj/structure/table/woodentable,
 /obj/item/taperecorder,
@@ -7253,6 +7998,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 8;
 	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -7425,6 +8176,12 @@
 	dir = 2;
 	icon_state = "pipe-j2"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "bGH" = (
@@ -7464,6 +8221,12 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/engineering/storage/tool)
 "bHk" = (
@@ -7478,7 +8241,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "bHV" = (
 /obj/structure/table/rack/shelf/steel,
 /obj/item/material/knife/hook,
@@ -7637,6 +8400,8 @@
 	icon_state = "1-10"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "bRB" = (
@@ -8443,7 +9208,7 @@
 /obj/structure/table/steel,
 /obj/item/storage/bag/circuits/basic,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "cAq" = (
 /obj/machinery/papershredder,
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -8470,6 +9235,12 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "cBf" = (
@@ -8526,6 +9297,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1;
 	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
@@ -8612,7 +9386,7 @@
 "cGK" = (
 /obj/structure/closet/firecloset,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "cHf" = (
 /obj/structure/closet/secure_closet/engineering_welding,
 /obj/structure/window/reinforced,
@@ -9304,7 +10078,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "dkO" = (
 /obj/structure/cable/green{
 	icon_state = "1-10"
@@ -9584,6 +10358,12 @@
 	icon_state = "pipe-c";
 	dir = 8
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/lounge)
 "dtO" = (
@@ -9784,6 +10564,13 @@
 /area/space)
 "dzS" = (
 /obj/structure/table/reinforced,
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/obj/machinery/firealarm{
+	dir = 4;
+	pixel_x = 26
+	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/firstaid/engineering)
 "dAk" = (
@@ -10040,12 +10827,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/control/power)
-"dGA" = (
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
-/turf/simulated/floor/tiled/techfloor,
-/area/space)
 "dGI" = (
 /obj/machinery/door/airlock/maintenance/common,
 /obj/structure/cable/orange{
@@ -10613,7 +11394,7 @@
 /obj/item/assembly/signaler,
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "dYH" = (
 /obj/structure/table/steel,
 /obj/machinery/camera/network/medbay{
@@ -11014,7 +11795,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/steel_ridged,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "erb" = (
 /obj/effect/landmark/start/atmostech,
 /turf/simulated/floor/plating,
@@ -11842,7 +12623,7 @@
 /obj/item/multitool,
 /obj/item/tool/screwdriver,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "eZY" = (
 /obj/structure/cable{
 	icon_state = "2-9"
@@ -12209,6 +12990,10 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
 "fnH" = (
@@ -12292,11 +13077,14 @@
 	dir = 6
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "fqh" = (
 /obj/effect/floor_decal/industrial/stand_clear/yellow,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "fqA" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 8
@@ -12425,6 +13213,12 @@
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
 	},
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/engineering)
@@ -12665,7 +13459,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "fDw" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
 /obj/machinery/alarm{
@@ -12937,7 +13731,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "fMC" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -13133,8 +13927,10 @@
 	name = "Anomaly Lab"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "fTK" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -13142,6 +13938,12 @@
 /obj/structure/disposalpipe/junction{
 	dir = 8;
 	icon_state = "pipe-j2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
@@ -13158,7 +13960,7 @@
 "fUV" = (
 /obj/structure/closet/bombcloset,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "fVf" = (
 /obj/machinery/power/smes/buildable{
 	RCon_tag = "Substation - Command"
@@ -13184,7 +13986,7 @@
 "fVs" = (
 /obj/machinery/vending/engineering,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "fVx" = (
 /obj/structure/disposalpipe/segment{
 	icon_state = "pipe-c";
@@ -13342,7 +14144,7 @@
 /obj/structure/grille,
 /obj/structure/window/plastitanium/full,
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "gan" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -13383,6 +14185,8 @@
 	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/firstaid/engineering)
 "gbZ" = (
@@ -13801,6 +14605,9 @@
 /obj/item/suit_cooling_unit,
 /obj/item/suit_cooling_unit,
 /obj/item/suit_cooling_unit,
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/eva)
 "grB" = (
@@ -13814,7 +14621,7 @@
 /area/space)
 "gsG" = (
 /turf/simulated/wall/durasteel,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "gsM" = (
 /obj/structure/window/reinforced/tinted/frosted{
 	dir = 4
@@ -14219,6 +15026,8 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/breakroom/engineering)
 "gLt" = (
@@ -14234,6 +15043,13 @@
 /obj/item/storage/firstaid/toxin{
 	pixel_x = 4;
 	pixel_y = 6
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/obj/machinery/alarm{
+	dir = 4;
+	pixel_x = -26
 	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/firstaid/engineering)
@@ -14575,7 +15391,7 @@
 	pixel_y = 6
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "gWg" = (
 /obj/machinery/computer/mecha{
 	dir = 8;
@@ -14703,7 +15519,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "ham" = (
 /obj/structure/table/rack/shelf,
 /turf/simulated/floor/tiled/kafel_full,
@@ -14754,7 +15570,7 @@
 	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "hcw" = (
 /obj/structure/cable/green{
 	icon_state = "1-4"
@@ -14765,7 +15581,7 @@
 "hcU" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "hdC" = (
 /obj/structure/cable/green{
 	icon_state = "1-4"
@@ -15117,6 +15933,12 @@
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/engineering)
 "hqK" = (
@@ -15292,6 +16114,12 @@
 	icon_state = "1-4"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /turf/simulated/floor,
@@ -15479,6 +16307,12 @@
 	icon_state = "1-8"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/kafel_full,
@@ -15724,7 +16558,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "hKB" = (
 /obj/machinery/atmospherics/unary/freezer{
 	dir = 8
@@ -16392,7 +17226,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "ijn" = (
 /obj/structure/table/reinforced,
 /obj/effect/floor_decal/spline/plain{
@@ -16477,7 +17311,7 @@
 	dir = 1
 	},
 /turf/simulated/wall/r_lead,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "iof" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 4
@@ -16846,6 +17680,8 @@
 	dir = 8;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "iHs" = (
@@ -16970,6 +17806,8 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
 "iLf" = (
@@ -17452,6 +18290,8 @@
 /obj/structure/cable/green{
 	icon_state = "2-9"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "jem" = (
@@ -17470,6 +18310,12 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/restroom/engineering)
 "jgh" = (
@@ -17675,6 +18521,8 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "jmi" = (
@@ -17728,6 +18576,9 @@
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
@@ -18159,6 +19010,12 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "jFa" = (
@@ -18201,6 +19058,12 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "2-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
@@ -18419,7 +19282,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "jMg" = (
 /obj/machinery/microwave{
 	pixel_y = 22
@@ -18904,7 +19767,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "kfY" = (
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/hallway/checkpoint)
@@ -19648,6 +20511,8 @@
 	icon_state = "pipe-c";
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/engineering/storage/overflow)
 "kJi" = (
@@ -19994,7 +20859,7 @@
 	pixel_y = 24
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "kWA" = (
 /obj/machinery/telecomms/server/presets/security,
 /turf/simulated/floor/tiled/dark{
@@ -20297,6 +21162,12 @@
 /obj/structure/disposalpipe/junction{
 	dir = 8;
 	icon_state = "pipe-j2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/breakroom/engineering)
@@ -20952,6 +21823,12 @@
 	icon_state = "5-8"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
@@ -21691,6 +22568,10 @@
 	pixel_x = 3;
 	pixel_y = 6
 	},
+/obj/machinery/firealarm{
+	dir = 1;
+	pixel_y = -26
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/eva)
 "moc" = (
@@ -21812,7 +22693,7 @@
 /obj/structure/grille,
 /obj/structure/window/plastitanium/full,
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "mrg" = (
 /obj/item/clothing/head/cone,
 /obj/item/clothing/head/cone{
@@ -22557,7 +23438,7 @@
 "mZs" = (
 /obj/machinery/particle_smasher,
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "mZw" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 1
@@ -22581,6 +23462,8 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/breakroom/engineering)
 "nad" = (
@@ -23230,6 +24113,12 @@
 	icon_state = "pipe-c";
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/tool)
 "nzR" = (
@@ -23253,8 +24142,10 @@
 /obj/structure/cable/green{
 	icon_state = "6-9"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/techfloor,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "nAr" = (
 /obj/structure/table/standard,
 /obj/item/clothing/mask/gas/clown_hat,
@@ -23303,7 +24194,7 @@
 "nCu" = (
 /obj/structure/closet/firecloset/full,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "nCT" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -23315,7 +24206,7 @@
 	dir = 9
 	},
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "nDN" = (
 /obj/machinery/computer/prisoner{
 	dir = 1;
@@ -23521,6 +24412,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "nOd" = (
@@ -23702,6 +24599,8 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "nWM" = (
@@ -23948,6 +24847,12 @@
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
 "ocE" = (
@@ -23989,7 +24894,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "odF" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
@@ -24056,7 +24961,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "ogC" = (
 /obj/structure/window/reinforced/holiday{
 	dir = 1
@@ -24998,7 +25903,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "pbf" = (
 /obj/machinery/vending/snack{
 	dir = 2
@@ -25107,6 +26012,8 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "peN" = (
@@ -25117,7 +26024,7 @@
 	dir = 9
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "peW" = (
 /obj/structure/window/maintenance_panel{
 	dir = 4
@@ -25417,7 +26324,7 @@
 	pixel_y = 11
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "ppe" = (
 /obj/structure/curtain/open/bed{
 	name = "decency curtain"
@@ -25589,12 +26496,20 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/eva)
 "pun" = (
 /obj/structure/cable/green{
 	icon_state = "2-9"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "puE" = (
@@ -25803,6 +26718,9 @@
 /area/pyraxis/station/inside/medical/morgue)
 "pBJ" = (
 /obj/structure/reagent_dispensers/fueltank/high,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/engineering/storage/overflow)
 "pCl" = (
@@ -26042,6 +26960,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 8;
 	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
@@ -26477,7 +27401,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "qal" = (
 /obj/structure/bed/chair/sofa/corp/left,
 /obj/effect/floor_decal/spline/plain{
@@ -26685,12 +27609,14 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/engineering/storage/overflow)
 "qeW" = (
 /obj/machinery/power/thermoregulator,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "qfu" = (
 /obj/structure/table/woodentable,
 /obj/item/paper_bin,
@@ -26860,7 +27786,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "qnb" = (
 /turf/simulated/floor/tiled/techfloor,
 /area/tcomfoyer)
@@ -27000,7 +27926,7 @@
 	dir = 5
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "qsu" = (
 /obj/structure/cable/green{
 	icon_state = "1-10"
@@ -27062,6 +27988,8 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "qvn" = (
@@ -27120,7 +28048,7 @@
 	},
 /obj/machinery/particle_accelerator/control_box,
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "qxU" = (
 /obj/machinery/atmospherics/pipe/simple/visible/blue,
 /obj/machinery/atmospherics/pipe/simple/visible/red{
@@ -27260,7 +28188,7 @@
 	pixel_y = 3
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "qDp" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -27268,10 +28196,15 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "qDO" = (
 /obj/machinery/rnd/destructive_analyzer,
+/obj/machinery/firealarm{
+	pixel_y = 26
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/tool)
 "qEb" = (
@@ -27526,6 +28459,8 @@
 	icon_state = "1-6"
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/space)
 "qRc" = (
@@ -27580,6 +28515,12 @@
 	req_one_access = list(10,24,29,40)
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/space)
 "qTc" = (
@@ -27914,7 +28855,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "riM" = (
 /obj/machinery/vending/weeb{
 	dir = 8;
@@ -28053,7 +28994,7 @@
 /obj/item/anomaly_scanner,
 /obj/item/anomaly_scanner,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "roA" = (
 /obj/structure/ladder,
 /turf/simulated/floor/plating,
@@ -28085,6 +29026,9 @@
 /obj/structure/disposalpipe/segment{
 	icon_state = "pipe-c";
 	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
 	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/tool)
@@ -28575,7 +29519,7 @@
 "rGT" = (
 /obj/structure/closet/radiation,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "rGU" = (
 /obj/structure/cable/green{
 	icon_state = "1-4"
@@ -29103,6 +30047,12 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/engineering)
 "sgd" = (
@@ -29114,6 +30064,12 @@
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
@@ -29188,7 +30144,7 @@
 /obj/item/cargo_scanner,
 /obj/item/cargo_scanner,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "skx" = (
 /obj/structure/table/standard{
 	name = "plastic table frame"
@@ -29409,6 +30365,8 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/engineering)
 "stB" = (
@@ -29721,6 +30679,12 @@
 	},
 /obj/structure/bed/chair/sofa/left/orange{
 	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
 	},
 /turf/simulated/floor/carpet/oracarpet,
 /area/pyraxis/station/inside/breakroom/engineering)
@@ -30035,6 +30999,12 @@
 /obj/structure/disposalpipe/junction{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/lounge)
 "sUc" = (
@@ -30197,7 +31167,7 @@
 	anchored = 1
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "sZX" = (
 /obj/machinery/door/airlock/glass_security,
 /obj/structure/disposalpipe/segment{
@@ -30711,7 +31681,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "ttE" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -31430,6 +32400,10 @@
 /obj/item/airlock_electronics,
 /obj/item/airlock_electronics,
 /obj/item/airlock_electronics,
+/obj/machinery/alarm{
+	dir = 4;
+	pixel_x = -26
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/tool)
 "tUd" = (
@@ -31511,6 +32485,9 @@
 	icon_state = "4-8"
 	},
 /obj/effect/landmark/start/engineer,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/control)
 "tXQ" = (
@@ -31625,6 +32602,12 @@
 	icon_state = "4-8"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -31827,7 +32810,7 @@
 	},
 /obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "umB" = (
 /obj/structure/table/marble,
 /obj/machinery/chemical_dispenser/bar_soft/full{
@@ -32173,7 +33156,7 @@
 	dir = 10
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "uDS" = (
 /obj/machinery/embedded_controller/radio/airlock/advanced_airlock_controller{
 	frequency = 1381;
@@ -32210,6 +33193,12 @@
 	},
 /obj/structure/cable/orange{
 	icon_state = "0-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
 	},
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/engineering)
@@ -32348,6 +33337,8 @@
 /obj/structure/cable/orange{
 	icon_state = "2-4"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/engineering)
 "uIf" = (
@@ -32418,7 +33409,7 @@
 /obj/item/clothing/head/welding,
 /obj/item/clothing/head/welding,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "uNB" = (
 /obj/machinery/door/firedoor/glass/hidden{
 	dir = 1
@@ -32460,7 +33451,7 @@
 	pixel_x = -5
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "uPx" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 4
@@ -32679,6 +33670,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 2;
 	icon_state = "pipe-c"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/space)
@@ -33175,6 +34172,12 @@
 /obj/structure/cable/green{
 	icon_state = "5-8"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/space)
 "vnQ" = (
@@ -33263,7 +34266,7 @@
 	dir = 5
 	},
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "vpI" = (
 /obj/structure/cable/green{
 	icon_state = "1-6"
@@ -33684,7 +34687,7 @@
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/item/assembly/signaler/anomaly/choice,
 /turf/simulated/floor/plating,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "vGA" = (
 /obj/structure/table/standard,
 /obj/random/tech_supply,
@@ -33827,7 +34830,7 @@
 "vLP" = (
 /obj/machinery/rnd/destructive_analyzer,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "vMc" = (
 /obj/structure/sink{
 	dir = 8;
@@ -33912,6 +34915,12 @@
 	icon_state = "1-8"
 	},
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/techfloor,
@@ -34368,7 +35377,7 @@
 /area/pyraxis/station/inside/medical/virology/entrance)
 "wdz" = (
 /turf/simulated/wall/r_lead,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "wdA" = (
 /obj/machinery/atmospherics/unary/outlet_injector{
 	frequency = 1441;
@@ -34581,6 +35590,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/breakroom/engineering)
 "wka" = (
@@ -34642,7 +35657,7 @@
 	},
 /obj/effect/floor_decal/industrial/warning/full,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/anomaly)
 "wmk" = (
 /obj/effect/floor_decal/spline/plain{
 	dir = 8
@@ -34723,7 +35738,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "wnN" = (
 /obj/machinery/seed_extractor,
 /turf/simulated/floor/tiled/hydro,
@@ -35064,6 +36079,12 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "wEg" = (
@@ -35346,6 +36367,12 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/engineering/storage)
 "wPp" = (
@@ -35622,7 +36649,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "xbV" = (
 /obj/structure/cable/green{
 	icon_state = "1-8"
@@ -36238,6 +37265,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "xBw" = (
@@ -36798,7 +37831,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/reinforced,
-/area/space)
+/area/pyraxis/station/inside/engineering/particle)
 "xVH" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Genetics Lab";
@@ -36844,7 +37877,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "xXT" = (
 /obj/machinery/atmospherics/binary/pump{
 	dir = 1
@@ -37087,7 +38120,7 @@
 /obj/structure/table/steel,
 /obj/fiftyspawner/steel,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "ygv" = (
 /obj/machinery/vending/loadout/accessory,
 /turf/simulated/floor/tiled,
@@ -37095,7 +38128,7 @@
 "yhq" = (
 /obj/machinery/vending/tool,
 /turf/simulated/floor/tiled/milspec,
-/area/space)
+/area/pyraxis/station/inside/engineering/circuitry)
 "yhI" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -76560,16 +77593,16 @@ mSe
 gUE
 vJs
 bKK
-wUH
-wUH
-wUH
-wUH
-wUH
-wUH
-wUH
-wUH
-wUH
-rAX
+asN
+asN
+asN
+asN
+asN
+asN
+asN
+asN
+asN
+asE
 fkm
 bSy
 xqZ
@@ -77085,7 +78118,7 @@ abG
 abG
 abG
 abG
-nnz
+asG
 fkm
 fkm
 bSy
@@ -77334,7 +78367,7 @@ abG
 itk
 sJx
 dMP
-dMP
+atb
 qjI
 qjI
 wFo
@@ -77601,7 +78634,7 @@ apv
 apv
 apv
 abG
-twZ
+asH
 fkm
 fkm
 mAC
@@ -78117,7 +79150,7 @@ abI
 mfb
 mfb
 abG
-abD
+asI
 abB
 abz
 mAC
@@ -78370,12 +79403,12 @@ abM
 abI
 iDu
 iDu
-abM
+asW
 abI
 mfb
 mfb
 abG
-abD
+asI
 abB
 abz
 sPA
@@ -78633,7 +79666,7 @@ abJ
 abG
 abG
 abG
-abD
+asI
 abB
 abz
 mAC
@@ -78886,7 +79919,7 @@ abI
 abI
 abJ
 gzX
-dGA
+are
 gzX
 abz
 uEA
@@ -79402,7 +80435,7 @@ abJ
 abJ
 abJ
 gzX
-dGA
+are
 gzX
 abz
 hXz
@@ -79913,17 +80946,17 @@ abT
 abP
 lSJ
 ach
-aca
+atd
 aca
 kJa
 qeV
 bRr
-dIf
+asX
 abK
 hVR
 hAj
 dDt
-dDt
+asJ
 tyR
 bOi
 wrJ
@@ -80171,8 +81204,8 @@ hjf
 abP
 fPF
 acb
-acb
-acb
+ate
+atc
 cJy
 abO
 gzX
@@ -80430,7 +81463,7 @@ abP
 lSx
 acb
 acb
-acb
+atc
 dQw
 abO
 gzX
@@ -80687,17 +81720,17 @@ gKr
 abP
 tDL
 acb
-acb
+atf
 pBJ
 bkd
 abO
-gzX
-qDp
+asZ
+arf
 dki
 clv
 apd
 sWQ
-sWQ
+asK
 jpg
 jmm
 wrJ
@@ -80950,7 +81983,7 @@ mmr
 mmr
 abO
 gzX
-qDp
+arf
 dki
 clv
 cdK
@@ -81202,13 +82235,13 @@ chI
 dPc
 abP
 vEp
-acb
+atg
 eYK
 mmr
 mmr
 abO
 gzX
-qDp
+arf
 dki
 clv
 bdv
@@ -81466,7 +82499,7 @@ abP
 abP
 abP
 gzX
-qDp
+arf
 abK
 bZG
 xyq
@@ -81724,7 +82757,7 @@ abQ
 cPX
 cwo
 gzX
-qDp
+arf
 abA
 abA
 abA
@@ -81982,7 +83015,7 @@ abQ
 qIM
 fkm
 gzX
-qDp
+arf
 abA
 abH
 aac
@@ -82233,20 +83266,20 @@ aci
 aci
 aci
 abV
-abU
+ati
 abU
 abU
 abQ
 abQ
 abQ
 gzX
-qDp
+arf
 abA
 abA
 abA
 cJG
 abF
-abC
+asC
 aby
 abx
 abw
@@ -82503,10 +83536,10 @@ abA
 abH
 aac
 abC
-aby
-aby
-aby
-aby
+asL
+asD
+asA
+ast
 abw
 fkm
 mAC
@@ -82756,7 +83789,7 @@ xEE
 xEE
 abQ
 gzX
-qDp
+arf
 abA
 abA
 abA
@@ -83014,7 +84047,7 @@ xEE
 xEE
 abQ
 gzX
-qDp
+arf
 nRn
 fkm
 abw
@@ -83272,7 +84305,7 @@ abV
 abV
 abQ
 gzX
-qDp
+arf
 xRo
 fkm
 fkm
@@ -84047,18 +85080,18 @@ abW
 dCd
 qsu
 qDp
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
 fkm
 fkm
 bSy
@@ -84304,19 +85337,19 @@ acd
 rHH
 abR
 xdQ
-qDp
-bSy
+arf
+asU
 dYG
 poy
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-nRn
+asr
+asM
+asr
+asr
+asr
+asr
+asr
+asr
+asq
 fkm
 fkm
 bSy
@@ -84562,19 +85595,19 @@ tlE
 abX
 abR
 xdQ
-qDp
-bSy
+arf
+asU
 eZN
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
+asr
+asO
+asr
+asr
+asr
+asu
 nCT
 ijc
 ijc
-nRn
+asq
 fkm
 fkm
 bSy
@@ -84820,19 +85853,19 @@ kjJ
 juN
 abS
 xdQ
-qDp
-bSy
+arf
+asU
 vLP
-cCs
-cCs
+asr
+asy
 sZt
-cCs
+asr
 wlQ
 fqh
 dkL
 hcU
-fkm
-nRn
+ass
+asq
 fkm
 fkm
 bSy
@@ -85079,18 +86112,18 @@ ukj
 abT
 xdQ
 bgD
-bSy
-bSy
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
+asU
+asU
+asr
+asy
+asr
+asr
+asr
+asv
 vpy
 hKv
 hKv
-nRn
+asq
 fkm
 fkm
 bSy
@@ -85336,19 +86369,19 @@ fCT
 abY
 abT
 xdQ
-qDp
+asY
 nAq
 fTs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
+asB
+asQ
+asB
+asB
+asB
+asw
 nCT
 ijc
 ijc
-nRn
+asq
 fkm
 fkm
 bSy
@@ -85595,18 +86628,18 @@ abY
 abT
 xdQ
 fTK
-nqb
+asV
 kfV
 hbM
-cCs
+asv
 sZt
-cCs
+asr
 wlQ
-fqh
+asx
 dkL
 vGl
-fkm
-nRn
+ass
+asq
 fkm
 fkm
 bSy
@@ -85852,19 +86885,19 @@ abT
 abT
 abT
 xdQ
-qDp
-bSy
-bSy
+arf
+asU
+asU
 jLV
-cCs
-cCs
-cCs
-cCs
-cCs
+asv
+asr
+asr
+asr
+asy
 vpy
 hKv
 hKv
-nRn
+asq
 fkm
 fkm
 bSy
@@ -86104,25 +87137,25 @@ abT
 brx
 nqb
 nqb
-nqb
+ath
 nqb
 nqb
 nqb
 nqb
 txs
-qDp
-bSy
+arf
+asU
 rou
-wbx
-cCs
-cCs
-cCs
-cCs
-cCs
+asS
+asv
+asr
+asr
+asr
+asy
 nCT
 ijc
 ijc
-nRn
+asq
 fkm
 fkm
 bSy
@@ -86369,18 +87402,18 @@ gzX
 gzX
 jEP
 pKi
-bSy
+asU
 sks
-wbx
-cCs
+asS
+asv
 sZt
-cCs
+asr
 wlQ
-fqh
+asx
 dkL
 hcU
-fkm
-nRn
+ass
+asq
 fkm
 fkm
 bSy
@@ -86627,18 +87660,18 @@ mBS
 nRn
 baE
 nRn
-nRn
+asq
 nCu
-wbx
-cCs
-cCs
-cCs
-cCs
-cCs
+asS
+asR
+asr
+asr
+asr
+asz
 vpy
 hKv
 hKv
-nRn
+asq
 fkm
 fkm
 bSy
@@ -86882,21 +87915,21 @@ fkm
 fkm
 fkm
 mBS
-cwS
+ata
 bry
 fkm
-nRn
+asq
 fUV
-ahF
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-nRn
+asT
+asr
+asr
+asr
+asr
+asr
+asr
+asr
+asr
+asq
 fkm
 fkm
 bSy
@@ -87143,18 +88176,18 @@ mBS
 fkm
 dMH
 fkm
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
-nRn
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
+asq
 fkm
 fkm
 bSy
@@ -144929,7 +145962,7 @@ ahN
 ahL
 ahH
 ahB
-ahz
+atJ
 ahx
 agX
 agX
@@ -145452,7 +146485,7 @@ ahl
 agT
 ahg
 agT
-agT
+atv
 qzf
 nks
 qEb
@@ -145708,7 +146741,7 @@ ahq
 ahq
 ahl
 eji
-ahg
+atA
 agT
 agU
 qzf
@@ -146224,7 +147257,7 @@ ahq
 ahq
 ahl
 cPo
-ahg
+atB
 aha
 vYZ
 qzf
@@ -146477,12 +147510,12 @@ ahq
 ahq
 ahz
 ahC
-ahq
+atK
 ahq
 ahr
 agR
-agU
-ahg
+atG
+atD
 agT
 agU
 qzf
@@ -146735,7 +147768,7 @@ ahO
 ahq
 ahz
 ahD
-ahq
+atK
 ahq
 nRn
 nRn
@@ -146998,7 +148031,7 @@ nRn
 nRn
 stS
 stS
-iWN
+atE
 stS
 stS
 stS
@@ -147251,21 +148284,21 @@ ahO
 stS
 lVe
 pSB
-stS
+atL
 stS
 stS
 stS
 not
-wOI
+atF
 jei
-wOI
-wOI
-wOI
-wOI
+aaG
+ats
+aaG
+aaG
 peA
-wOI
+aaG
 nWE
-fWZ
+aaJ
 stS
 nRn
 agp
@@ -147781,7 +148814,7 @@ agH
 nRn
 nRn
 jls
-hIn
+aaN
 qpt
 agw
 agw
@@ -148033,13 +149066,13 @@ vqF
 agL
 ahb
 agV
-agQ
+att
 agM
 agH
 fkm
 nRn
 aIH
-hIn
+aaN
 dQm
 agw
 svk
@@ -148297,7 +149330,7 @@ agH
 xrs
 nRn
 aIH
-hIn
+aaN
 dQm
 agw
 agu
@@ -148555,7 +149588,7 @@ agH
 mAC
 nRn
 aIH
-hIn
+aaN
 dQm
 agw
 agw
@@ -148813,7 +149846,7 @@ agH
 mAC
 nRn
 aIH
-hIn
+aaN
 eaJ
 agy
 agu
@@ -149071,7 +150104,7 @@ agH
 mAC
 nRn
 aIH
-hIn
+aaN
 stS
 kNG
 kHP
@@ -149329,7 +150362,7 @@ agH
 kVb
 nRn
 aIH
-hIn
+aaN
 stS
 agu
 agu
@@ -149845,7 +150878,7 @@ agI
 rMD
 agD
 stS
-hIn
+aaN
 stS
 agu
 agu
@@ -150103,7 +151136,7 @@ agI
 agF
 agD
 wun
-hIn
+aaN
 not
 rcz
 agu
@@ -150354,10 +151387,10 @@ ahi
 ahi
 agP
 qdn
-agI
+atw
 vri
 jol
-agI
+atq
 opv
 agD
 stS
@@ -150612,14 +151645,14 @@ gLu
 qXw
 agP
 mEJ
-agI
+aty
 cHf
 bSI
 agJ
 nsS
 agD
 stS
-hIn
+aaN
 stS
 agw
 agw
@@ -150866,18 +151899,18 @@ ukm
 stS
 ahy
 tHa
-ahj
+atH
 ahj
 agP
 aNR
-agI
+aty
 gjD
 esd
 agK
 unh
 agD
 stS
-hIn
+aaN
 stS
 agw
 agu
@@ -151120,22 +152153,22 @@ stS
 stS
 stS
 stS
-ukm
-not
+atO
+atM
 gbS
-aho
+atI
 aho
 ahk
 agP
 qDO
-agI
+aty
 fxN
 wni
 agK
 vjh
 agD
 stS
-hIn
+aaN
 stS
 agw
 dGu
@@ -151386,14 +152419,14 @@ dzS
 oLG
 agP
 bxz
-agI
-agI
+atz
+atu
 nzo
 rpm
 ksa
 agD
 stS
-hIn
+aaN
 stS
 agw
 agw
@@ -151633,9 +152666,9 @@ fkm
 bSy
 stS
 dDK
-dcQ
-dcQ
-dcQ
+aaI
+aaI
+aaI
 iGZ
 stS
 ahi
@@ -151651,7 +152684,7 @@ agG
 agG
 agD
 stS
-hIn
+aaN
 stS
 nRn
 agp
@@ -151894,7 +152927,7 @@ lUo
 bSy
 bSy
 stS
-iWN
+atP
 stS
 stS
 stS
@@ -151904,12 +152937,12 @@ stS
 stS
 stS
 dbr
-ukm
+atr
 stS
 stS
 stS
 stS
-hIn
+aaN
 stS
 nRn
 agp
@@ -152152,21 +153185,21 @@ gfv
 aar
 bSy
 stS
-stS
+atQ
 pun
-wOI
-wOI
-wOI
-wOI
-wOI
-wOI
+aaG
+aaG
+aaG
+aaG
+aaG
+aaG
 jlM
-dcQ
+aaI
 aph
-dcQ
+aaI
 qQC
-dcQ
-dcQ
+atk
+aaI
 bAO
 stS
 nRn
@@ -152423,7 +153456,7 @@ stS
 stS
 stS
 stS
-lut
+atl
 stS
 stS
 stS
@@ -152939,7 +153972,7 @@ stS
 agA
 uik
 agC
-agE
+atm
 agC
 xtR
 agz
@@ -153197,7 +154230,7 @@ stS
 agA
 vFz
 agC
-agE
+atn
 agC
 urN
 agz
@@ -153455,7 +154488,7 @@ stS
 agA
 grt
 agC
-agE
+atn
 agC
 onq
 agz
@@ -153712,9 +154745,9 @@ stS
 stS
 agA
 pBb
-agC
-agE
-agC
+atp
+ato
+atj
 ofG
 agz
 jqH
@@ -215103,10 +216136,10 @@ gsG
 gsG
 gsG
 gsG
-cCs
-cCs
-cCs
-cCs
+atW
+atW
+atW
+atW
 aqG
 bxU
 bdl
@@ -215356,18 +216389,18 @@ aIK
 aIK
 wdz
 gsG
-cCs
-cCs
+atW
+atW
 qBN
 qeW
 gae
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
+atW
+atW
+atW
+atW
+atW
+atW
+atW
 wdz
 stS
 aaN
@@ -215614,18 +216647,18 @@ aIK
 aIK
 wdz
 gsG
-aIK
-aIK
-aIK
-aIK
+aud
+aud
+aud
+aud
 mrf
-aIK
-aIK
+aud
+aud
 peN
 ogy
 ogy
 uDp
-cCs
+atW
 wdz
 stS
 roP
@@ -215873,17 +216906,17 @@ aIK
 wdz
 gsG
 mZs
-aIK
-aIK
-aIK
-aIK
-aIK
-aIK
+aud
+aud
+aud
+aud
+aud
+aud
 fLw
 bHn
 tto
 odD
-cCs
+atW
 wdz
 stS
 aaN
@@ -216130,18 +217163,18 @@ aIK
 aIK
 wdz
 gsG
-aIK
-aIK
-aIK
-aIK
+aud
+aud
+aud
+aud
 mrf
-aIK
-aIK
+aud
+aud
 qrZ
 xVC
 qxQ
 fpG
-cCs
+atW
 wdz
 stS
 aaN
@@ -216389,17 +217422,17 @@ aIK
 wdz
 gsG
 rhH
-cCs
-cCs
-cCs
+atW
+atW
+atW
 gae
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
+atW
+atW
+atW
+atW
+atW
+atW
+atW
 wdz
 stS
 aaN
@@ -216651,13 +217684,13 @@ gsG
 gsG
 gsG
 gsG
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
-cCs
+atW
+atW
+atW
+atW
+atW
+atW
+atW
 wdz
 stS
 aaN
@@ -216910,12 +217943,12 @@ wdz
 wdz
 wdz
 rGT
-cCs
-cCs
-vlY
+atW
+atW
+atY
 fDa
 fDa
-vEQ
+atX
 wdz
 stS
 aaN
@@ -217168,12 +218201,12 @@ vqF
 vqF
 wdz
 rGT
-cCs
-wpF
-cCs
-cCs
-cCs
-cCs
+atW
+aua
+atW
+atW
+atW
+atW
 wdz
 stS
 aaN
@@ -217426,9 +218459,9 @@ pDI
 pDI
 wdz
 cGK
-cCs
+atW
 qmw
-jzD
+atZ
 qae
 wnu
 uNk
@@ -218723,14 +219756,14 @@ fkm
 mBS
 mBS
 nRn
-nRn
-bSy
+atR
+atT
 xbQ
-bSy
-bSy
-bSy
-bSy
-nRn
+atT
+atT
+atT
+atT
+atR
 aIK
 aIK
 aIK
@@ -218981,14 +220014,14 @@ vqF
 vqF
 mBS
 fkm
-nRn
+atR
 ulB
 haj
-cCs
+atU
 gWa
 bhA
 uPs
-nRn
+atR
 aIK
 aIK
 aIK
@@ -219239,14 +220272,14 @@ vqF
 vqF
 mBS
 fkm
-nRn
+atR
 kVY
-fvv
-cCs
-cCs
+atV
+atU
+atU
 xXD
 czY
-qtd
+atS
 aIK
 aIK
 aIK
@@ -219497,14 +220530,14 @@ vqF
 vqF
 mBS
 gqT
-nRn
+atR
 yhq
-cCs
-cCs
-cCs
-cCs
+atU
+atU
+atU
+atU
 ygl
-qtd
+atS
 aIK
 aIK
 aIK
@@ -219755,14 +220788,14 @@ vqF
 vqF
 mBS
 mAC
-nRn
+atR
 fVs
-cCs
-cCs
-cCs
-cCs
-cCs
-qtd
+atU
+atU
+atU
+atU
+atU
+atS
 aIK
 aIK
 aIK
@@ -220013,14 +221046,14 @@ mBS
 mBS
 mBS
 mAC
-nRn
+atR
 gWa
 paL
-cCs
-cCs
-cCs
-cCs
-qtd
+atU
+atU
+atU
+atU
+atS
 aIK
 aIK
 aIK
@@ -220271,14 +221304,14 @@ tZu
 tZu
 tZu
 qhr
-nRn
+atR
 bhA
 uPs
 czY
 ygl
-cCs
-cCs
-nRn
+atU
+atU
+atR
 aIK
 aIK
 aIK
@@ -220529,14 +221562,14 @@ nRn
 nRn
 nRn
 nRn
-nRn
-nRn
-qtd
-qtd
-qtd
-qtd
-nRn
-nRn
+atR
+atR
+atS
+atS
+atS
+atS
+atR
+atR
 aIK
 aIK
 aIK
