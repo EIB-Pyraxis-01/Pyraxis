@@ -155,6 +155,32 @@
 
 // *Civilian
 
+/area/pyraxis/station/inside/civilian/kitchen
+	name = "Kitchen"
+	icon_state = "kitchen"
+
+/area/pyraxis/station/inside/civilian/kitchen/freezer
+	name = "Freezer"
+
+/area/pyraxis/station/inside/civilian/dinner
+	name = "Dinner"
+
+/area/pyraxis/station/inside/civilian/bar
+	icon_state = "bar"
+	name = "Bar"
+
+/area/pyraxis/station/inside/civilian/bar
+	name = "Bar Backroom"
+
+/area/pyraxis/station/inside/civilian/botany
+	icon_state = "hydro"
+	name = "Hydroponics"
+
+/area/pyraxis/station/inside/civilian/stage
+	name = "Stage"
+
+/area/pyraxis/station/inside/civilian/stage/back
+	name = "Backstage"
 
 // *Cargo
 /area/pyraxis/station/inside/cargo/lounge
@@ -315,9 +341,11 @@
 
 /area/pyraxis/station/inside/command/heads/qm
 	name = "Quartermaster's Office"
+	icon_state = "quartoffice"
 
 /area/pyraxis/station/inside/command/heads/cmo
 	name = "Chief Medical Officer's Office"
+	icon_state = "CMO"
 
 /area/pyraxis/station/inside/command/heads/hop
 	name = "Head of Personnel's Office"
@@ -402,6 +430,7 @@
 	name = "Surgery Storage"
 
 /area/pyraxis/station/inside/medical/robotics
+	icon_state = "robotics"
 	name = "Robotics"
 
 /area/pyraxis/station/inside/medical/icu
@@ -539,6 +568,7 @@
 	name = "Engine Ground"
 
 /area/pyraxis/station/inside/engineering/anomaly
+	icon_state = "anolab"
 	name = "Anomaly Lab"
 
 // *Atmospherics
