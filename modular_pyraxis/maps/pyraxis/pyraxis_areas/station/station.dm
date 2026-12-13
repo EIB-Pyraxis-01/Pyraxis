@@ -41,6 +41,9 @@
 /area/pyraxis/station/inside/firstaid/civilian
 	name = "Civilian First Aid Station"
 
+/area/pyraxis/station/inside/firstaid/civilian/dorms
+	name = "Dormitories First Aid Station"
+
 /area/pyraxis/station/inside/firstaid/civilian/synth
 	name = "Synthetic First Aid Station"
 
@@ -107,6 +110,12 @@
 /area/pyraxis/station/inside/restroom/kitchen
 	name = "Kitchen Restroom"
 
+/area/pyraxis/station/inside/restroom/pool
+	name = "Pool Restroom"
+
+/area/pyraxis/station/inside/restroom/afterdark
+	name = "Afterdark Restroom"
+
 // *Break rooms
 
 /area/pyraxis/station/inside/breakroom
@@ -137,3 +146,80 @@
 
 /area/pyraxis/station/inside/hallway/past_checkpoint
 	name = "East Security Hallway"
+
+// Dorms
+
+/area/pyraxis/station/inside/dorms
+	name = "Dormitory One"
+
+/area/pyraxis/station/inside/dorms/two
+	name = "Dormitory Two"
+
+/area/pyraxis/station/inside/dorms/three
+	name = "Dormitory Three"
+
+/area/pyraxis/station/inside/dorms/four
+	name = "Dormitory Four"
+
+/area/pyraxis/station/inside/dorms/five
+	name = "Dormitory Five"
+
+/area/pyraxis/station/inside/washroom
+	name = "Public Washroom"
+
+/area/pyraxis/station/inside/washroom/pool
+	name = "Pool Washroom"
+
+/area/pyraxis/station/inside/tools
+	name = "Public Tool Storage"
+
+/area/pyraxis/station/inside/gallery
+	name = "Art Gallery"
+
+/area/pyraxis/station/inside/gaming
+	name = "Arcade"
+
+/area/pyraxis/station/inside/pool
+	name = "Pool"
+
+/area/pyraxis/station/inside/pool/sauna
+	name = "Sauna Room One"
+
+/area/pyraxis/station/inside/pool/sauna/two
+	name = "Sauna Room Two"
+
+/area/pyraxis/station/inside/septic
+	name = "Septic Tank"
+
+/area/pyraxis/station/inside/septic/upper
+	name = "Septic Tank Access"
+
+/area/pyraxis/station/inside/mountain/lower/medical
+	name = "Lower Mountain - Medical"
+
+/area/pyraxis/station/inside/mountain/lower/telecomm
+	name = "Lower Mountain - Telecomm"
+
+/area/pyraxis/station/inside/mountain/upper/medical
+	name = "Upper Mountain - Medical"
+
+/area/pyraxis/station/inside/mountain/upper/telecomm
+	name = "Upper Mountain - Telecomm"
+
+/area/pyraxis/station/outside/rooftops
+	name = "Rooftops"
+
+/area/pyraxis/station/outside/rooftops/cargo
+	name = "Cargo Rooftops"
+
+/area/pyraxis/station/outside/rooftops/civilian
+	name = "Civilian Rooftops"
+
+/area/pyraxis/station/outside/rooftops/command
+	name = "Command Rooftops"
+
+/area/pyraxis/station/outside/rooftops/engineering
+	name = "Engineering Rooftops"
+
+/area/pyraxis/station/outside/rooftops/security
+	name = "Security Rooftops"

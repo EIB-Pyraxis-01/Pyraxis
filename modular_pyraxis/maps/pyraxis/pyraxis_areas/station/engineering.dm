@@ -56,6 +56,30 @@
 	icon_state = "anolab"
 	name = "Anomaly Lab"
 
+/area/pyraxis/station/inside/engineering/eva
+	name = "Engineering EVA"
+
+/area/pyraxis/station/inside/engineering/entryway
+	name = "Engineering Entryway"
+
+/area/pyraxis/station/inside/engineering/hallway
+	name = "Power Distribution Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/garage
+	name = "Garage Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/tool
+	name = "Tool Storage Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/power
+	name = "Power Control Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/lab
+	name = "Engineering Laboratory Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/solar
+	name = "Engineering Solars Hallway"
+
 // *Atmospherics
 /area/pyraxis/station/inside/engineering/atmos
 	icon_state = "atmos"
