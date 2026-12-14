@@ -3402,9 +3402,7 @@
 "akw" = (
 /obj/machinery/door/airlock/maintenance_hatch{
 	frequency = 1381;
-	icon_state = "door_locked";
 	id_tag = "server_access_outer";
-	locked = 1;
 	name = "Telecoms Server Access";
 	req_one_access = list(52,56,61)
 	},
@@ -3412,6 +3410,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-6"
 	},
+/obj/effect/mapping_helpers/airlock/locked,
 /turf/simulated/floor/plating,
 /area/tcomfoyer)
 "akx" = (
@@ -25768,7 +25767,6 @@
 "lAk" = (
 /obj/machinery/door/airlock/hatch{
 	name = "Telecoms Access";
-	req_access = newlist();
 	req_one_access = list(52,56,61)
 	},
 /obj/structure/cable/green{
@@ -33656,7 +33654,6 @@
 "rAn" = (
 /obj/machinery/door/airlock/hatch{
 	name = "Telecoms Power Control";
-	req_access = newlist();
 	req_one_access = list(52,56,61)
 	},
 /obj/structure/cable/green{
@@ -37500,10 +37497,9 @@
 /obj/machinery/door/airlock/hatch{
 	name = "Telecoms";
 	req_one_access = list(52,56,61);
-	locked = 1;
-	icon_state = "door_locked";
 	id_tag = "tcomext"
 	},
+/obj/effect/mapping_helpers/airlock/locked,
 /turf/simulated/floor/plating,
 /area/tcommsat/entrance/actually)
 "uAy" = (
@@ -40078,12 +40074,11 @@
 	},
 /obj/machinery/door/airlock/maintenance_hatch{
 	frequency = 1381;
-	icon_state = "door_locked";
 	id_tag = "server_access_inner";
-	locked = 1;
 	name = "Telecoms Server Access";
 	req_one_access = list(52,56,61)
 	},
+/obj/effect/mapping_helpers/airlock/locked,
 /turf/simulated/floor/plating,
 /area/tcommsat/chamber)
 "wmW" = (
