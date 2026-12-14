@@ -1483,7 +1483,7 @@
 "adJ" = (
 /obj/machinery/door/airlock/medical{
 	name = "Autosleever";
-	req_access = list(5)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -1495,6 +1495,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/resleeve/auto)
 "adK" = (
@@ -10705,6 +10706,16 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/genetics)
+"aGv" = (
+/obj/machinery/door/window/westright{
+	name = "Virology Isolation Room Two"
+	},
+/obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/medical/virology{
+	apply_to_windoors = 1
+	},
+/turf/simulated/floor/tiled/steel_grid,
+/area/pyraxis/station/inside/medical/virology)
 "aGT" = (
 /obj/machinery/door/airlock/silver{
 	name = "Toilet"
@@ -14607,7 +14618,8 @@
 /obj/machinery/door/airlock/glass_medical/polarized{
 	id_tag = "ResleevingDoor";
 	id_tint = "resleeve_tint";
-	name = "Resleeving Room"
+	name = "Resleeving Room";
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -14616,6 +14628,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/resleeve)
 "dEv" = (
@@ -16872,12 +16885,14 @@
 /area/pyraxis/station/inside/engineering/smes)
 "fkl" = (
 /obj/machinery/door/airlock/glass_medical{
-	name = "Robotics"
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/robotics)
 "fkm" = (
@@ -18362,10 +18377,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/command/bridge/hallway)
 "gkW" = (
-/obj/machinery/door/airlock/glass_medical{
-	name = "Medical Reception";
-	req_access = list(5)
-	},
+/obj/machinery/door/airlock/glass_medical,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
@@ -18379,6 +18391,8 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/reception)
 "glF" = (
@@ -20985,6 +20999,9 @@
 	dir = 2;
 	layer = 5
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/reception)
 "ibR" = (
@@ -21013,11 +21030,11 @@
 /obj/machinery/door/airlock/multi_tile/glass{
 	id_tag = "MedbayFoyer";
 	name = "Medbay";
-	req_access = list(5);
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/hallway)
 "icl" = (
@@ -21227,7 +21244,6 @@
 /area/pyraxis/station/inside/medical/virology)
 "ilM" = (
 /obj/machinery/door/airlock/medical{
-	name = "Morgue";
 	req_one_access = list(5,6,52)
 	},
 /obj/structure/cable/green{
@@ -21237,6 +21253,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/medical/morgue)
 "ilP" = (
@@ -22446,6 +22463,9 @@
 	req_access = list(39)
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/medical/virology{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/pyraxis/station/inside/medical/virology)
 "jlc" = (
@@ -22947,7 +22967,7 @@
 /obj/machinery/door/airlock/glass_command/polarized{
 	id_tag = "cmo_office";
 	name = "Chief Medical Officer";
-	req_one_access = list(19,40)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -22956,6 +22976,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/medical/cmo,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/command/heads/cmo)
 "jEP" = (
@@ -24075,7 +24097,9 @@
 /area/pyraxis/station/inside/civilian/stage)
 "ksR" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_one_access = null
+	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
@@ -24088,6 +24112,8 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/breakroom/medical)
 "ksS" = (
@@ -25269,9 +25295,10 @@
 "lmi" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Genetics Pen";
-	req_access = list(9)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/science/genetics,
 /turf/simulated/floor/grass,
 /area/pyraxis/station/inside/medical/genetics)
 "lmA" = (
@@ -26121,8 +26148,7 @@
 "lVJ" = (
 /obj/machinery/door/airlock/glass_medical/polarized{
 	id_tint = "patient_room_b";
-	name = "Patient Room B";
-	req_one_access = list(5,19,40)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -26131,6 +26157,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/cmo,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/patientroom/pr_b)
 "lWh" = (
@@ -26485,7 +26515,9 @@
 /turf/simulated/floor/tiled/kafel_full,
 /area/pyraxis/station/inside/restroom/security/breakroom)
 "mld" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_one_access = null
+	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -26493,6 +26525,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/medical/chemistry,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/chemistry)
 "mlB" = (
@@ -26653,12 +26687,11 @@
 /area/pyraxis/station/inside/civilian/kitchen)
 "mqq" = (
 /obj/machinery/door/airlock/multi_tile/glass{
-	id_tag = "ICU_South";
-	name = "Intensive Care Unit";
-	req_access = list(5);
-	req_one_access = list(5)
+	id_tag = "ICU_South"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/icu)
 "mqt" = (
@@ -28445,13 +28478,18 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "nOd" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	name = null;
+	req_one_access = null
+	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/storage)
 "nOB" = (
@@ -30716,8 +30754,7 @@
 "pAR" = (
 /obj/machinery/door/airlock/glass_medical/polarized{
 	id_tint = "patient_room_a";
-	name = "Patient Room A";
-	req_one_access = list(5,19,40)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -30729,6 +30766,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/cmo,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/patientroom/pr_a)
 "pAY" = (
@@ -31532,7 +31573,10 @@
 /turf/simulated/floor/tiled/milspec,
 /area/pyraxis/station/inside/lockerroom/medical)
 "qcD" = (
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	name = null;
+	req_one_access = null
+	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -31540,6 +31584,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/medical/storage)
 "qcF" = (
@@ -33030,10 +33076,14 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_one_access = null
+	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/surgery,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/surgery/surgery1)
 "rmL" = (
@@ -35248,7 +35298,8 @@
 "sZi" = (
 /obj/machinery/door/airlock/medical{
 	id_tag = "MedicalRecovery";
-	name = "Recovery Room"
+	name = "Recovery Room";
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -35260,6 +35311,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/ward)
 "sZs" = (
@@ -35452,11 +35504,11 @@
 /area/pyraxis/station/inside/civilian/stage)
 "tfL" = (
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 2;
-	name = "Intensive Care Unit";
-	req_one_access = list(5)
+	dir = 2
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/icu)
 "tgc" = (
@@ -36485,6 +36537,9 @@
 	layer = 5
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/medical/chemistry{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/chemistry)
 "tSH" = (
@@ -40482,7 +40537,7 @@
 /area/space)
 "wOj" = (
 /obj/machinery/door/airlock/glass_medical{
-	name = "Medical Locker Room"
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -40490,6 +40545,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/medical/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/lockerroom/medical)
 "wOo" = (
@@ -41800,13 +41857,17 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/door/airlock/glass_medical,
+/obj/machinery/door/airlock/glass_medical{
+	req_one_access = null
+	},
 /obj/structure/cable/green{
 	icon_state = "6-8"
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/medical/surgery,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/surgery/surgery2)
 "xPM" = (
@@ -42011,7 +42072,7 @@
 "xVH" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Genetics Lab";
-	req_access = list(9)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -42019,6 +42080,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/science/genetics,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/genetics)
 "xVO" = (
@@ -42139,8 +42201,7 @@
 "ybi" = (
 /obj/machinery/door/airlock/glass_medical/polarized{
 	id_tint = "patient_room_c";
-	name = "Patient Room C";
-	req_one_access = list(5,19,40)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -42149,6 +42210,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/cmo,
+/obj/effect/mapping_helpers/airlock/access/any/command/general,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/patientroom/pr_c)
 "ybH" = (
@@ -42169,6 +42234,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/examination)
 "yce" = (
@@ -63897,10 +63965,10 @@ sLq
 tgi
 myz
 beu
-jkA
+aGv
 nyC
 beu
-jkA
+aGv
 nyC
 beu
 jkA
@@ -66479,7 +66547,7 @@ myz
 myz
 beu
 beu
-jkA
+aGv
 beu
 beu
 aeo
