@@ -72,6 +72,12 @@
 /area/pyraxis/station/inside/security/hallway/under
 	name = "Security Underground Hallway"
 
+/area/pyraxis/station/inside/security/hallway/detective
+	name = "Forensics Hallway"
+
+/area/pyraxis/station/inside/security/hallway/hos
+	name = "Head Of Security Hallway"
+
 // *Security fences
 /area/pyraxis/station/outside/security/border
 	name = "North Fence"

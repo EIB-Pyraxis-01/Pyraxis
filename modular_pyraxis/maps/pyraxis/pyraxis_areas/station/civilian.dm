@@ -74,6 +74,12 @@
 /area/pyraxis/station/inside/civilian/hallway/elevator
 	name = "Civilian Elevator Hallway"
 
+/area/pyraxis/station/inside/civilian/hallway/entertainment
+	name = "Entertainment Hallway"
+
+/area/pyraxis/station/inside/civilian/hallway/pool
+	name = "Pool Hallway"
+
 /area/pyraxis/station/inside/civilian/eva
 	name = "Public EVA"
 

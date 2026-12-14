@@ -1,19 +1,46 @@
 /turf/simulated/floor/outdoors/grass/sif/seasonal
-	var/snow_chance = 10
+	turf_layers = list(
+		/turf/simulated/floor/outdoors/rocks,
+		/turf/simulated/floor/outdoors/newdirt
+	)
 
 /turf/simulated/floor/outdoors/grass/sif/seasonal/LateInitialize()
-
 	switch(GLOB.world_time_season)
 		if("spring")
-			snow_chance = 25
+			if(prob(75))
+				return
 		if("summer")
-			snow_chance = 5
+			if(prob(90))
+				return
 		if("autumn")
-			snow_chance = 10
+			if(prob(85))
+				return
 		if("winter")
-			snow_chance = 75
+			if(prob(25))
+				return
 
-	if(prob(snow_chance))
-		chill()
+	chill()
+	. = ..()
 
+/turf/simulated/floor/outdoors/newdirt/seasonal
+	turf_layers = list(
+		/turf/simulated/floor/outdoors/rocks
+	)
+
+/turf/simulated/floor/outdoors/newdirt/seasonal/LateInitialize()
+	switch(GLOB.world_time_season)
+		if("spring")
+			if(prob(75))
+				return
+		if("summer")
+			if(prob(90))
+				return
+		if("autumn")
+			if(prob(85))
+				return
+		if("winter")
+			if(prob(25))
+				return
+
+	chill()
 	. = ..()

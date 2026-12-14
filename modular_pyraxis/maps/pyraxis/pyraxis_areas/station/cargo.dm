@@ -42,6 +42,9 @@
 /area/pyraxis/station/inside/cargo/hallway/mail
 	name = "Mail Hallway"
 
+/area/pyraxis/station/inside/cargo/hallway/mining
+	name = "Mining Hallway"
+
 /area/pyraxis/station/inside/cargo/hallway/trash
 	name = "Exports Hallway"
 

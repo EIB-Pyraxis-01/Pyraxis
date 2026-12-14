@@ -195,16 +195,16 @@
 	name = "Septic Tank Access"
 
 /area/pyraxis/station/inside/mountain/lower/medical
-	name = "Lower Mountain - Medical"
+	name = "Lower Mountain - Near Medical"
 
 /area/pyraxis/station/inside/mountain/lower/telecomm
-	name = "Lower Mountain - Telecomm"
+	name = "Lower Mountain - Near Telecomms"
 
 /area/pyraxis/station/inside/mountain/upper/medical
 	name = "Upper Mountain - Medical"
 
 /area/pyraxis/station/inside/mountain/upper/telecomm
-	name = "Upper Mountain - Telecomm"
+	name = "Upper Mountain - Near Telecomms"
 
 /area/pyraxis/station/outside/rooftops
 	name = "Rooftops"
@@ -223,3 +223,15 @@
 
 /area/pyraxis/station/outside/rooftops/security
 	name = "Security Rooftops"
+
+/area/pyraxis/station/inside/telecomms
+	name = "Telecomms Central Chamber"
+
+/area/pyraxis/station/inside/telecomms/foyer
+	name = "Telecomms Foyer"
+
+/area/pyraxis/station/inside/telecomms/control
+	name = "Telecomms Control Room"
+
+/area/pyraxis/station/inside/telecomms/entrance
+	name = "Telecomms Entrance"
