@@ -539,7 +539,7 @@
 "abd" = (
 /obj/machinery/door/airlock/glass_security{
 	id_tag = "detdoor";
-	name = "Evidence Storage"
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -547,6 +547,8 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/evidence)
 "abe" = (
@@ -6394,7 +6396,8 @@
 /area/pyraxis/station/inside/command/bridge/storage)
 "auc" = (
 /obj/machinery/door/airlock/maintenance/sec{
-	name = "Security Maintenance"
+	name = "Security Maintenance";
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -6403,6 +6406,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aud" = (
@@ -15640,7 +15644,7 @@
 /obj/machinery/door/airlock/glass_security{
 	id_tag = "prisonentry";
 	name = "Brig Entry";
-	req_one_access = list(1,2)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -15649,6 +15653,8 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/security/hallway/ground)
 "ege" = (
@@ -18418,9 +18424,10 @@
 "gfF" = (
 /obj/machinery/door/airlock/security{
 	name = "Security Checkpoint";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/space)
 "gfM" = (
@@ -19810,11 +19817,13 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/airlock/maintenance/command{
-	name = "Telecomms SMES"
+	name = "Telecomms SMES";
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/all/command/general,
 /turf/simulated/floor/plating,
 /area/maintenance/substation/tcomms)
 "hfD" = (
@@ -20616,8 +20625,7 @@
 /area/space)
 "hIu" = (
 /obj/machinery/door/airlock/glass_security{
-	name = "Briefing Room";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -20626,6 +20634,8 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/security/brief)
 "hIx" = (
@@ -21154,13 +21164,15 @@
 /area/maintenance/medbay)
 "iav" = (
 /obj/machinery/door/airlock/glass_security{
-	name = "Security Processing"
+	name = "Security Processing";
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "iaR" = (
@@ -21476,13 +21488,14 @@
 /area/pyraxis/station/inside/civilian/bar)
 "ioZ" = (
 /obj/machinery/door/airlock/security{
-	name = "Security Checkpoint";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/checkpoint)
 "ipn" = (
@@ -21623,10 +21636,11 @@
 /area/pyraxis/station/inside/civilian/dinner)
 "ivi" = (
 /obj/machinery/door/airlock/security{
-	name = "Security Checkpoint";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/security/checkpoint)
 "ivk" = (
@@ -23256,12 +23270,13 @@
 	},
 /obj/machinery/door/airlock/command{
 	id_tag = "HoSdoor";
-	name = "Head of Security";
-	req_one_access = list(19,58)
+	name = "Head of Security"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/hos,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/command/heads/hos)
 "jHr" = (
@@ -24192,9 +24207,11 @@
 /area/pyraxis/station/inside/pool)
 "kpi" = (
 /obj/machinery/door/airlock/glass_security{
-	name = "Security EVA Storage"
+	name = "Security EVA Storage";
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/security/garage)
 "kpm" = (
@@ -29792,10 +29809,11 @@
 /area/pyraxis/station/inside/security/detective)
 "oKC" = (
 /obj/machinery/door/airlock/security{
-	name = "Security Checkpoint";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/checkpoint)
 "oLc" = (
@@ -31036,7 +31054,8 @@
 /area/pyraxis/station/inside/pool)
 "pDs" = (
 /obj/machinery/door/airlock/glass_security{
-	name = "Security Processing"
+	name = "Security Processing";
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -31048,6 +31067,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/interrogation)
 "pDv" = (
@@ -32613,12 +32633,13 @@
 "qLv" = (
 /obj/machinery/door/airlock/glass_security{
 	name = "Locker Room";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/lockerroom/security)
 "qLG" = (
@@ -35604,8 +35625,11 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "tdm" = (
-/obj/machinery/door/airlock/glass_security,
+/obj/machinery/door/airlock/glass_security{
+	req_one_access = null
+	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/security/hallway/ground)
 "tdu" = (
@@ -36290,12 +36314,14 @@
 /obj/machinery/door/airlock/glass_security{
 	id_tag = "prisonentry";
 	name = "Brig Entry";
-	req_one_access = list(1,2)
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/brig)
 "tBD" = (
@@ -36540,9 +36566,10 @@
 /area/pyraxis/station/inside/civilian/kitchen)
 "tLw" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(10);
-	name = "Septic Tank Access"
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
+/obj/effect/mapping_helpers/airlock/autoname,
 /turf/simulated/open,
 /area/pyraxis/station/inside/septic/upper)
 "tLW" = (
@@ -36857,9 +36884,11 @@
 /area/pyraxis/station/inside/medical/lounge)
 "tZo" = (
 /obj/machinery/door/airlock/maintenance/sec{
-	name = "Security Maintenance"
+	name = "Security Maintenance";
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/space)
 "tZt" = (
@@ -37034,12 +37063,14 @@
 "uhy" = (
 /obj/machinery/door/airlock/glass_security{
 	id_tag = "detdoor";
-	name = "Evidence Storage"
+	name = "Evidence Storage";
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/evidence)
 "uic" = (
@@ -37193,9 +37224,11 @@
 	icon_state = "1-6"
 	},
 /obj/machinery/door/airlock/glass_security{
-	name = "Security UAV Bay"
+	name = "Security UAV Bay";
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/brief)
 "uoy" = (
@@ -38601,9 +38634,11 @@
 	icon_state = "9-10"
 	},
 /obj/machinery/door/airlock/maintenance/engi{
-	name = "Latrinia"
+	name = "Latrinia";
+	req_one_access = null
 	},
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/septic)
 "vpn" = (
@@ -40784,14 +40819,15 @@
 /area/pyraxis/station/inside/pool)
 "wQZ" = (
 /obj/machinery/door/airlock/glass_security{
-	name = "Briefing Room";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/brief)
 "wRi" = (
@@ -41470,11 +41506,14 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "xuJ" = (
-/obj/machinery/door/airlock/glass_security,
+/obj/machinery/door/airlock/glass_security{
+	req_one_access = null
+	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/wall,
 /area/space)
 "xuL" = (
@@ -42169,14 +42208,15 @@
 /area/pyraxis/station/inside/command/heads)
 "xUy" = (
 /obj/machinery/door/airlock/glass_security{
-	name = "Briefing Room";
-	req_access = list(1)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "5-10"
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/autoname,
+/obj/effect/mapping_helpers/airlock/access/all/security/general,
 /turf/simulated/floor,
 /area/pyraxis/station/inside/security/brief)
 "xUG" = (
