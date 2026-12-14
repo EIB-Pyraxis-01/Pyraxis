@@ -80,6 +80,15 @@
 /area/pyraxis/station/inside/engineering/hallway/solar
 	name = "Engineering Solars Hallway"
 
+/area/pyraxis/station/inside/engineering/hallway/main
+	name = "Main Engineering Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/under
+	name = "Engineering Underground Hallway"
+
+/area/pyraxis/station/inside/engineering/hallway/under
+	name = "Engineering Underground Elevator Hallway"
+
 // *Atmospherics
 /area/pyraxis/station/inside/engineering/atmos
 	icon_state = "atmos"
