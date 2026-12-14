@@ -3153,6 +3153,8 @@
 /area/pyraxis/station/inside/lockerroom/security)
 "ajI" = (
 /obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/hallway/elevator)
 "ajJ" = (
@@ -3207,6 +3209,8 @@
 	dir = 2;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/hallway/elevator)
 "ajR" = (
@@ -3693,6 +3697,12 @@
 /area/pyraxis/station/inside/medical/icu)
 "alD" = (
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
@@ -7340,6 +7350,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "awm" = (
@@ -9904,11 +9917,196 @@
 "aEH" = (
 /turf/simulated/floor/plating,
 /area/pyraxis/station/inside/elevator/civup)
+"aEI" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/under)
+"aEJ" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/under)
+"aEK" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/freezer/cold,
+/area/pyraxis/station/inside/medical/morgue)
+"aEL" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/freezer/cold,
+/area/pyraxis/station/inside/medical/morgue)
+"aEM" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/alarm{
+	dir = 8;
+	pixel_x = 26
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/under)
+"aEN" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/tiled/freezer/cold,
+/area/pyraxis/station/inside/medical/morgue)
+"aEO" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled/freezer/cold,
+/area/pyraxis/station/inside/medical/morgue)
+"aEP" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/under)
+"aEQ" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
+"aER" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
 "aES" = (
 /obj/machinery/recharge_station,
 /obj/effect/floor_decal/industrial/bot_outline/yellow,
 /turf/simulated/floor/reinforced,
 /area/pyraxis/station/inside/engineering/garage)
+"aET" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
+"aEU" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
+"aEV" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
+"aEW" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
+"aEX" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/morgue)
+"aEY" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aEZ" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFa" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFb" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFc" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
 "aFd" = (
 /obj/machinery/power/apc{
 	dir = 4;
@@ -9926,10 +10124,244 @@
 	},
 /turf/simulated/floor,
 /area/pyraxis/station/inside/elevator/cargoup)
+"aFe" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFf" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFg" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFh" = (
+/obj/machinery/door/firedoor/glass/hidden,
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/medical/hallway/viro)
+"aFi" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"aFj" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"aFk" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"aFl" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/garage)
+"aFm" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/garage)
+"aFn" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFo" = (
+/obj/machinery/door/firedoor/glass/hidden,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFp" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFq" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFr" = (
+/obj/machinery/alarm{
+	pixel_y = 26
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFs" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFt" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway)
+"aFu" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway)
+"aFv" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway)
+"aFw" = (
+/obj/machinery/alarm{
+	dir = 8;
+	pixel_x = 26
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway)
 "aFx" = (
 /obj/structure/table/standard,
 /turf/simulated/floor/tiled/kafel_full,
 /area/pyraxis/station/inside/washroom/pool)
+"aFy" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFz" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFA" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/elevator)
+"aFB" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway)
+"aFC" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway)
+"aFD" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"aFE" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"aFF" = (
+/obj/machinery/alarm{
+	dir = 1;
+	pixel_y = -26
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
 "aFG" = (
 /obj/machinery/door/airlock/glass_command{
 	name = "Bridge"
@@ -9946,6 +10378,132 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/command/bridge/teleport)
+"aFH" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"aFI" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"aFJ" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"aFK" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"aFL" = (
+/obj/machinery/alarm{
+	dir = 8;
+	pixel_x = 26
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFM" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFN" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/cable/green{
+	icon_state = "2-9"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFO" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFP" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFQ" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/icu)
+"aFR" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/icu)
+"aFS" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/icu)
+"aFT" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/icu)
+"aFU" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFV" = (
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
+"aFW" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/white,
+/area/medical/surgery_storage)
 "aFX" = (
 /obj/structure/disposalpipe/segment{
 	dir = 2;
@@ -9953,6 +10511,200 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/engineering/telecomms/remote)
+"aFY" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/surgery_storage)
+"aFZ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/surgery_storage)
+"aGa" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/surgery_storage)
+"aGb" = (
+/obj/structure/table/reinforced,
+/obj/machinery/alarm{
+	dir = 8;
+	pixel_x = 26
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/surgery_storage)
+"aGc" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/solar)
+"aGd" = (
+/obj/machinery/door/firedoor/glass/hidden,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/solar)
+"aGe" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/solar)
+"aGf" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/solar)
+"aGg" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/solar)
+"aGh" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGi" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGj" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGk" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGl" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGm" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGn" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGo" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGp" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled/white,
+/area/medical/medbay3)
+"aGq" = (
+/obj/effect/floor_decal/spline/fancy/wood,
+/obj/structure/curtain/open/privacy{
+	pixel_y = -32
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/wood,
+/area/pyraxis/station/inside/command/heads/cmo)
+"aGr" = (
+/obj/effect/floor_decal/spline/fancy/wood,
+/obj/structure/curtain/open/privacy{
+	pixel_y = -32
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/turf/simulated/floor/wood,
+/area/pyraxis/station/inside/command/heads/cmo)
+"aGs" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/genetics)
+"aGt" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/genetics)
+"aGu" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/genetics)
 "aGT" = (
 /obj/machinery/door/airlock/silver{
 	name = "Toilet"
@@ -13603,14 +14355,6 @@
 	},
 /turf/simulated/floor/carpet/geo,
 /area/pyraxis/station/inside/gaming)
-"dvR" = (
-/obj/effect/floor_decal/spline/plain{
-	dir = 10
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/glass/reinforced,
-/area/pyraxis/station/inside/command/heads/cmo)
 "dwz" = (
 /obj/machinery/atmospherics/portables_connector{
 	dir = 8
@@ -14643,6 +15387,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/viro)
 "edq" = (
@@ -15032,8 +15782,12 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/command/heads/cmo)
 "euB" = (
@@ -18570,6 +19324,8 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/genetics)
 "gWa" = (
@@ -18980,17 +19736,6 @@
 "hjm" = (
 /turf/simulated/floor/wood/hardwood,
 /area/pyraxis/station/inside/civilian/stage)
-"hjz" = (
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/structure/cable/green{
-	icon_state = "2-8"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/techfloor,
-/area/pyraxis/station/inside/medical/hallway/under)
 "hjL" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -20330,6 +21075,12 @@
 /area/pyraxis/station/inside/breakroom/command)
 "ifb" = (
 /obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/freezer/cold,
@@ -29575,9 +30326,9 @@
 /obj/structure/cable/green{
 	icon_state = "2-9"
 	},
+/obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/hallway/surgery)
 "plT" = (
@@ -32594,6 +33345,12 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/command/heads/cmo)
 "rzJ" = (
@@ -33425,6 +34182,12 @@
 /obj/structure/disposalpipe/junction{
 	dir = 2
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/under)
 "sgK" = (
@@ -33809,6 +34572,8 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/under)
 "sxE" = (
@@ -34299,6 +35064,10 @@
 	dir = 1;
 	icon_state = "pipe-j2"
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/under)
 "sSF" = (
@@ -36635,6 +37404,9 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/under)
 "uGC" = (
@@ -36986,6 +37758,12 @@
 /obj/structure/disposalpipe/segment{
 	icon_state = "pipe-c";
 	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/viro)
@@ -37816,6 +38594,9 @@
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
+	},
+/obj/machinery/door/firedoor/glass/hidden{
+	dir = 8
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -40046,6 +40827,12 @@
 /obj/structure/disposalpipe/segment{
 	icon_state = "pipe-c";
 	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/medical/hallway/viro)
@@ -64931,8 +65718,8 @@ opb
 opb
 opb
 wvM
-bDN
-adN
+aFa
+aEY
 adH
 xqZ
 xqZ
@@ -65189,7 +65976,7 @@ cyV
 cyV
 cyV
 sLq
-bDN
+aFb
 adN
 adH
 xqZ
@@ -65447,7 +66234,7 @@ cyV
 cyV
 cyV
 sLq
-bDN
+aFb
 adN
 pvn
 pvn
@@ -65705,7 +66492,7 @@ aeo
 aeo
 cyV
 sLq
-bDN
+aFc
 adN
 pvn
 fHx
@@ -65963,8 +66750,8 @@ eqO
 aeo
 eYC
 sLq
-bDN
-adN
+aFe
+aEZ
 pvn
 kcE
 axz
@@ -66478,7 +67265,7 @@ puX
 tbj
 aeo
 adN
-bDN
+aFf
 adN
 adN
 pvn
@@ -66994,7 +67781,7 @@ lel
 aer
 aeo
 adN
-bDN
+aFf
 mHx
 stZ
 pvn
@@ -67251,8 +68038,8 @@ aeo
 iCh
 aeo
 aeo
-adN
-bDN
+aFh
+aFg
 wvM
 wvM
 pvn
@@ -67519,7 +68306,7 @@ ncm
 uGa
 aiR
 aiR
-aiR
+aEI
 aiR
 dua
 vXH
@@ -67768,16 +68555,16 @@ mqM
 qPe
 qPe
 qPe
-hjz
+mqM
 jVU
 qPe
 dkO
 kXj
 swC
 sSm
-ncm
-ncm
-ncm
+aEP
+aEM
+aEJ
 ncm
 vmN
 vXH
@@ -68030,8 +68817,8 @@ aeg
 ksR
 adI
 adI
-nxg
-adp
+aEU
+aEQ
 gRq
 gRq
 gRq
@@ -69062,8 +69849,8 @@ gLt
 qop
 adP
 adI
-nxg
-adp
+aEV
+aER
 gRq
 gva
 gva
@@ -69320,7 +70107,7 @@ rcq
 cfS
 adP
 adI
-nxg
+aEW
 adp
 gRq
 hmV
@@ -70610,8 +71397,8 @@ iQV
 adU
 adS
 adK
-nxg
-adq
+aEX
+aET
 gRq
 drz
 qrR
@@ -70872,8 +71659,8 @@ nxg
 adq
 gRq
 nqN
-nEO
-ifb
+aEN
+aEK
 ufW
 wSR
 ltm
@@ -71130,8 +71917,8 @@ nxg
 adq
 gRq
 miY
-nEO
-ifb
+aEO
+aEL
 pOg
 dqn
 ncs
@@ -133562,7 +134349,7 @@ lDn
 vXG
 kve
 kve
-kve
+aFy
 rKR
 kve
 kve
@@ -133820,7 +134607,7 @@ piH
 vXG
 kve
 kve
-kve
+aFz
 ajQ
 ajI
 mco
@@ -134078,7 +134865,7 @@ iHH
 vXG
 kve
 kve
-kve
+aFA
 kve
 kve
 kve
@@ -134837,15 +135624,15 @@ aUr
 aUr
 amd
 ame
+aFY
 ame
-ame
-akk
+aFU
 akk
 nNu
 mpz
 akk
 pyX
-akk
+aFM
 akk
 kIX
 akk
@@ -134856,7 +135643,7 @@ ajJ
 ajR
 ajJ
 ajw
-kve
+aFr
 rNc
 kve
 eFB
@@ -135095,15 +135882,15 @@ ayZ
 aUr
 amd
 ame
-ame
-ame
-akk
+aFZ
+aFW
+aFV
 alQ
 xOv
 eRO
 plN
-plM
-cEQ
+aFP
+aFN
 plM
 wZC
 cEQ
@@ -135353,16 +136140,16 @@ ayZ
 aUr
 amd
 ame
+aGa
 ame
-ame
-akk
+aFU
 akk
 akk
 akk
 nic
 akk
-akk
-akk
+aFO
+aFL
 akk
 akk
 kfi
@@ -135372,9 +136159,9 @@ ajw
 nJT
 ajw
 ajw
-kve
-rNc
-kve
+aFs
+aFp
+aFn
 eFB
 hlM
 dlg
@@ -135611,7 +136398,7 @@ ayZ
 aUr
 amd
 amn
-amn
+aGb
 nZA
 akJ
 akJ
@@ -135622,9 +136409,9 @@ tfL
 akK
 akJ
 akJ
-akn
-aky
-akm
+aFJ
+aFH
+aFD
 ajw
 sCA
 fYI
@@ -136392,7 +137179,7 @@ alR
 akR
 pFK
 alt
-akR
+aFQ
 aSQ
 akR
 akK
@@ -136404,9 +137191,9 @@ ajw
 fEZ
 ajw
 ajw
-kve
-rNc
-kve
+aFo
+aFq
+aFo
 eFB
 hHM
 hHM
@@ -136650,18 +137437,18 @@ alR
 akR
 akR
 alt
-akR
+aFR
 akR
 akR
 mqq
 akn
 aky
 akm
-aiU
+aFB
 aiU
 ajS
 aiU
-aiU
+aFt
 aiU
 afT
 evr
@@ -136908,18 +137695,18 @@ ixU
 edq
 edq
 pNK
-edq
+aFS
 uuR
 uuR
 atx
 bwD
 gIH
 fiZ
-xai
+aFC
 xai
 jKJ
 xai
-xai
+aFu
 cRT
 hCM
 npz
@@ -137166,18 +137953,18 @@ alt
 akR
 lZy
 alt
-akR
+aFT
 gJT
 akR
 akK
 akn
 fMC
 akn
+aFB
 aiU
 aiU
-aiU
-aiU
-aiU
+aFw
+aFv
 lMI
 nZo
 aiU
@@ -137686,9 +138473,9 @@ nin
 akR
 akR
 akJ
-akn
-fMC
-akn
+aFK
+aFI
+aFE
 aja
 iXb
 ajx
@@ -138720,7 +139507,7 @@ jLT
 qcD
 wOo
 vQU
-akn
+aFF
 aja
 ajx
 hks
@@ -152187,7 +152974,7 @@ awq
 ayX
 ayX
 ayX
-ayX
+aFl
 ayR
 ayR
 smT
@@ -152445,7 +153232,7 @@ ozW
 ayY
 ayY
 ayY
-ayY
+aFm
 ayS
 pqI
 hnP
@@ -152703,7 +153490,7 @@ ayX
 ayX
 ayX
 ayX
-ayX
+aFl
 ayR
 ocE
 ayW
@@ -152963,7 +153750,7 @@ syo
 syo
 syo
 syo
-dtZ
+aFk
 vxr
 awl
 agL
@@ -157099,9 +157886,9 @@ mBS
 mBS
 nRn
 nRn
-stS
-ukm
-stS
+aFi
+aFj
+aFi
 agA
 agA
 agB
@@ -200131,9 +200918,9 @@ vZf
 lHb
 lHb
 lHb
-dXa
-qKu
-dXa
+aGm
+aGl
+aGk
 kuf
 kuf
 vZf
@@ -202442,7 +203229,7 @@ wHw
 bJr
 aql
 aqk
-dvR
+aqj
 eud
 jEH
 yaW
@@ -202959,7 +203746,7 @@ aql
 aql
 aql
 aqi
-rzo
+aGq
 aqb
 dXa
 qxr
@@ -203217,7 +204004,7 @@ aql
 aql
 aql
 piE
-rzo
+aGr
 aqb
 dXa
 qxr
@@ -204509,9 +205296,9 @@ xfy
 sWV
 ecx
 vPY
-dXa
-qxr
-dXa
+aGp
+aGo
+aGn
 rXo
 hqe
 uoU
@@ -204762,7 +205549,7 @@ jTy
 wiO
 wUc
 wUc
-wUc
+aGs
 bwB
 oDO
 wUc
@@ -205020,7 +205807,7 @@ jTy
 adR
 wUc
 wUc
-wUc
+aGt
 gVw
 vOO
 vOO
@@ -205278,7 +206065,7 @@ jTy
 qVu
 ary
 wUc
-wUc
+aGu
 wUc
 wUc
 wUc
@@ -205297,7 +206084,7 @@ bwY
 bwY
 gpk
 bwY
-bwY
+aGh
 bwY
 bwY
 lak
@@ -205555,7 +206342,7 @@ jtA
 jtA
 ihK
 jtA
-jtA
+aGi
 jtA
 rGU
 dXa
@@ -205813,7 +206600,7 @@ bwY
 bwY
 gpk
 bwY
-bwY
+aGj
 bwY
 dUh
 raI
@@ -221599,9 +222386,9 @@ asr
 asr
 asr
 wdz
-aAV
-aBb
-aAV
+aGg
+aGe
+aGc
 atj
 pXP
 atk
@@ -222115,9 +222902,9 @@ wdz
 wdz
 wdz
 wdz
-aAV
-aBb
-aAV
+aGd
+aGf
+aGd
 atj
 atj
 atj
