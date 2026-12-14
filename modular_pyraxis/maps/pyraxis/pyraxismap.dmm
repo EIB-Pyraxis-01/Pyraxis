@@ -245,6 +245,9 @@
 	},
 /turf/simulated/floor/plating,
 /area/space)
+"aaz" = (
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/civilian/kitchen)
 "aaA" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
@@ -10704,6 +10707,19 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/genetics)
+"aGv" = (
+/obj/effect/floor_decal/corner/black/diagonal,
+/obj/structure/table/marble,
+/obj/item/reagent_containers/food/condiment/small/saltshaker{
+	pixel_x = -13;
+	pixel_y = 12
+	},
+/obj/item/reagent_containers/food/condiment/small/peppermill{
+	pixel_y = 5;
+	pixel_x = -13
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/civilian/kitchen)
 "aGT" = (
 /obj/machinery/door/airlock/silver{
 	name = "Toilet"
@@ -15001,6 +15017,10 @@
 	pixel_y = 11
 	},
 /obj/item/reagent_containers/food/condiment/enzyme,
+/obj/machinery/reagentgrinder{
+	pixel_y = 15;
+	pixel_x = -6
+	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/civilian/kitchen)
 "dIb" = (
@@ -33304,6 +33324,18 @@
 /obj/structure/table/marble,
 /obj/effect/floor_decal/corner/grey/diagonal,
 /obj/item/reagent_containers/food/snacks/mint,
+/obj/item/reagent_containers/food/condiment/small/saltshaker{
+	pixel_x = -8;
+	pixel_y = 16
+	},
+/obj/item/reagent_containers/food/condiment/small/saltshaker{
+	pixel_x = -11;
+	pixel_y = 13
+	},
+/obj/item/reagent_containers/food/condiment/small/peppergrinder{
+	pixel_y = 13;
+	pixel_x = -4
+	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/civilian/kitchen)
 "rou" = (
@@ -34165,10 +34197,6 @@
 /obj/effect/floor_decal/corner/black/diagonal,
 /obj/structure/table/marble,
 /obj/effect/floor_decal/corner/grey/diagonal,
-/obj/machinery/reagentgrinder{
-	pixel_y = 15;
-	pixel_x = -6
-	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/civilian/kitchen)
 "rSc" = (
@@ -115233,20 +115261,20 @@ ait
 ait
 ait
 ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
-ait
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
+akV
 ait
 ait
 ait
@@ -152905,7 +152933,7 @@ hrr
 fRK
 awX
 hPC
-pEp
+aGv
 lPD
 lPr
 lPr
@@ -153942,7 +153970,7 @@ lPr
 ndx
 fSx
 fSx
-fSx
+aaz
 lPr
 kko
 cVP
@@ -154199,8 +154227,8 @@ pEp
 lPr
 dHI
 rRz
-gga
 kQo
+gga
 lPr
 alg
 cVP
