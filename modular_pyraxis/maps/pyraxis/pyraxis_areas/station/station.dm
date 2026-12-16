@@ -235,3 +235,45 @@
 
 /area/pyraxis/station/inside/telecomms/entrance
 	name = "Telecomms Entrance"
+
+/area/pyraxis/station/outside/engineering/near
+	name = "Near Engineering"
+
+/area/pyraxis/station/outside/security/near
+	name = "Near Security"
+
+/area/pyraxis/station/outside/cargo/near
+	name = "Near Cargo"
+
+/area/pyraxis/station/outside/medical/near
+	name = "Near Medical"
+
+/area/pyraxis/station/outside/civilian/near
+	name = "Near Civilian"
+
+/area/pyraxis/station/outside/skyline
+	name = "Pyraxis Airspace"
+
+/area/pyraxis/station/outside/skyline/station
+	name = "Central EIB Pyraxis 01 Airspace"
+
+/area/pyraxis/station/outside/skyline/station/north
+	name = "Northern EIB Pyraxis 01 Airspace"
+
+/area/pyraxis/station/outside/skyline/station/south
+	name = "Southern EIB Pyraxis 01 Airspace"
+
+/area/pyraxis/station/outside/skyline/station/west
+	name = "Western EIB Pyraxis 01 Airspace"
+
+/area/pyraxis/station/outside/skyline/station/east
+	name = "Eastern EIB Pyraxis 01 Airspace"
+
+/area/pyraxis/station/outside/skyline/outside
+	name = "Central Pyraxis Airspace"
+
+/area/pyraxis/station/outside/skyline/outside/north
+	name = "Northern Pyraxis Airspace"
+
+/area/pyraxis/station/outside/skyline/outside/south
+	name = "Southern Pyraxis Airspace"
