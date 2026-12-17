@@ -80,6 +80,9 @@
 /area/pyraxis/station/inside/civilian/hallway/pool
 	name = "Pool Hallway"
 
+/area/pyraxis/station/inside/civilian/hallway/command/upper
+	name = "Upper Command Hallway"
+
 /area/pyraxis/station/inside/civilian/eva
 	name = "Public EVA"
 

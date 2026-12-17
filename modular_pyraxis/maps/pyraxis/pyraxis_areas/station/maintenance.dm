@@ -114,3 +114,6 @@
 
 /area/pyraxis/station/inside/maintenance/civilian/gym
 	name = "Gym Maintenance"
+
+/area/pyraxis/station/inside/maintenance/command/upper
+	name = "Upper Command Maintenance"
