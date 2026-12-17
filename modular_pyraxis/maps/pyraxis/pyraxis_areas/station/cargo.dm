@@ -50,3 +50,6 @@
 
 /area/pyraxis/station/inside/cargo/hallway/under
 	name = "Underground Cargo Hallway"
+
+/area/pyraxis/station/inside/cargo/load
+	name = "Cargo Load Bay"

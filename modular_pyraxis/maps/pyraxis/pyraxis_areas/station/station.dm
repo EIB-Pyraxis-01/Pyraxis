@@ -31,9 +31,18 @@
 	name = "Parking Lot"
 	icon_state = "hangar"
 
-/area/pyraxis/station/outside/near_checkpoint
-	name = "Pyraxis - Near Checkpoint"
+/area/pyraxis/station/outside/border
+	name = "Pyraxis - Near Facility Border"
 	icon_state = "submap"
+
+/area/pyraxis/station/outside/border/checkpoint
+	name = "Pyraxis - Near Facility Checkpoint"
+
+/area/pyraxis/station/outside/border/checkpoint/north
+	name = "Pyraxis - Nothern Border"
+
+/area/pyraxis/station/outside/border/checkpoint/south
+	name = "Pyraxis - Southern Border"
 
 /area/pyraxis/station/inside/firstaid/checkpoint
 	name = "Checkpoint First Aid Station"
@@ -277,3 +286,9 @@
 
 /area/pyraxis/station/outside/skyline/outside/south
 	name = "Southern Pyraxis Airspace"
+
+/area/pyraxis/station/outside/expanse
+	name = "EIB Pyraxis 01 - Expanse"
+
+/area/pyraxis/station/caverns
+	name = "Pyraxis Caverns"
