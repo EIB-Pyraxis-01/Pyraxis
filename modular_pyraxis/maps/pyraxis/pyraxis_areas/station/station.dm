@@ -245,6 +245,9 @@
 /area/pyraxis/station/inside/telecomms/entrance
 	name = "Telecomms Entrance"
 
+/area/pyraxis/station/inside/telecomms/powercontrol
+	name = "Telecomms Power Control"
+
 /area/pyraxis/station/outside/engineering/near
 	name = "Near Engineering"
 

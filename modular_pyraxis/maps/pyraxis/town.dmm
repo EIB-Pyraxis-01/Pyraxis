@@ -2,6 +2,100 @@
 "a" = (
 /turf/space,
 /area/space)
+"b" = (
+/turf/simulated/wall/plastihull,
+/area/space)
+"c" = (
+/obj/structure/window/reinforced/full/holiday,
+/turf/simulated/floor,
+/area/space)
+"d" = (
+/obj/machinery/door/airlock/angled_bay/external/glass,
+/turf/space,
+/area/space)
+"e" = (
+/obj/effect/fancy_shuttle/wagon{
+	dir = 8;
+	fancy_shuttle_tag = "cargo"
+	},
+/turf/simulated/wall/fancy_shuttle{
+	fancy_shuttle_tag = "cargo"
+	},
+/area/space)
+"f" = (
+/turf/simulated/wall/fancy_shuttle{
+	fancy_shuttle_tag = "cargo"
+	},
+/area/space)
+"g" = (
+/turf/simulated/wall/fancy_shuttle/window{
+	fancy_shuttle_tag = "cargo"
+	},
+/area/space)
+"h" = (
+/obj/structure/bed/chair/shuttle_padded{
+	dir = 4
+	},
+/turf/simulated/floor/hull,
+/area/space)
+"i" = (
+/obj/structure/window/reinforced/holiday/vertical{
+	dir = 4
+	},
+/obj/structure/table/standard,
+/turf/simulated/floor/hull,
+/area/space)
+"j" = (
+/obj/structure/dummystairs/greyledge{
+	dir = 1
+	},
+/turf/simulated/floor/hull,
+/area/space)
+"k" = (
+/obj/structure/railing/grey{
+	dir = 8
+	},
+/obj/structure/table/standard,
+/turf/simulated/floor/hull,
+/area/space)
+"l" = (
+/obj/structure/window/reinforced/full/holiday/vertical,
+/turf/simulated/floor,
+/area/space)
+"m" = (
+/turf/simulated/floor/hull,
+/area/space)
+"n" = (
+/obj/structure/bed/chair/shuttle_padded{
+	dir = 4
+	},
+/obj/structure/railing/grey{
+	dir = 8
+	},
+/turf/simulated/floor/hull,
+/area/space)
+"o" = (
+/obj/machinery/light/floortube{
+	dir = 8
+	},
+/turf/simulated/floor/hull,
+/area/space)
+"p" = (
+/obj/structure/bed/chair/shuttle_padded{
+	dir = 4
+	},
+/obj/structure/window/reinforced/holiday,
+/turf/simulated/floor/hull,
+/area/space)
+"q" = (
+/obj/structure/window/reinforced/holiday,
+/obj/structure/table/standard,
+/turf/simulated/floor/hull,
+/area/space)
+"r" = (
+/obj/structure/table/standard,
+/turf/simulated/floor/hull,
+/area/space)
 
 (1,1,1) = {"
 a
@@ -2568,13 +2662,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+b
+l
+l
+l
+b
+b
 a
 a
 a
@@ -2826,13 +2920,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+h
+h
+h
+h
+h
+c
 a
 a
 a
@@ -3084,13 +3178,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+i
+i
+m
+i
+i
+b
 a
 a
 a
@@ -3342,13 +3436,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+h
+h
+m
+h
+h
+c
 a
 a
 a
@@ -3600,13 +3694,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+i
+i
+o
+i
+i
+b
 a
 a
 a
@@ -3858,13 +3952,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+h
+h
+m
+h
+h
+b
 a
 a
 a
@@ -4116,13 +4210,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+i
+i
+m
+i
+i
+b
 a
 a
 a
@@ -4374,13 +4468,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+h
+h
+m
+h
+h
+c
 a
 a
 a
@@ -4632,13 +4726,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+i
+i
+o
+i
+i
+b
 a
 a
 a
@@ -4890,13 +4984,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+h
+h
+m
+h
+h
+c
 a
 a
 a
@@ -5148,13 +5242,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+i
+i
+m
+i
+i
+b
 a
 a
 a
@@ -5406,13 +5500,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+h
+h
+m
+h
+h
+c
 a
 a
 a
@@ -5664,13 +5758,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+i
+i
+o
+i
+i
+b
 a
 a
 a
@@ -5922,13 +6016,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+r
+p
+m
+m
+j
+d
 a
 a
 a
@@ -6180,13 +6274,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+c
+r
+q
+m
+n
+k
+b
 a
 a
 a
@@ -6438,13 +6532,13 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
+b
+b
+l
+l
+l
+b
+b
 a
 a
 a
@@ -8505,10 +8599,10 @@ a
 a
 a
 a
-a
-a
-a
-a
+f
+f
+f
+e
 a
 a
 a
@@ -8762,11 +8856,11 @@ a
 a
 a
 a
+f
+f
 a
 a
-a
-a
-a
+f
 a
 a
 a
@@ -9020,7 +9114,7 @@ a
 a
 a
 a
-a
+f
 a
 a
 a
@@ -9278,11 +9372,11 @@ a
 a
 a
 a
+f
+f
 a
-a
-a
-a
-a
+f
+f
 a
 a
 a
@@ -9536,11 +9630,11 @@ a
 a
 a
 a
+g
 a
 a
 a
-a
-a
+g
 a
 a
 a
@@ -9794,11 +9888,11 @@ a
 a
 a
 a
+g
 a
 a
 a
-a
-a
+g
 a
 a
 a
@@ -10052,11 +10146,11 @@ a
 a
 a
 a
+f
 a
 a
 a
-a
-a
+f
 a
 a
 a
@@ -10310,11 +10404,11 @@ a
 a
 a
 a
+g
 a
 a
 a
-a
-a
+g
 a
 a
 a
@@ -10568,11 +10662,11 @@ a
 a
 a
 a
+g
 a
 a
 a
-a
-a
+g
 a
 a
 a
@@ -10826,10 +10920,10 @@ a
 a
 a
 a
+f
+f
 a
-a
-a
-a
+f
 a
 a
 a
@@ -11084,7 +11178,7 @@ a
 a
 a
 a
-a
+f
 a
 a
 a
@@ -11342,11 +11436,11 @@ a
 a
 a
 a
+f
+f
 a
 a
-a
-a
-a
+f
 a
 a
 a
@@ -11601,10 +11695,10 @@ a
 a
 a
 a
-a
-a
-a
-a
+f
+f
+f
+f
 a
 a
 a
