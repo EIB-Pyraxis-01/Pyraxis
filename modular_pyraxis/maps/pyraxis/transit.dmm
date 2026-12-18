@@ -2,6 +2,18 @@
 "a" = (
 /turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/space)
+"b" = (
+/obj/effect/map_effect/portal/master/side_b/transit{
+	dir = 8
+	},
+/turf/simulated/floor/outdoors/newdirt,
+/area/space)
+"c" = (
+/obj/effect/map_effect/portal/line/side_b{
+	dir = 8
+	},
+/turf/simulated/floor/outdoors/newdirt,
+/area/space)
 "e" = (
 /turf/simulated/floor/outdoors/sidewalk,
 /area/space)
@@ -75,7 +87,7 @@
 /turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/space)
 "F" = (
-/turf/simulated/mineral/floor,
+/turf/simulated/floor/outdoors/newdirt,
 /area/space)
 "L" = (
 /obj/machinery/door/airlock/maintenance/engi,
@@ -66159,12 +66171,12 @@ M
 M
 M
 M
-M
-M
-M
-M
-M
-M
+c
+c
+c
+c
+c
+b
 M
 M
 M
