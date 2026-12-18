@@ -104,3 +104,17 @@
 2026-12-17:
   ItsSelis:
   - bugfix: more useful error messages on tgui window crashes
+2026-12-18:
+  Asher-42:
+  - rscadd: dullahan sprite names
+  - rscadd: adjusted offsets on some protean forms
+  Kashargul:
+  - code_imp: update dependencies
+  - qol: allow unlimited tgui windows
+  ReoDaProtovali:
+  - rscadd: Add Awakened Plushies, who complain when admins have fun
+  lbnesquik:
+  - balance: Added mecha trampling. Walk ON a person or animal with harm intent to
+      damage, or gib them. You monster.
+  - rscadd: Make it possible to load disabled mechs onto cargo trolleys
+  - code_imp: Moved some mecha defines around
