@@ -103,3 +103,6 @@
 
 /area/pyraxis/station/inside/civilian/internalaffairs
 	name = "Internal Affairs"
+
+/area/pyraxis/station/inside/civilian/garage
+	name = "Public Garage"

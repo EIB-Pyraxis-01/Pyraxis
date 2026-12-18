@@ -43,8 +43,8 @@
 /obj/turbolift_map_holder/pyraxis/engevator
 	icon = 'icons/obj/turbolift_preview_5x5.dmi'
 	depth = 3
-	lift_size_x = 5
-	lift_size_y = 5
+	lift_size_x = 4
+	lift_size_y = 4
 	dir = WEST
 	name = "Engineering Elevator map placeholder"
 

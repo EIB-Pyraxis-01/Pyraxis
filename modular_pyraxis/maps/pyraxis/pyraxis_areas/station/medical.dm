@@ -116,3 +116,6 @@
 
 /area/pyraxis/station/inside/medical/hallway/resleeve
 	name = "Resleeving Hallway"
+
+/area/pyraxis/station/inside/medical/surgerystorage
+	name = "Surgery Storage"

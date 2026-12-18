@@ -290,5 +290,5 @@
 /area/pyraxis/station/outside/expanse
 	name = "EIB Pyraxis 01 - Expanse"
 
-/area/pyraxis/station/caverns
+/area/pyraxis/station/inside/caverns
 	name = "Pyraxis Caverns"
