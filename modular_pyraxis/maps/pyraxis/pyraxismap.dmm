@@ -15548,6 +15548,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
+/obj/structure/sign/department/operational{
+	pixel_x = -32
+	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/hallway/surgery)
 "aST" = (
@@ -21611,6 +21614,24 @@
 /obj/effect/landmark/start/bartender,
 /turf/simulated/floor/lino,
 /area/pyraxis/station/inside/civilian/bar)
+"bhS" = (
+/obj/item/radio/intercom/department/medbay{
+	dir = 1;
+	pixel_y = 21
+	},
+/obj/item/radio/intercom{
+	dir = 1;
+	name = "Station Intercom (General)";
+	pixel_y = 33
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/icu)
+"bhT" = (
+/obj/structure/sign/department/operational{
+	pixel_x = -32
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/medical/hallway/surgery)
 "bik" = (
 /obj/structure/cable/green{
 	icon_state = "2-8"
@@ -23625,7 +23646,14 @@
 	},
 /obj/structure/table/reinforced,
 /obj/item/pen,
-/obj/item/pen,
+/obj/item/pen{
+	pixel_x = 0;
+	pixel_y = 0
+	},
+/obj/item/sticky_pad/random{
+	pixel_x = 5;
+	pixel_y = 5
+	},
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/checkpoint)
 "cIL" = (
@@ -28248,6 +28276,11 @@
 	},
 /obj/structure/table/reinforced,
 /obj/item/paper_bin,
+/obj/item/radio/intercom{
+	dir = 4;
+	name = "Station Intercom (General)";
+	pixel_x = 22
+	},
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/checkpoint)
 "fOX" = (
@@ -33010,6 +33043,10 @@
 	pixel_x = -8;
 	pixel_y = 11
 	},
+/obj/item/radio/intercom{
+	name = "Station Intercom (General)";
+	pixel_y = -22
+	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/pyraxis/station/inside/medical/surgery/surgery2)
 "jdz" = (
@@ -33755,6 +33792,11 @@
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/machinery/light_switch{
+	dir = 1;
+	pixel_x = -6;
+	pixel_y = -27
+	},
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/security/checkpoint)
 "jEH" = (
@@ -34252,6 +34294,11 @@
 /obj/item/reagent_containers/spray/cleaner{
 	pixel_x = -8;
 	pixel_y = 11
+	},
+/obj/item/radio/intercom{
+	dir = 1;
+	name = "Station Intercom (General)";
+	pixel_y = 21
 	},
 /turf/simulated/floor/tiled/milspec/sterile,
 /area/pyraxis/station/inside/medical/surgery/surgery1)
@@ -147509,7 +147556,7 @@ aXh
 aFY
 ame
 aFU
-akk
+bhT
 nNu
 mpz
 akk
@@ -150613,7 +150660,7 @@ akL
 akL
 akL
 akL
-akn
+bhS
 fMC
 aSL
 aja
