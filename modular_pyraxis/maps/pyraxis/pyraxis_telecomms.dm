@@ -1,13 +1,3 @@
-// HUB
-/////////////////////////////////////////////////////////////////////////////////////////
-/obj/machinery/telecomms/hub/pyraxis
-	id = "Hub"
-	network = "tcommsat"
-	autolinkers = list("hub",
-	"medical", "supply", "service", "common", "command", "engineering", "security",
-	"receiverA", "broadcasterA"
-	)
-
 // RX/TX
 /////////////////////////////////////////////////////////////////////////////////////////
 /obj/machinery/telecomms/receiver/preset_right/pyraxis
@@ -16,3 +6,20 @@
 
 /obj/machinery/telecomms/broadcaster/preset_right/pyraxis
 	id = "pyraxis_tx"
+
+// HUB
+/////////////////////////////////////////////////////////////////////////////////////////
+/obj/machinery/telecomms/hub/preset/pyraxis
+	id = "Hub"
+	network = "tcommsat"
+	autolinkers = list(
+		"hub", "s_relay",
+		"medical", "supply", "service", "common", "command", "engineering", "security",
+		"receiverA", "broadcasterA"
+	)
+
+// BUS
+/////////////////////////////////////////////////////////////////////////////////////////
+/obj/machinery/telecomms/bus/preset_two/pyraxis
+	freq_listening = list(SUP_FREQ, SRV_FREQ, EXP_FREQ)
+	autolinkers = list("processor2", "supply", "service", "unused")
