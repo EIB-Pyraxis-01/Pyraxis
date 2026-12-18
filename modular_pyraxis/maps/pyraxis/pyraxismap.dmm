@@ -11103,6 +11103,17 @@
 	},
 /turf/simulated/floor/carpet,
 /area/pyraxis/station/inside/command/heads/hos)
+"aHA" = (
+/obj/machinery/power/apc{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24
+	},
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/tcommsat/computer)
 "aHB" = (
 /turf/unsimulated/mineral,
 /area/pyraxis/station/outside/skyline/outside)
@@ -18511,6 +18522,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/structure/cable/green{
+	icon_state = "1-8"
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/computer)
 "cTr" = (
@@ -21015,6 +21029,9 @@
 "eLp" = (
 /obj/structure/cable/green{
 	icon_state = "4-10"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-9"
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/computer)
@@ -33407,7 +33424,7 @@
 /turf/simulated/floor/wood,
 /area/pyraxis/station/inside/civilian/bar)
 "nHc" = (
-/obj/machinery/telecomms/broadcaster/preset_right,
+/obj/machinery/telecomms/broadcaster/preset_right/pyraxis,
 /turf/simulated/floor/tiled/dark{
 	nitrogen = 100;
 	oxygen = 0;
@@ -41604,6 +41621,9 @@
 "tOX" = (
 /obj/structure/bed/chair/office/dark{
 	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-6"
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/tcommsat/computer)
@@ -213114,7 +213134,7 @@ aPf
 aPw
 kjo
 pUc
-wJQ
+aHA
 cTi
 eLp
 wMn
