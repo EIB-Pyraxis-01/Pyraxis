@@ -5,7 +5,8 @@
 /* FOR LIVE SERVER   */
 /*********************/
 
-#define USE_MAP_GROUNDBASE
+//#define USE_MAP_GROUNDBASE
+#define USE_MAP_PYRAXIS
 
 // Debug
 //#define USE_MAP_MINITEST
@@ -19,6 +20,11 @@
 // Groundbase
 #ifdef USE_MAP_GROUNDBASE
 #include "../groundbase/groundbase.dm"
+#endif
+
+// Pyraxis
+#ifdef USE_MAP_PYRAXIS
+#include "../pyraxis/pyraxis.dm"
 #endif
 
 // Debug: Minitest

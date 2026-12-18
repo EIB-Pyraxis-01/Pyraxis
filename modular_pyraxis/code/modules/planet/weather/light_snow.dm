@@ -46,6 +46,5 @@
 			)
 	. = ..()
 
-/datum/weather/pyraxis/light_snow/process_effects()
-	..()
+/datum/weather/pyraxis/light_snow/handle_weather_events()
 	snow_effect(95)

@@ -196,6 +196,7 @@ export const DmTarget = new Juke.Target({
     'interface/**',
     'sound/**',
     'tgui/public/tgui.html',
+    'modular_pyraxis/**', // PY Add
     `${DME_NAME}.dme`,
     NamedVersionFile,
   ],
