@@ -2391,6 +2391,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/storage/eva)
 "agF" = (
@@ -2667,11 +2670,17 @@
 /obj/structure/cable/green{
 	icon_state = "1-6"
 	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/lounge)
 "ahC" = (
 /obj/structure/cable/green{
 	icon_state = "4-10"
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/lounge)
@@ -2790,6 +2799,9 @@
 /turf/simulated/floor/tiled/dark,
 /area/pyraxis/station/inside/engineering/telecomms/remote)
 "ahU" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/pyraxis/station/inside/cargo/janitor/engineering)
 "ahV" = (
@@ -6629,6 +6641,9 @@
 	dir = 1;
 	pixel_y = -26
 	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/kafel_full,
 /area/pyraxis/station/inside/restroom/engineering/breakroom)
 "atW" = (
@@ -7503,6 +7518,7 @@
 	dir = 8;
 	pixel_x = -26
 	},
+/obj/machinery/stationboiler_radiator,
 /turf/simulated/floor/tiled/techfloor,
 /area/pyraxis/station/inside/engineering/hallway/under)
 "avU" = (
@@ -13214,6 +13230,9 @@
 	},
 /obj/structure/cable/green{
 	icon_state = "2-5"
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/pyraxis/station/inside/engineering/anomaly)
@@ -21632,6 +21651,112 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/pyraxis/station/inside/medical/hallway/surgery)
+"bhU" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor,
+/area/pyraxis/station/inside/engineering/smes/engineering)
+"bhV" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/wood,
+/area/pyraxis/station/inside/breakroom/engineering)
+"bhW" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/hallway/under)
+"bhX" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/hallway/under)
+"bhY" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/storage)
+"bhZ" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/storage/overflow)
+"bia" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/atmos/storage)
+"bib" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/pyraxis/station/inside/engineering/atmos)
+"bic" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor,
+/area/pyraxis/station/inside/engineering/atmos)
+"bid" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/control/power)
+"bie" = (
+/obj/structure/cable/yellow{
+	icon_state = "4-8"
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/power)
+"bif" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 1
+	},
+/turf/simulated/floor,
+/area/pyraxis/station/inside/engineering/smes)
+"big" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/storage/tool)
+"bih" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/kafel_full,
+/area/pyraxis/station/inside/restroom/engineering)
+"bii" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/pyraxis/station/inside/firstaid/engineering/public)
+"bij" = (
+/obj/machinery/stationboiler_radiator,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/tool)
 "bik" = (
 /obj/structure/cable/green{
 	icon_state = "2-8"
@@ -21641,6 +21766,37 @@
 	},
 /turf/simulated/floor,
 /area/pyraxis/station/inside/engineering/smes/cargo)
+"bil" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/hallway/main)
+"bim" = (
+/obj/machinery/stationboiler_radiator,
+/turf/simulated/floor/tiled,
+/area/pyraxis/station/inside/engineering/entryway)
+"bin" = (
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark,
+/area/pyraxis/station/inside/engineering/telecomms/remote)
+"bio" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/garage/storage)
+"bip" = (
+/obj/machinery/stationboiler_radiator{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/pyraxis/station/inside/engineering/garage)
 "biy" = (
 /obj/structure/table/steel,
 /obj/item/reagent_containers/spray/cleaner,
@@ -35194,6 +35350,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 1
 	},
+/obj/machinery/stationboiler_radiator,
 /turf/simulated/floor/tiled,
 /area/pyraxis/station/inside/engineering/entryway)
 "kyV" = (
@@ -94992,7 +95149,7 @@ sJx
 abI
 abI
 abI
-abI
+bhY
 abI
 abI
 abI
@@ -96290,7 +96447,7 @@ stk
 sfZ
 bYx
 abD
-abB
+bhU
 abz
 fkm
 mAC
@@ -97315,7 +97472,7 @@ auC
 auA
 cJy
 abO
-gzX
+bhW
 bgD
 abK
 avw
@@ -97569,7 +97726,7 @@ gkg
 abP
 lSx
 acb
-acb
+bhZ
 auA
 dQw
 abO
@@ -98352,7 +98509,7 @@ arf
 dki
 clv
 bdv
-bdv
+bhV
 bdv
 lid
 pcE
@@ -100147,7 +100304,7 @@ aci
 ceA
 ack
 abV
-abU
+bia
 jhR
 aPB
 xEE
@@ -100920,7 +101077,7 @@ cWY
 ocT
 nBt
 ack
-aci
+bib
 aci
 plT
 avR
@@ -101694,7 +101851,7 @@ aci
 aci
 ceA
 ack
-abY
+bic
 aci
 hDx
 acf
@@ -101959,7 +102116,7 @@ tdN
 kjJ
 juN
 abS
-xdQ
+bhX
 arf
 asv
 vLP
@@ -161041,7 +161198,7 @@ ahq
 ahq
 agY
 lKZ
-ahf
+bii
 ahe
 agY
 aGN
@@ -163371,7 +163528,7 @@ qzf
 fcs
 wle
 jpD
-qEb
+bif
 qEb
 qzf
 aGN
@@ -163867,7 +164024,7 @@ aig
 aid
 kWL
 ahY
-aic
+bin
 ahY
 cSV
 ahO
@@ -164119,7 +164276,7 @@ aGN
 aid
 ruk
 dhD
-aig
+bip
 aig
 hyT
 aid
@@ -164647,7 +164804,7 @@ ahO
 ahO
 ahO
 ayR
-ayR
+bim
 jNE
 kyS
 aWH
@@ -165689,7 +165846,7 @@ hJP
 agV
 agV
 agV
-agQ
+bih
 svI
 agH
 aRE
@@ -166210,7 +166367,7 @@ agO
 agH
 aGR
 agH
-aIH
+bie
 aaN
 ayC
 kNG
@@ -166455,7 +166612,7 @@ ufg
 syo
 aLw
 ukm
-aLw
+bil
 agL
 agV
 agV
@@ -166700,7 +166857,7 @@ aGN
 aGN
 aif
 aik
-aik
+bio
 aik
 aif
 aLA
@@ -166730,7 +166887,7 @@ mGs
 ude
 mgY
 srC
-agv
+bid
 agv
 agv
 agv
@@ -167238,7 +167395,7 @@ agP
 oZt
 agI
 agI
-agI
+big
 agI
 agF
 agD
@@ -169038,7 +169195,7 @@ avo
 ayE
 ayE
 ayE
-ayE
+bij
 aRN
 aWD
 ayE
