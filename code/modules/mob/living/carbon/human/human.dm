@@ -80,7 +80,7 @@
 
 /mob/living/carbon/human/Destroy()
 	GLOB.human_mob_list -= src
-	QDEL_NULL_LIST(organs)
+	QDEL_LIST(organs)
 	/* PY edit - Nif removal
 	if(nif)
 		QDEL_NULL(nif)

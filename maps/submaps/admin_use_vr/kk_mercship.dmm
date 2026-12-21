@@ -163,12 +163,11 @@
 	name = "Blast Shield"
 	},
 /obj/machinery/door/firedoor/multi_tile,
-/obj/machinery/door/airlock/multi_tile/metal{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/metal,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/engineering)
 "aE" = (
@@ -1166,10 +1165,13 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/border_only,
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/gunnery)
 "dX" = (
@@ -1845,7 +1847,7 @@
 "hv" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/engineering{
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -1856,6 +1858,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/hallways_star)
 "hw" = (
@@ -2141,7 +2144,10 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 4
 	},
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/reinforced/airless,
 /area/ship/manta/gunnery)
 "iA" = (
@@ -2189,7 +2195,7 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/highsecurity{
 	name = "Teleporter Chamber";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -2204,6 +2210,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/bridge)
 "iK" = (
@@ -2874,15 +2881,14 @@
 /area/ship/manta/hallways_aft)
 "lM" = (
 /obj/machinery/door/firedoor/multi_tile,
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/bridge)
 "lO" = (
@@ -3624,8 +3630,9 @@
 	},
 /obj/machinery/door/airlock/glass_security{
 	name = "Cannon Magazine";
-	req_one_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/plating,
 /area/ship/manta/magazine)
 "oX" = (
@@ -4120,7 +4127,7 @@
 "rU" = (
 /obj/machinery/door/airlock/engineering{
 	name = "Lander Fuel Storage";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "1-2"
@@ -4128,6 +4135,7 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/plating,
 /area/ship/manta/hallways_port)
 "rV" = (
@@ -4228,8 +4236,10 @@
 /obj/effect/floor_decal/industrial/outline/red,
 /obj/machinery/door/window/brigdoor/northright{
 	dir = 8;
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/manta_ship_boat)
@@ -4253,9 +4263,8 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/white,
 /area/ship/manta/med)
 "sG" = (
@@ -4764,12 +4773,12 @@
 "va" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Reactor Access";
-	req_access = list(150);
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/engineering)
 "vr" = (
@@ -4940,12 +4949,14 @@
 /area/ship/manta/engine)
 "vT" = (
 /obj/machinery/door/window/brigdoor/northleft{
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/cable/orange{
 	icon_state = "1-2"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
@@ -5030,8 +5041,7 @@
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/machinery/door/airlock/multi_tile/metal{
-	dir = 1;
-	req_one_access = list(150)
+	dir = 1
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -5045,6 +5055,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-4"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/armoury_st)
 "wd" = (
@@ -5229,12 +5240,12 @@
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/machinery/door/airlock/multi_tile/metal{
-	dir = 1;
-	req_one_access = list(150)
+	dir = 1
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/hangar)
 "wU" = (
@@ -5409,13 +5420,13 @@
 	dir = 1
 	},
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 1;
-	req_one_access = list(150)
+	dir = 1
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/hangar)
 "xK" = (
@@ -5533,7 +5544,7 @@
 "yh" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/glass_engineeringatmos{
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/effect/floor_decal/techfloor{
@@ -5548,6 +5559,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/atmos)
 "yj" = (
@@ -5854,8 +5866,7 @@
 "zm" = (
 /obj/machinery/door/airlock/vault{
 	name = "War Armory";
-	req_access = list(999);
-	req_one_access = list(999)
+	req_one_access = null
 	},
 /obj/effect/floor_decal/techfloor{
 	dir = 4
@@ -5875,6 +5886,7 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/armoury_as)
 "zo" = (
@@ -6208,15 +6220,19 @@
 /area/ship/manta/hallways_aft)
 "AD" = (
 /obj/machinery/door/window/brigdoor/northleft{
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/manta_ship_boat)
 "AE" = (
 /obj/machinery/door/window/brigdoor/northright{
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/manta_ship_boat)
@@ -6260,7 +6276,7 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/centcom{
 	name = "Captain's Quarters";
-	req_access = list(150)
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -6271,6 +6287,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/bridge)
 "AU" = (
@@ -6301,9 +6318,8 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/barracks)
 "AZ" = (
@@ -6345,8 +6361,9 @@
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/engineering{
-	req_one_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/plating,
 /area/ship/manta/dock_port)
 "Bq" = (
@@ -6615,8 +6632,9 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/glass_security{
 	name = "Gunnery Control";
-	req_one_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/gunnery)
 "De" = (
@@ -7221,8 +7239,9 @@
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/engineering{
-	req_one_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/plating,
 /area/ship/manta/dock_star)
 "FL" = (
@@ -7251,11 +7270,13 @@
 /area/ship/manta/bridge)
 "FR" = (
 /obj/machinery/door/window/brigdoor/southleft{
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/rust,
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
 "FV" = (
@@ -7402,12 +7423,14 @@
 /area/ship/manta/barracks)
 "GN" = (
 /obj/machinery/door/window/brigdoor/southleft{
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/cable/orange{
 	icon_state = "1-2"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
@@ -7928,9 +7951,10 @@
 "JA" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Bathroom";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/barracks)
 "JD" = (
@@ -8078,8 +8102,10 @@
 /obj/effect/floor_decal/industrial/outline/red,
 /obj/machinery/door/window/brigdoor/northleft{
 	dir = 8;
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/manta_ship_boat)
@@ -8119,8 +8145,7 @@
 /area/ship/manta/magazine)
 "KE" = (
 /obj/machinery/door/window/brigdoor/eastright{
-	req_access = list();
-	req_one_access = list(150)
+	req_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -8128,6 +8153,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/barracks)
@@ -8435,13 +8463,12 @@
 /turf/simulated/floor/plating,
 /area/ship/manta/engine)
 "LW" = (
-/obj/machinery/door/airlock/multi_tile/metal{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/metal,
 /obj/machinery/door/firedoor/multi_tile,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/dock_star)
 "LZ" = (
@@ -9237,9 +9264,7 @@
 	name = "Privacy Shutters";
 	opacity = 0
 	},
-/obj/machinery/door/airlock/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/glass,
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/techfloor{
 	dir = 4
@@ -9252,6 +9277,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
 "PP" = (
@@ -9431,9 +9457,8 @@
 	dir = 8
 	},
 /obj/machinery/door/firedoor/multi_tile,
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/recreation)
 "QO" = (
@@ -9646,13 +9671,12 @@
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
 "RR" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/machinery/door/firedoor/multi_tile,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/armoury_st)
 "RS" = (
@@ -9809,9 +9833,7 @@
 /turf/simulated/floor/reinforced/airless,
 /area/ship/manta/gunnery)
 "Ss" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/machinery/door/firedoor/multi_tile,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
@@ -9821,6 +9843,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/armoury_st)
 "St" = (
@@ -9855,7 +9878,7 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/engineering{
 	name = "Radiator Array";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -9871,6 +9894,7 @@
 	id = "Manta_Wargear";
 	layer = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/mech_bay)
 "SP" = (
@@ -10311,7 +10335,7 @@
 "UD" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Barracks";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/cable/orange{
@@ -10323,6 +10347,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/wood,
 /area/ship/manta/barracks/bed_2)
 "UF" = (
@@ -10332,12 +10357,11 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/obj/machinery/door/airlock/multi_tile/metal{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/metal,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/bridge)
 "UH" = (
@@ -10362,9 +10386,7 @@
 	name = "Privacy Shutters";
 	opacity = 0
 	},
-/obj/machinery/door/airlock/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/glass,
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/techfloor{
 	dir = 4
@@ -10377,6 +10399,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
 "UQ" = (
@@ -10415,13 +10438,14 @@
 	},
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/effect/floor_decal/techfloor{
 	dir = 1
 	},
 /obj/effect/floor_decal/techfloor,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/engineering)
 "UY" = (
@@ -10759,12 +10783,12 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/airlock/multi_tile/metal{
-	name = "Engineering";
-	req_one_access = list(150)
+	name = "Engineering"
 	},
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/engineering)
 "WO" = (
@@ -10778,9 +10802,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/obj/machinery/door/airlock/multi_tile/metal{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/metal,
 /obj/machinery/door/firedoor/multi_tile,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
@@ -10789,6 +10811,7 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/dock_port)
 "WV" = (
@@ -10847,7 +10870,7 @@
 "Xm" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Barracks";
-	req_one_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/structure/cable/orange{
@@ -10859,6 +10882,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/wood,
 /area/ship/manta/barracks/bed_1)
 "Xn" = (
@@ -11038,8 +11062,7 @@
 	},
 /obj/machinery/door/airlock/multi_tile/metal{
 	dir = 1;
-	name = "Brig";
-	req_one_access = list(150)
+	name = "Brig"
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -11048,6 +11071,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
 "XS" = (
@@ -11087,8 +11111,7 @@
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 1;
-	req_one_access = list(150)
+	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -11096,6 +11119,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/barracks)
 "Yh" = (
@@ -11129,8 +11153,7 @@
 	dir = 1
 	},
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 1;
-	req_one_access = list(150)
+	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -11138,6 +11161,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/recreation)
 "Yn" = (
@@ -11155,10 +11179,12 @@
 /area/ship/manta/hallways_port)
 "Yo" = (
 /obj/machinery/door/window/brigdoor/northleft{
-	req_access = list(150);
-	req_one_access = list(150)
+	req_access = null
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/ship/manta/holding)
 "Yp" = (
@@ -11447,9 +11473,8 @@
 	},
 /obj/effect/floor_decal/techfloor,
 /obj/machinery/door/firedoor/border_only,
-/obj/machinery/door/airlock/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/glass,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/recreation)
 "ZI" = (
@@ -11503,9 +11528,7 @@
 /area/ship/manta/dock_star)
 "ZY" = (
 /obj/machinery/door/firedoor/multi_tile,
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_one_access = list(150)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/effect/floor_decal/techfloor{
 	dir = 8
 	},
@@ -11514,6 +11537,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/ship/manta/bridge)
 
