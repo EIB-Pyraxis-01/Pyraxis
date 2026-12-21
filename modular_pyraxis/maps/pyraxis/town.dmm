@@ -8,60 +8,41 @@
 "c" = (
 /obj/structure/window/reinforced/full/holiday,
 /turf/simulated/floor,
-/area/space)
+/area/shuttle/escape)
 "d" = (
 /obj/machinery/door/airlock/angled_bay/external/glass,
 /turf/space,
-/area/space)
-"e" = (
-/obj/effect/fancy_shuttle/wagon{
-	dir = 8;
-	fancy_shuttle_tag = "cargo"
-	},
-/turf/simulated/wall/fancy_shuttle{
-	fancy_shuttle_tag = "cargo"
-	},
-/area/space)
-"f" = (
-/turf/simulated/wall/fancy_shuttle{
-	fancy_shuttle_tag = "cargo"
-	},
-/area/space)
-"g" = (
-/turf/simulated/wall/fancy_shuttle/window{
-	fancy_shuttle_tag = "cargo"
-	},
-/area/space)
+/area/shuttle/escape)
 "h" = (
 /obj/structure/bed/chair/shuttle_padded{
 	dir = 4
 	},
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "i" = (
 /obj/structure/window/reinforced/holiday/vertical{
 	dir = 4
 	},
 /obj/structure/table/standard,
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "j" = (
 /obj/structure/dummystairs/greyledge{
 	dir = 1
 	},
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "k" = (
 /obj/structure/railing/grey{
 	dir = 8
 	},
 /obj/structure/table/standard,
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "l" = (
 /obj/structure/window/reinforced/full/holiday/vertical,
 /turf/simulated/floor,
-/area/space)
+/area/shuttle/escape)
 "m" = (
 /turf/simulated/floor/hull,
 /area/space)
@@ -73,29 +54,21 @@
 	dir = 8
 	},
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "o" = (
 /obj/machinery/light/floortube{
 	dir = 8
 	},
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "p" = (
-/obj/structure/bed/chair/shuttle_padded{
-	dir = 4
-	},
 /obj/structure/window/reinforced/holiday,
 /turf/simulated/floor/hull,
-/area/space)
-"q" = (
-/obj/structure/window/reinforced/holiday,
-/obj/structure/table/standard,
-/turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "r" = (
 /obj/structure/table/standard,
 /turf/simulated/floor/hull,
-/area/space)
+/area/shuttle/escape)
 "s" = (
 /turf/unsimulated/mineral,
 /area/pyraxis/town)
@@ -212,6 +185,48 @@
 	},
 /turf/simulated/floor,
 /area/pyraxis/town)
+"M" = (
+/turf/simulated/wall/plastihull,
+/area/shuttle/escape)
+"N" = (
+/turf/simulated/floor/hull,
+/area/shuttle/escape)
+"O" = (
+/obj/structure/bed/chair/shuttle_padded{
+	dir = 4
+	},
+/obj/structure/window/reinforced/holiday{
+	dir = 8
+	},
+/obj/structure/window/reinforced/holiday,
+/obj/effect/shuttle_landmark/pyraxis/escape/town,
+/turf/simulated/floor/hull,
+/area/shuttle/escape)
+"P" = (
+/obj/machinery/door/airlock/angled_bay/external/glass{
+	dir = 1;
+	door_color = "#822a1e";
+	frequency = 1381;
+	id_tag = "supply_shuttle_hatch";
+	locked = 1;
+	name = "Shuttle Hatch"
+	},
+/turf/simulated/floor/hull,
+/area/space)
+"Q" = (
+/obj/effect/shuttle_landmark/pyraxis/cargo/town,
+/turf/simulated/wall/plastihull,
+/area/space)
+"R" = (
+/obj/machinery/embedded_controller/radio/simple_docking_controller{
+	frequency = 1381;
+	id_tag = "supply_shuttle";
+	pixel_y = 24;
+	req_one_access = list(13,31);
+	tag_door = "supply_shuttle_hatch"
+	},
+/turf/simulated/floor/hull,
+/area/space)
 
 (1,1,1) = {"
 a
@@ -2511,12 +2526,12 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
+b
+b
+b
+b
+b
+b
 a
 a
 a
@@ -2769,22 +2784,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 b
+m
+m
+m
+m
 b
+a
+a
+a
+M
+M
 l
 l
 l
-b
-b
+M
+M
 a
 a
 a
@@ -3027,12 +3042,12 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
+b
+m
+m
+m
+m
+b
 a
 a
 a
@@ -3285,22 +3300,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 b
-i
-i
 m
+m
+m
+m
+P
+a
+a
+a
+M
 i
 i
-b
+N
+i
+i
+M
 a
 a
 a
@@ -3543,19 +3558,19 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
+b
+m
+m
+m
+m
+P
 a
 a
 a
 c
 h
 h
-m
+N
 h
 h
 c
@@ -3801,22 +3816,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 b
+R
+m
+m
+m
+b
+a
+a
+a
+M
 i
 i
 o
 i
 i
-b
+M
 a
 a
 a
@@ -4059,22 +4074,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
+b
+m
+m
+m
+m
+b
 a
 a
 a
 c
 h
 h
-m
+N
 h
 h
-b
+M
 a
 a
 a
@@ -4317,22 +4332,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 b
-i
-i
 m
+m
+m
+m
+P
+a
+a
+a
+M
 i
 i
-b
+N
+i
+i
+M
 a
 a
 a
@@ -4575,19 +4590,19 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
+b
+m
+m
+m
+m
+P
 a
 a
 a
 c
 h
 h
-m
+N
 h
 h
 c
@@ -4833,22 +4848,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 b
+m
+m
+m
+m
+b
+a
+a
+a
+M
 i
 i
 o
 i
 i
-b
+M
 a
 a
 a
@@ -5091,19 +5106,19 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
+b
+m
+m
+m
+m
+b
 a
 a
 a
 c
 h
 h
-m
+N
 h
 h
 c
@@ -5349,22 +5364,22 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 b
-i
-i
-m
-i
-i
 b
+b
+Q
+b
+b
+a
+a
+a
+M
+i
+i
+N
+i
+i
+M
 a
 a
 a
@@ -5619,7 +5634,7 @@ a
 c
 h
 h
-m
+N
 h
 h
 c
@@ -5874,13 +5889,13 @@ a
 a
 a
 a
-b
+M
 i
 i
 o
 i
 i
-b
+M
 a
 a
 a
@@ -6135,8 +6150,8 @@ a
 c
 r
 p
-m
-m
+N
+N
 j
 d
 a
@@ -6392,11 +6407,11 @@ a
 a
 c
 r
-q
-m
+N
+N
 n
 k
-b
+M
 a
 a
 a
@@ -6648,13 +6663,13 @@ a
 a
 a
 a
-b
-b
-l
-l
-l
-b
-b
+M
+M
+N
+O
+N
+M
+M
 a
 a
 a
@@ -6907,11 +6922,11 @@ a
 a
 a
 a
-a
-a
-a
-a
-a
+M
+l
+l
+l
+M
 a
 a
 a
@@ -8715,10 +8730,10 @@ a
 a
 a
 a
-f
-f
-f
-e
+a
+a
+a
+a
 a
 a
 a
@@ -8972,11 +8987,11 @@ a
 a
 a
 a
-f
-f
 a
 a
-f
+a
+a
+a
 a
 a
 a
@@ -9230,7 +9245,7 @@ a
 a
 a
 a
-f
+a
 a
 a
 a
@@ -9488,11 +9503,11 @@ a
 a
 a
 a
-f
-f
 a
-f
-f
+a
+a
+a
+a
 a
 a
 a
@@ -9746,11 +9761,11 @@ a
 a
 a
 a
-g
 a
 a
 a
-g
+a
+a
 a
 a
 a
@@ -10004,11 +10019,11 @@ a
 a
 a
 a
-g
 a
 a
 a
-g
+a
+a
 a
 a
 a
@@ -10262,11 +10277,11 @@ a
 a
 a
 a
-f
 a
 a
 a
-f
+a
+a
 a
 a
 a
@@ -10520,11 +10535,11 @@ a
 a
 a
 a
-g
 a
 a
 a
-g
+a
+a
 a
 a
 a
@@ -10778,11 +10793,11 @@ a
 a
 a
 a
-g
 a
 a
 a
-g
+a
+a
 a
 a
 a
@@ -11036,10 +11051,10 @@ a
 a
 a
 a
-f
-f
 a
-f
+a
+a
+a
 a
 a
 a
@@ -11294,7 +11309,7 @@ a
 a
 a
 a
-f
+a
 a
 a
 a
@@ -11552,11 +11567,11 @@ a
 a
 a
 a
-f
-f
 a
 a
-f
+a
+a
+a
 a
 a
 a
@@ -11811,10 +11826,10 @@ a
 a
 a
 a
-f
-f
-f
-f
+a
+a
+a
+a
 a
 a
 a
