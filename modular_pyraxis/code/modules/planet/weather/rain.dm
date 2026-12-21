@@ -77,6 +77,5 @@
 		if(show_message)
 			to_chat(L, effect_message)
 
-/datum/weather/pyraxis/rain/process_effects()
-	..()
+/datum/weather/pyraxis/rain/handle_weather_events()
 	clear_effect(75)
