@@ -326,7 +326,7 @@
 	},
 /obj/machinery/door/airlock/engineeringatmos{
 	name = "Talon Atmospherics";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/sign/directions/engineering/atmospherics{
 	dir = 8;
@@ -336,6 +336,7 @@
 	dir = 4;
 	pixel_y = 29
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/atmospherics)
 "aK" = (
@@ -411,8 +412,9 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/command{
 	name = "Bridge";
-	req_one_access = list(302)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/bridge)
 "aT" = (
@@ -430,11 +432,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/command{
 	name = "Bridge";
-	req_one_access = list(302)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/bridge)
 "aV" = (
@@ -568,8 +571,9 @@
 /obj/machinery/door/airlock/medical{
 	id_tag = "talon_meddoor";
 	name = "Doctor's Cabin";
-	req_one_access = list(303)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/medical,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/crew_quarters/med_room)
 "bh" = (
@@ -755,9 +759,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock{
-	name = "Talon Cryo";
-	req_one_access = list(301)
+	name = "Talon Cryo"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/secure_storage)
 "bE" = (
@@ -1032,8 +1036,9 @@
 /obj/machinery/door/airlock/engineering{
 	id_tag = "talon_engdoor";
 	name = "Engineer's Cabin";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/engineering/star_store)
 "cl" = (
@@ -1100,8 +1105,9 @@
 /obj/machinery/door/airlock/security{
 	id_tag = "talon_secdoor";
 	name = "Guard's Cabin";
-	req_one_access = list(306)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/crew_quarters/sec_room)
 "cH" = (
@@ -1139,8 +1145,9 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/sec{
 	id_tag = "talon_secdoor";
-	req_one_access = list(306)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security,
 /turf/simulated/floor/plating,
 /area/talon_v2/crew_quarters/sec_room)
 "cP" = (
@@ -1254,7 +1261,7 @@
 /obj/machinery/door/airlock/command{
 	id_tag = "talon_capdoor";
 	name = "Captain's Cabin";
-	req_one_access = list(302)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -1268,6 +1275,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/crew_quarters/cap_room)
 "dl" = (
@@ -1760,7 +1768,7 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/hatch{
 	name = "Generator Room";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -1771,6 +1779,7 @@
 /obj/structure/sign/warning/radioactive{
 	pixel_y = 32
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/generators)
 "eN" = (
@@ -2413,12 +2422,15 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/ofd_ops)
 "gX" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/manifold/hidden/aux,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/ofd_ops)
 "ha" = (
@@ -2445,9 +2457,10 @@
 /area/talon_v2/maintenance/wing_starboard)
 "hd" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/aft_port)
 "hg" = (
@@ -2698,11 +2711,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/airlock/glass_security{
 	name = "Talon Armory";
-	req_one_access = list(302,306)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
+/obj/effect/mapping_helpers/airlock/access/any/talon/security,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/armory)
 "hT" = (
@@ -2719,10 +2734,10 @@
 	},
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
-	name = "Escape Pod";
-	req_one_access = list(301)
+	name = "Escape Pod"
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/central_hallway/fore)
 "hW" = (
@@ -2768,7 +2783,7 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Engineering";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/sign/warning/nosmoking_1{
 	pixel_x = -26
@@ -2779,6 +2794,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering)
 "ii" = (
@@ -2840,9 +2856,8 @@
 "ir" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/machinery/door/firedoor/glass/talon,
-/obj/machinery/door/airlock/maintenance/common{
-	req_access = list(304)
-	},
+/obj/machinery/door/airlock/maintenance/common,
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/maintenance/wing_port)
 "is" = (
@@ -3026,7 +3041,7 @@
 	},
 /obj/machinery/door/airlock/glass_security{
 	name = "O.F.D. Ops";
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -3034,6 +3049,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/ofd_ops)
 "iQ" = (
@@ -3092,7 +3108,7 @@
 "jk" = (
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -3102,6 +3118,7 @@
 	req_one_access = list(301)
 	},
 /obj/effect/map_helper/airlock/sensor/ext_sensor,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_port)
 "jn" = (
@@ -3302,12 +3319,13 @@
 /area/talon_v2/engineering/port)
 "kj" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/fore_starboard)
 "kk" = (
@@ -3524,8 +3542,9 @@
 	},
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Engine Crawlway Access";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/starboard)
 "le" = (
@@ -3723,12 +3742,12 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/airlock/glass_centcom{
-	name = "Talon Storage";
-	req_one_access = list(301)
+	name = "Talon Storage"
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/eva_storage)
 "lK" = (
@@ -3772,7 +3791,7 @@
 "lR" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/medical{
-	req_one_access = list(303)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -3782,6 +3801,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/medical,
 /turf/simulated/floor/tiled/white,
 /area/talon_v2/medical)
 "lS" = (
@@ -4076,8 +4096,9 @@
 /obj/machinery/door/airlock/medical{
 	id_tag = "talon_meddoor";
 	name = "Doctor's Cabin";
-	req_one_access = list(303)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/medical,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/crew_quarters/med_room)
 "ne" = (
@@ -4355,8 +4376,9 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1421;
 	id_tag = "tal_shuttle_sb";
-	req_one_access = list(301)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/talonboat)
 "od" = (
@@ -4667,12 +4689,13 @@
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/talonboat)
 "pl" = (
@@ -4696,8 +4719,9 @@
 /obj/machinery/door/airlock/security{
 	id_tag = "talon_secdoor";
 	name = "Guard's Cabin";
-	req_one_access = list(306)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/crew_quarters/sec_room)
 "pp" = (
@@ -5094,11 +5118,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineeringatmos{
 	name = "Talon Atmospherics";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port_store)
 "qD" = (
@@ -5404,7 +5429,7 @@
 "rS" = (
 /obj/machinery/door/window/brigdoor/eastleft{
 	dir = 1;
-	req_access = list(301)
+	req_access = null
 	},
 /obj/machinery/button/remote/blast_door{
 	dir = 1;
@@ -5413,6 +5438,9 @@
 	},
 /obj/machinery/conveyor_switch/oneway{
 	id = "talontrash"
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/starboard)
@@ -5480,9 +5508,9 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock{
 	id_tag = "talon_pilotdoor";
-	name = "Pilot's Cabin";
-	req_one_access = list(307)
+	name = "Pilot's Cabin"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/pilot,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/crew_quarters/pilot_room)
 "sh" = (
@@ -5531,7 +5559,7 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/glass_security{
 	name = "Talon Brig/Sec";
-	req_one_access = list(302,306)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -5545,6 +5573,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security,
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/brig)
 "so" = (
@@ -5685,9 +5715,10 @@
 /area/space)
 "sI" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/fore_starboard)
 "sJ" = (
@@ -5728,7 +5759,7 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Port Eng. Storage";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -5736,6 +5767,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port_store)
 "sR" = (
@@ -5907,8 +5939,9 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/medical{
 	id_tag = "talon_meddoor";
-	req_one_access = list(303)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/medical,
 /turf/simulated/floor/plating,
 /area/talon_v2/crew_quarters/med_room)
 "tx" = (
@@ -6186,11 +6219,11 @@
 "uF" = (
 /obj/machinery/door/window/brigdoor/eastleft{
 	dir = 1;
-	req_access = list(302,306)
+	req_access = null
 	},
 /obj/machinery/door/window/brigdoor/eastleft{
 	dir = 2;
-	req_access = list(302,306)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -6206,6 +6239,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/light/small{
 	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/brig)
@@ -6595,8 +6634,10 @@
 "vU" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/sec{
-	req_one_access = list(302,306)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security,
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/brig)
 "vV" = (
@@ -6671,9 +6712,12 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/eva_storage)
 "wi" = (
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/ofd_ops)
 "wm" = (
@@ -6783,11 +6827,13 @@
 /area/talon_v2/engineering)
 "wz" = (
 /obj/machinery/door/window/brigdoor/eastleft{
-	req_access = list();
-	req_one_access = list(301)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port)
@@ -6841,13 +6887,14 @@
 "wN" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/medical{
-	req_one_access = list(303)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/medical,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/medical)
 "wP" = (
@@ -6928,10 +6975,11 @@
 /area/talon_v2/crew_quarters/mine_room)
 "xa" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/aft_starboard)
 "xb" = (
@@ -6972,10 +7020,12 @@
 	dir = 4
 	},
 /obj/machinery/door/window/brigdoor/northright{
-	req_access = list();
-	req_one_access = list(301)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/maintenance/wing_starboard)
 "xh" = (
@@ -7073,6 +7123,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/plating,
 /area/talon_v2/maintenance/wing_port)
 "xx" = (
@@ -7127,12 +7178,11 @@
 /area/talon_v2/crew_quarters/meditation)
 "xN" = (
 /obj/machinery/door/firedoor/glass/talon,
-/obj/machinery/door/airlock/maintenance/common{
-	req_access = list(305)
-	},
+/obj/machinery/door/airlock/maintenance/common,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/plating,
 /area/talon_v2/maintenance/wing_starboard)
 "xP" = (
@@ -7179,8 +7229,9 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Starboard Engines";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/starboard)
 "xZ" = (
@@ -7342,9 +7393,10 @@
 /area/talon_v2/medical)
 "yz" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/aft_starboard)
 "yA" = (
@@ -7939,14 +7991,13 @@
 "AU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
 /obj/machinery/door/firedoor/glass/talon,
-/obj/machinery/door/airlock/maintenance/common{
-	req_access = list(304)
-	},
+/obj/machinery/door/airlock/maintenance/common,
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/maintenance/wing_starboard)
 "AV" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/door/blast/regular/open{
@@ -7958,6 +8009,7 @@
 	pixel_y = -28;
 	req_one_access = list(301)
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/talonboat)
 "AY" = (
@@ -8099,7 +8151,7 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Talon Atmospherics Maintenance Access";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -8107,6 +8159,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/atmospherics)
 "BH" = (
@@ -8686,8 +8739,9 @@
 "Ec" = (
 /obj/machinery/door/airlock/maintenance/cargo{
 	id_tag = "talon_minerdoor";
-	req_one_access = list(305)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/plating,
 /area/talon_v2/crew_quarters/mine_room)
 "Ee" = (
@@ -8704,12 +8758,13 @@
 /obj/machinery/door/airlock/mining{
 	id_tag = "talon_minerdoor";
 	name = "Miner's Cabin";
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/crew_quarters/mine_room)
 "Ej" = (
@@ -8837,11 +8892,11 @@
 "ED" = (
 /obj/machinery/door/window/brigdoor/eastleft{
 	dir = 1;
-	req_access = list(302,306)
+	req_access = null
 	},
 /obj/machinery/door/window/brigdoor/eastleft{
 	dir = 2;
-	req_access = list(302,306)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -8857,6 +8912,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/light/small{
 	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/security{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/brig)
@@ -8922,8 +8983,9 @@
 /obj/machinery/door/airlock/command{
 	id_tag = "talon_capdoor";
 	name = "Captain's Cabin";
-	req_one_access = list(302)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/command,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/bridge)
 "EO" = (
@@ -9155,9 +9217,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/airlock/voidcraft{
-	name = "Cabin Access";
-	req_one_access = list(307)
+	name = "Cabin Access"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/pilot,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/talonboat)
 "Fz" = (
@@ -9858,8 +9920,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Port Engines";
-	req_one_access = list(301)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port)
 "HI" = (
@@ -9957,8 +10020,9 @@
 	},
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Engine Crawlway Access";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port)
 "HX" = (
@@ -10281,8 +10345,9 @@
 	},
 /obj/machinery/door/airlock/glass_research{
 	name = "Anomaly Storage";
-	req_one_access = list(301)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/anomaly_storage)
 "IU" = (
@@ -10413,9 +10478,10 @@
 /area/talon_v2/maintenance/wing_port)
 "Jr" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_port)
 "Jt" = (
@@ -10438,11 +10504,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineeringatmos{
 	name = "Talon Atmospherics";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/sign/warning/nosmoking_1{
 	pixel_x = 26
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/engineering/atmospherics)
 "Jy" = (
@@ -10585,7 +10652,7 @@
 "JV" = (
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
@@ -10593,6 +10660,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_starboard)
 "JZ" = (
@@ -10623,12 +10691,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
-	name = "Cargo Bay";
-	req_one_access = list(305)
+	name = "Cargo Bay"
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/central_hallway/port)
 "Kg" = (
@@ -10640,9 +10708,10 @@
 /area/talon_v2/crew_quarters/cap_room)
 "Kk" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/fore_port)
 "Km" = (
@@ -10758,9 +10827,9 @@
 	},
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 1;
-	req_one_access = list(301)
+	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/central_hallway/port)
 "KH" = (
@@ -10844,10 +10913,10 @@
 "KX" = (
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
-	name = "Hangar Bay";
-	req_one_access = list(301)
+	name = "Hangar Bay"
 	},
 /obj/machinery/door/firedoor/glass/talon,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/hangar)
 "KY" = (
@@ -10882,9 +10951,9 @@
 "Le" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 1;
-	req_one_access = list(301)
+	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/central_hallway/star)
 "Lg" = (
@@ -10987,13 +11056,14 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Starboard Eng. Storage";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/star_store)
 "Lx" = (
@@ -11130,9 +11200,9 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 1;
-	name = "Cargo Bay";
-	req_one_access = list(305)
+	name = "Cargo Bay"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/central_hallway/star)
 "LJ" = (
@@ -11188,7 +11258,7 @@
 "LQ" = (
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -11209,6 +11279,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/talonboat)
 "LR" = (
@@ -11356,9 +11427,10 @@
 /area/talon_v2/engineering/atmospherics)
 "Mp" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_starboard)
 "Mr" = (
@@ -11504,9 +11576,10 @@
 /area/talon_v2/crew_quarters/restrooms)
 "ML" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_starboard)
 "MO" = (
@@ -11546,8 +11619,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Starboard Engines";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/starboard)
 "MW" = (
@@ -11748,13 +11822,14 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Port Eng. Storage";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port_store)
 "NG" = (
@@ -11902,13 +11977,14 @@
 	},
 /obj/machinery/door/airlock/mining{
 	name = "Refinery";
-	req_one_access = list(305)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/supply,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/refining)
 "Oj" = (
@@ -12017,11 +12093,13 @@
 /area/talon_v2/crew_quarters/restrooms)
 "OE" = (
 /obj/machinery/door/window/brigdoor/eastright{
-	req_access = list();
-	req_one_access = list(301)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer{
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port)
@@ -12199,7 +12277,7 @@
 "Ph" = (
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
@@ -12207,14 +12285,16 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_port)
 "Pi" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Port Engines";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port)
 "Pj" = (
@@ -12739,12 +12819,13 @@
 /area/talon_v2/crew_quarters/bar)
 "QV" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/fore_port)
 "QW" = (
@@ -12771,11 +12852,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Port Engines & Spare Fuel";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/sign/warning/nosmoking_1{
 	pixel_x = -26
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/port)
 "Rd" = (
@@ -13076,8 +13158,9 @@
 "Sj" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/medical{
-	req_one_access = list(303)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/medical,
 /turf/simulated/floor/plating,
 /area/talon_v2/medical)
 "Sk" = (
@@ -13194,10 +13277,12 @@
 	dir = 8
 	},
 /obj/machinery/door/window/brigdoor/northleft{
-	req_access = list();
-	req_one_access = list(301)
+	req_access = null
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/maintenance/wing_port)
 "SE" = (
@@ -13247,12 +13332,12 @@
 	},
 /obj/machinery/door/airlock{
 	id_tag = "talon_pilotdoor";
-	name = "Pilot's Cabin";
-	req_one_access = list(307)
+	name = "Pilot's Cabin"
 	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/pilot,
 /turf/simulated/floor/tiled/techmaint,
 /area/talon_v2/crew_quarters/pilot_room)
 "SN" = (
@@ -13396,11 +13481,12 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/maintenance/engi{
 	name = "Starboard Eng. Storage";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/star_store)
 "Tl" = (
@@ -14406,7 +14492,7 @@
 "WC" = (
 /obj/effect/map_helper/airlock/door/ext_door,
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -14416,6 +14502,7 @@
 	pixel_y = 24;
 	req_one_access = list(301)
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_starboard)
 "WF" = (
@@ -14475,9 +14562,9 @@
 "WN" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/glass{
-	name = "Hangar Bay";
-	req_one_access = list(301)
+	name = "Hangar Bay"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor,
 /area/talon_v2/hangar)
 "WQ" = (
@@ -14867,10 +14954,11 @@
 /area/talon_v2/hangar)
 "Yg" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/aux,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/aft_port)
 "Yh" = (
@@ -15129,7 +15217,7 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/engineering{
 	name = "Talon Starboard Engines & Trash Management";
-	req_one_access = list(304)
+	req_one_access = null
 	},
 /obj/structure/sign/warning/nosmoking_1{
 	pixel_x = 26
@@ -15137,6 +15225,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/plating,
 /area/talon_v2/engineering/starboard)
 "YX" = (
@@ -15278,7 +15367,7 @@
 /obj/machinery/door/airlock/glass_external{
 	frequency = 1421;
 	id_tag = "tal_shuttle_sb";
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/machinery/door/blast/regular/open{
 	id = "talon_boat_east"
@@ -15289,6 +15378,7 @@
 	pixel_y = -28;
 	req_one_access = list(301)
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/talonboat)
 "Zv" = (
@@ -15314,8 +15404,9 @@
 /obj/machinery/door/airlock/engineering{
 	id_tag = "talon_engdoor";
 	name = "Engineer's Cabin";
-	req_one_access = list(304)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/talon/engineer,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/crew_quarters/eng_room)
 "Zx" = (
@@ -15404,9 +15495,10 @@
 /area/talon_v2/ofd_ops)
 "ZJ" = (
 /obj/machinery/door/airlock/glass_external{
-	req_one_access = list(301)
+	req_one_access = null
 	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/talon/general,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/talon_v2/maintenance/wing_port)
 "ZK" = (

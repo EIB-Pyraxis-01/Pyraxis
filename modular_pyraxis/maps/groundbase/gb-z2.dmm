@@ -6772,7 +6772,6 @@
 /area/groundbase/command/bridge)
 "sy" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarypubliccomp,
 /obj/machinery/light{
 	dir = 1
 	},

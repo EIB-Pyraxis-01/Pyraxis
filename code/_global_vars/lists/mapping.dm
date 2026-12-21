@@ -68,3 +68,12 @@ GLOBAL_LIST_EMPTY(eventabductors) // List of scatter landmarks for VOREStation a
 
 GLOBAL_LIST_EMPTY(bslockers) // List of (roundstart) bluespace lockers
 GLOBAL_LIST_EMPTY(anomalystart) // PY Add - Turfs where anomaly things spawn
+
+/// Just a list of all the area objects in the game
+/// Note, areas can have duplicate types
+GLOBAL_LIST_EMPTY(areas)
+/// Used by jump-to-area etc. Updated by area/updateName()
+/// If this is null, it needs to be recalculated. Use get_sorted_areas() as a getter please
+GLOBAL_LIST_EMPTY(sortedAreas)
+/// An association from typepath to area instance. Only includes areas with `unique` set.
+GLOBAL_LIST_EMPTY_TYPED(areas_by_type, /area)
