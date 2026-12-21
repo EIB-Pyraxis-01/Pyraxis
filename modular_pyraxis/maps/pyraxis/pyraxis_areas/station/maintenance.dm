@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/maintenance
 	name = "Maintenance"
 	icon_state = "maint"
+	flags = RAD_SHIELDED | AREA_FORBID_EVENTS | AREA_CRYOPLANET_SHIELDED
 
 /area/pyraxis/station/inside/maintenance/engineering
 	name = "Engineering Maintenance"
