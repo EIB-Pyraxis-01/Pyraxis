@@ -25,7 +25,7 @@
 				if(prob(85))
 					return
 			if("winter")
-				if(prob(25))
+				if(prob(15))
 					return
 
 		chill()
@@ -53,7 +53,7 @@
 				if(prob(85))
 					return
 			if("winter")
-				if(prob(25))
+				if(prob(35))
 					return
 
 		chill()

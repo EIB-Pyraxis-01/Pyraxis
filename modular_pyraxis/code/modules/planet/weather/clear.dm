@@ -38,4 +38,4 @@
 	. = ..()
 
 /datum/weather/pyraxis/clear/handle_weather_events()
-	clear_effect(25)
+	/*clear_effect(25)*/

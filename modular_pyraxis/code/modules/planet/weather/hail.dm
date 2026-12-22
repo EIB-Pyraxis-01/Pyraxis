@@ -81,4 +81,4 @@
 			to_chat(H, effect_message)
 
 /datum/weather/pyraxis/hail/handle_weather_events()
-	snow_effect(75)
+	/*snow_effect(75)*/

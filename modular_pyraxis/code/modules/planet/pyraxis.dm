@@ -111,35 +111,37 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 	var/min_lightning_cooldown = 0
 	var/max_lightning_cooldown = 0
 
+/*
 /datum/weather/pyraxis/proc/changeTurfs(snowing, fail_chance)
-	var/datum/planet/pyraxis/planet = holder.our_planet
-	if(!planet.chillable_turfs)
-		planet.buildWeatherLists()
+    var/datum/planet/pyraxis/planet = holder.our_planet
+    if(!planet.chillable_turfs)
+        planet.buildWeatherLists()
 
-	var/list/source = snowing ? planet.chillable_turfs : planet.clearable_turfs
-	var/list/destination = snowing ? planet.clearable_turfs : planet.chillable_turfs
+    var/list/source = snowing ? planet.chillable_turfs : planet.clearable_turfs
+    var/list/destination = snowing ? planet.clearable_turfs : planet.chillable_turfs
 
-	for(var/n in 1 to rand(5, 15))
-		if(prob(fail_chance))
-			continue
-		var/turf/simulated/floor/outdoors/turf = pick(source)
-		if(!istype(turf))
-			continue
-		if(!turf.is_outdoors())
-			source += turf
-			continue
+    for(var/n in 1 to rand(5, 15))
+        if(prob(fail_chance))
+            continue
+        var/turf/simulated/floor/outdoors/T = pick_n_take(source)
+        if(!istype(T))
+            continue
+        if(!T.is_outdoors())
+            source += T
+            continue
 
-		var/was_snow = istype(turf, /turf/simulated/floor/outdoors/snow)
-		if(snowing && !was_snow)
-			turf.chill()
-		else if(!snowing && was_snow)
-			turf.demote()
+        var/was_snow = istype(T, /turf/simulated/floor/outdoors/snow)
+        if(snowing && !was_snow)
+            T.chill()
+        else if(!snowing && was_snow && LAZYLEN(T.turf_layers))
+            T.demote()
 
-		if(istype(turf, /turf/simulated/floor/outdoors/snow))
-			destination += turf
+        if(istype(T, /turf/simulated/floor/outdoors/snow) == snowing)
+            destination += T
 
 /datum/weather/pyraxis/proc/snow_effect(fail_chance = 90)
 	changeTurfs(TRUE, fail_chance)
 
 /datum/weather/pyraxis/proc/clear_effect(fail_chance = 90)
 	changeTurfs(FALSE, fail_chance)
+*/
