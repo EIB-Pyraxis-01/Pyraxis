@@ -180,3 +180,5 @@
       level
   - qol: dorms are protected from cryogenic plant controller
   - bugfix: fixed snowy plating icon paths and edge states
+  lbnesquik:
+  - rscadd: Allow squirming from absorbed prey
