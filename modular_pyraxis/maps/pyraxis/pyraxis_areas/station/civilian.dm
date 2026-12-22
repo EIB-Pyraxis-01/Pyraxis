@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/civilian
 	name = "Civilian"
 	icon_state = "green"
+	holomap_color = HOLOMAP_AREACOLOR_CIV
 
 /area/pyraxis/station/inside/civilian/kitchen
 	name = "Kitchen"

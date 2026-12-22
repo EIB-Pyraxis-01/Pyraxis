@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/cargo
 	name = "Cargo"
 	icon_state = "quart"
+	holomap_color = HOLOMAP_AREACOLOR_CARGO
 
 /area/pyraxis/station/inside/cargo/lounge
 	name = "Cargo Lounge"

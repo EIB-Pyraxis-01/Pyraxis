@@ -11,6 +11,7 @@
 /area/pyraxis/station/outside
 	name = "Pyraxis - Outside"
 	outdoors = TRUE
+	flags = AREA_FORBID_EVENTS
 
 /area/pyraxis/station/inside/hallway
 	name = "Hallway"
@@ -202,6 +203,9 @@
 
 /area/pyraxis/station/inside/septic/upper
 	name = "Septic Tank Access"
+
+/area/pyraxis/station/inside/mountain
+	flags = AREA_FORBID_EVENTS
 
 /area/pyraxis/station/inside/mountain/lower/medical
 	name = "Lower Mountain - Near Medical"

@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/medical
 	name = "Medical"
 	icon_state = "medbay"
+	holomap_color = HOLOMAP_AREACOLOR_MEDICAL
 
 /area/pyraxis/station/inside/medical/lounge
 	name = "Medical Lounge"

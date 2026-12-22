@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/command
 	name = "Command"
 	icon_state = "bridge"
+	holomap_color = HOLOMAP_AREACOLOR_COMMAND
 
 /area/pyraxis/station/inside/command/bridge
 	name = "Bridge"

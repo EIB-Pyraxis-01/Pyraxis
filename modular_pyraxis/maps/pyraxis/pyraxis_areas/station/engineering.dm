@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/engineering
 	name = "Engineering"
 	icon_state = "engine"
+	holomap_color = HOLOMAP_AREACOLOR_ENGINEERING
 
 /area/pyraxis/station/outside/engineering
 	name = "Engineering - Outside"

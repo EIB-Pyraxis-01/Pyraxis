@@ -1,6 +1,7 @@
 /area/pyraxis/station/inside/security
 	name = "Security"
 	icon_state = "security"
+	holomap_color = HOLOMAP_AREACOLOR_SECURITY
 
 /area/pyraxis/station/outside/security
 	name = "Security - Outside"
