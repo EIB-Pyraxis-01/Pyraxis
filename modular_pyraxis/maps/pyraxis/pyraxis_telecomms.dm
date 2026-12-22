@@ -7,13 +7,25 @@
 /obj/machinery/telecomms/broadcaster/preset_right/pyraxis
 	id = "pyraxis_tx"
 
+// RELAYS
+/////////////////////////////////////////////////////////////////////////////////////////
+/obj/machinery/telecomms/relay/preset/pyraxis/transit
+	id = "Road Telecommunications Tower Relay"
+	listening_level = Z_LEVEL_PYRAXIS_TRANSIT
+	autolinkers = list("road_relay")
+
+/obj/machinery/telecomms/relay/preset/pyraxis/transit
+	id = "Town Telecommunications Relay"
+	listening_level = Z_LEVEL_PYRAXIS_TOWN
+	autolinkers = list("town_relay")
+
 // HUB
 /////////////////////////////////////////////////////////////////////////////////////////
 /obj/machinery/telecomms/hub/preset/pyraxis
 	id = "Hub"
 	network = "tcommsat"
 	autolinkers = list(
-		"hub", "s_relay",
+		"hub", "s_relay", "road_relay", "town_relay",
 		"medical", "supply", "service", "common", "command", "engineering", "security",
 		"receiverA", "broadcasterA"
 	)
