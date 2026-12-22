@@ -6,6 +6,7 @@
 	chill_on_load = mapload
 
 /turf/simulated/floor/outdoors/grass/sif/seasonal
+	tree_chance = 0
 	turf_layers = list(
 		/turf/simulated/floor/outdoors/rocks,
 		/turf/simulated/floor/outdoors/newdirt
