@@ -7,6 +7,9 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 	planetary_wall_type = /turf/unsimulated/wall/planetary/sif
 	cryogenic_temp_shift = TRUE
 
+	var/list/chillable_turfs
+	var/list/clearable_turfs
+
 /datum/planet/pyraxis/New()
 	..()
 	GLOB.planet_pyraxis = src
@@ -90,6 +93,16 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 
 	update_sun_deferred(new_brightness, new_color)
 
+/datum/planet/pyraxis/proc/buildWeatherLists()
+	chillable_turfs = list()
+	clearable_turfs = list()
+
+	for(var/turf/simulated/floor/outdoors/turf in planet_floors)
+		if(istype(turf, /turf/simulated/floor/outdoors/snow))
+			clearable_turfs.Add(turf)
+		else
+			chillable_turfs.Add(turf)
+
 /datum/time/pyraxis
 	seconds_in_day = 60 * 60 * 27 * 10 // 972000 seconds - 27 hours
 
@@ -98,24 +111,35 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 	var/min_lightning_cooldown = 0
 	var/max_lightning_cooldown = 0
 
+/datum/weather/pyraxis/proc/changeTurfs(snowing, fail_chance)
+	var/datum/planet/pyraxis/planet = holder.our_planet
+	if(!planet.chillable_turfs)
+		planet.buildWeatherLists()
+
+	var/list/source = snowing ? planet.chillable_turfs : planet.clearable_turfs
+	var/list/destination = snowing ? planet.clearable_turfs : planet.chillable_turfs
+
+	for(var/n in 1 to rand(5, 15))
+		if(prob(fail_chance))
+			continue
+		var/turf/simulated/floor/outdoors/turf = pick(source)
+		if(!istype(turf))
+			continue
+		if(!turf.is_outdoors())
+			source += turf
+			continue
+
+		var/was_snow = istype(turf, /turf/simulated/floor/outdoors/snow)
+		if(snowing && !was_snow)
+			turf.chill()
+		else if(!snowing && was_snow)
+			turf.demote()
+
+		if(istype(turf, /turf/simulated/floor/outdoors/snow))
+			destination += turf
+
 /datum/weather/pyraxis/proc/snow_effect(fail_chance = 90)
-	if(holder.our_planet.planet_floors.len)
-		var/i = rand(5, 15)
-		while(i-- > 0)
-			if(prob(fail_chance))
-				continue
-			var/turf/T = pick(holder.our_planet.planet_floors)
-			if(T.is_outdoors() && isfloor(T))
-				var/turf/simulated/floor/floor = T
-				floor.chill()
+	changeTurfs(TRUE, fail_chance)
 
 /datum/weather/pyraxis/proc/clear_effect(fail_chance = 90)
-	if(holder.our_planet.planet_floors.len)
-		var/i = rand(5, 15)
-		while(i-- > 0)
-			if(prob(fail_chance))
-				continue
-			var/turf/simulated/the_floor = pick(holder.our_planet.planet_floors)
-			if(istype(the_floor, /turf/simulated/floor/outdoors/snow))
-				var/turf/simulated/floor/outdoors/snow/the_snow = the_floor
-				the_snow.demote()
+	changeTurfs(FALSE, fail_chance)
