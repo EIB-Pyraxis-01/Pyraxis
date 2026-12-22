@@ -115,5 +115,7 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 		while(i-- > 0)
 			if(prob(fail_chance))
 				continue
-			var/turf/simulated/floor/outdoors/the_floor = pick(holder.our_planet.planet_floors)
-			the_floor.demote()
+			var/turf/simulated/the_floor = pick(holder.our_planet.planet_floors)
+			if(istype(the_floor, /turf/simulated/floor/outdoors/snow))
+				var/turf/simulated/floor/outdoors/snow/the_snow = the_floor
+				the_snow.demote()
