@@ -171,20 +171,26 @@
 // Cliff climbing requires climbing gear.
 /datum/element/climbable/cliff/do_climb(obj/climbed_thing, mob/living/user, delay_time)
 	// Special snowflake handling, because north facing cliffs require half the time
-	var/obj/structure/cliff/C = climbed_thing
-	if(C.is_double_cliff)
-		delay_time /= 2
+	// Pyraxis edit begin - We lack double cliffs
+	// var/obj/structure/cliff/C = climbed_thing
+	//if(C.is_double_cliff)
+	//	delay_time /= 2
+	// Pyraxis edit end
 	. = ..(climbed_thing, user, delay_time)
 
 /datum/element/climbable/cliff/can_climb(obj/climbed_thing, mob/living/user, post_climb_check=0)
+	// Pyraxis edit begin - Cliff always climbable
 	if(ishuman(user))
 		var/mob/living/carbon/human/H = user
 		var/obj/item/clothing/shoes/shoes = H.shoes
+		climb_delay = 8 SECONDS
 		if(shoes && shoes.rock_climbing)
-			return ..() // Do the other checks too.
+			climb_delay = 3.5 SECONDS
+	return ..() // Do the other checks too.
 
-	to_chat(user, span_warning("\The [climbed_thing] is too steep to climb unassisted."))
-	return FALSE
+	//to_chat(user, span_warning("\The [climbed_thing] is too steep to climb unassisted."))
+	//return FALSE
+	// Pyraxis edit end
 
 
 // Breaks if climbed while unanchored, railings.
