@@ -1,60 +1,24 @@
-/turf/simulated/floor/outdoors
-	var/chill_on_load = FALSE
-
-/turf/simulated/floor/outdoors/grass/sif/seasonal/Initialize(mapload)
-	. = ..()
-	chill_on_load = mapload
-
-/turf/simulated/floor/outdoors/grass/sif/seasonal
-	tree_chance = 0
+/turf/simulated/floor/outdoors/grass/pyraxis
+	name = "growth"
+	icon_state = "grass_sif0"
+	initial_flooring = /datum/decl/flooring/grass/sif
+	edge_blending_priority = 4
+	grass_chance = 5
 	turf_layers = list(
 		/turf/simulated/floor/outdoors/rocks,
 		/turf/simulated/floor/outdoors/newdirt
 	)
 
-/turf/simulated/floor/outdoors/grass/sif/seasonal/LateInitialize()
-	. = ..()
-	if(chill_on_load)
-		switch(GLOB.world_time_season)
-			if("spring")
-				if(prob(75))
-					return
-			if("summer")
-				if(prob(90))
-					return
-			if("autumn")
-				if(prob(85))
-					return
-			if("winter")
-				if(prob(15))
-					return
-
-		chill()
-
-/turf/simulated/floor/outdoors/newdirt/seasonal
-	turf_layers = list(
-		/turf/simulated/floor/outdoors/rocks
+	grass_types = list(
+		/obj/structure/flora/sif/eyes = 1,
+		/obj/structure/flora/sif/tendrils = 10,
+		/obj/structure/flora/sif/frostbelle = 1
 	)
 
-/turf/simulated/floor/outdoors/newdirt/seasonal/Initialize(mapload)
-	. = ..()
-	chill_on_load = mapload
-
-/turf/simulated/floor/outdoors/newdirt/seasonal/LateInitialize()
-	. = ..()
-	if(chill_on_load)
-		switch(GLOB.world_time_season)
-			if("spring")
-				if(prob(75))
-					return
-			if("summer")
-				if(prob(90))
-					return
-			if("autumn")
-				if(prob(85))
-					return
-			if("winter")
-				if(prob(35))
-					return
-
-		chill()
+/turf/simulated/floor/outdoors/snow/pyraxis
+	temperature =
+	turf_layers = list(
+		/turf/simulated/floor/outdoors/rocks,
+		/turf/simulated/floor/outdoors/newdirt,
+		/turf/simulated/floor/outdoors/grass/pyraxis
+	)

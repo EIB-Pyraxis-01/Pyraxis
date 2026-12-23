@@ -14,7 +14,7 @@
 	listening_level = Z_LEVEL_PYRAXIS_TRANSIT
 	autolinkers = list("road_relay")
 
-/obj/machinery/telecomms/relay/preset/pyraxis/transit
+/obj/machinery/telecomms/relay/preset/pyraxis/town
 	id = "Town Telecommunications Relay"
 	listening_level = Z_LEVEL_PYRAXIS_TOWN
 	autolinkers = list("town_relay")

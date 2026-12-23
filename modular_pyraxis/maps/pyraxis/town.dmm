@@ -76,13 +76,13 @@
 /obj/effect/map_effect/portal/master/side_b/town{
 	dir = 1
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/town)
 "u" = (
 /obj/effect/map_effect/portal/line/side_b{
 	dir = 1
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/town)
 "v" = (
 /obj/effect/map_effect/portal/line/side_b{
@@ -107,7 +107,7 @@
 /turf/simulated/floor/outdoors/road,
 /area/pyraxis/town)
 "y" = (
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/town)
 "z" = (
 /turf/simulated/floor/outdoors/sidewalk,
@@ -127,7 +127,7 @@
 	icon_state = "1-2";
 	id = "town"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/town)
 "D" = (
 /obj/machinery/light/bigfloorlamp,
@@ -137,7 +137,7 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/town)
 "F" = (
 /turf/simulated/wall/r_wall,
@@ -153,13 +153,15 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "0-2"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/obj/effect/catwalk_plated,
+/turf/simulated/floor,
 /area/pyraxis/town)
 "I" = (
 /obj/structure/cable/orange{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/obj/effect/catwalk_plated,
+/turf/simulated/floor,
 /area/pyraxis/town)
 "J" = (
 /obj/machinery/door/airlock/maintenance/engi,
@@ -54658,7 +54660,7 @@ F
 G
 K
 G
-G
+F
 y
 y
 y

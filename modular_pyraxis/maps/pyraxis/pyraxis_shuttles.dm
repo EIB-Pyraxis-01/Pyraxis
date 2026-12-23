@@ -2,7 +2,7 @@
 	name = "Pyraxis Nav Point"
 
 /obj/effect/shuttle_landmark/pyraxis/escape
-	base_turf = /turf/simulated/floor/outdoors/grass/sif/seasonal
+	base_turf = /turf/simulated/floor/outdoors/grass/pyraxis
 
 /obj/effect/shuttle_landmark/pyraxis/escape/town
 	name = "Pyraxis Town Bus"

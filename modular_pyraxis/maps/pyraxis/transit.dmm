@@ -1,10 +1,10 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "aa" = (
 /obj/effect/shuttle_landmark/pyraxis/escape/base,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "ab" = (
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/space)
 "ac" = (
 /turf/simulated/floor/outdoors/sidewalk,
@@ -24,48 +24,52 @@
 /obj/structure/fence/corner{
 	dir = 1
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "ah" = (
 /obj/structure/fence{
 	dir = 8
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "ai" = (
 /obj/structure/fence/door,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aj" = (
 /obj/structure/fence/corner,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "ak" = (
 /obj/structure/fence,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "al" = (
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "am" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
 	},
 /obj/structure/fence,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "an" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "ao" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
 /obj/structure/cable/orange,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/obj/structure/cable/heavyduty{
+	icon_state = "0-8"
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "0-4"
+	},
+/obj/effect/catwalk_plated,
+/turf/simulated/floor,
 /area/pyraxis/transit/tcomms_tower)
 "ap" = (
 /turf/simulated/wall/r_wall,
@@ -124,19 +128,19 @@
 /obj/structure/fence/electric{
 	dir = 4
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "az" = (
 /obj/structure/fence/door/electric,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aA" = (
 /obj/structure/fence/corner/electric,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aB" = (
 /obj/structure/fence/electric,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aC" = (
 /obj/structure/cable/orange{
@@ -148,7 +152,7 @@
 "aD" = (
 /obj/structure/fence/electric,
 /obj/structure/fence/electric_sign,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aE" = (
 /turf/unsimulated/mineral,
@@ -338,7 +342,7 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "1-4"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "bi" = (
 /obj/item/target,
@@ -418,9 +422,6 @@
 "by" = (
 /turf/simulated/floor/outdoors/newdirt,
 /area/pyraxis/transit/tcomms_tower)
-"bz" = (
-/turf/simulated/floor/outdoors/newdirt/seasonal,
-/area/pyraxis/transit/tcomms_tower)
 "bA" = (
 /obj/effect/floor_decal/road/center{
 	pixel_y = -1
@@ -459,7 +460,7 @@
 /turf/simulated/floor,
 /area/pyraxis/transit/near_base)
 "fm" = (
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "gP" = (
 /turf/simulated/floor,
@@ -468,7 +469,7 @@
 /obj/effect/map_effect/portal/master/side_b/transit_loop{
 	dir = 8
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "hk" = (
 /obj/effect/map_effect/portal/line/side_b{
@@ -489,13 +490,13 @@
 /obj/effect/map_effect/portal/master/side_b/transit_loop_two{
 	dir = 8
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "kZ" = (
 /obj/effect/map_effect/portal/line/side_b{
 	dir = 8
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "mt" = (
 /obj/effect/map_effect/portal/master/side_b/transit{
@@ -515,7 +516,7 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "oQ" = (
 /obj/machinery/door/airlock/maintenance/engi,
@@ -541,15 +542,15 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "rg" = (
 /obj/effect/map_effect/portal/master/side_a/town,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "ro" = (
 /obj/effect/map_effect/portal/line/side_a,
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "rt" = (
 /obj/effect/floor_decal/road/center{
@@ -562,7 +563,7 @@
 	icon_state = "4-8";
 	id = "main3"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "rF" = (
 /turf/unsimulated/mineral,
@@ -581,25 +582,25 @@
 /turf/simulated/floor/outdoors/sidewalk,
 /area/pyraxis/transit)
 "ws" = (
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "xn" = (
 /obj/effect/map_effect/portal/line/side_b{
 	dir = 8
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "xz" = (
 /obj/effect/map_effect/portal/master/side_a/transit_loop_two{
 	dir = 4
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "xY" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "yc" = (
 /turf/simulated/floor/outdoors/sidewalk,
@@ -615,14 +616,15 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "0-4"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/obj/effect/catwalk_plated,
+/turf/simulated/floor,
 /area/pyraxis/transit/near_base)
 "AD" = (
 /obj/structure/cable/ender{
 	icon_state = "4-8";
 	id = "main"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "AS" = (
 /obj/structure/cable/orange,
@@ -632,7 +634,8 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "0-4"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/obj/effect/catwalk_plated,
+/turf/simulated/floor,
 /area/pyraxis/transit)
 "Cc" = (
 /obj/structure/cable/orange{
@@ -669,14 +672,14 @@
 /obj/effect/map_effect/portal/line/side_a{
 	dir = 4
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "Hk" = (
 /obj/structure/cable/ender{
 	icon_state = "1-2";
 	id = "town"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "HM" = (
 /obj/effect/map_effect/portal/line/side_b{
@@ -691,14 +694,14 @@
 /obj/effect/map_effect/portal/master/side_a/transit_loop{
 	dir = 4
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "Ig" = (
 /obj/effect/map_effect/portal/line/side_a,
 /turf/simulated/floor/outdoors/sidewalk,
 /area/pyraxis/transit/near_town)
 "IP" = (
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "Jn" = (
 /turf/space,
@@ -768,14 +771,14 @@
 	icon_state = "4-8";
 	id = "main2"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "PH" = (
 /obj/structure/cable/ender{
 	icon_state = "4-8";
 	id = "main2"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 "Qk" = (
 /obj/structure/cable/orange{
@@ -796,7 +799,8 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "0-4"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/obj/effect/catwalk_plated,
+/turf/simulated/floor,
 /area/pyraxis/transit/near_town)
 "RJ" = (
 /obj/effect/map_effect/portal/line/side_a{
@@ -823,7 +827,7 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "VG" = (
 /turf/simulated/wall/r_wall,
@@ -846,7 +850,7 @@
 /obj/effect/map_effect/portal/line/side_a{
 	dir = 4
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_base)
 "YS" = (
 /obj/effect/map_effect/portal/line/side_a{
@@ -859,7 +863,7 @@
 	icon_state = "4-8";
 	id = "main3"
 	},
-/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit)
 
 (1,1,1) = {"
@@ -2324,7 +2328,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -2342,7 +2346,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -2582,7 +2586,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -2600,7 +2604,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -2840,7 +2844,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -2858,7 +2862,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -3098,7 +3102,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -3116,7 +3120,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -3356,7 +3360,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -3374,7 +3378,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -3614,7 +3618,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -3632,7 +3636,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -3872,7 +3876,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -3890,7 +3894,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -4130,7 +4134,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -4148,7 +4152,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -4388,7 +4392,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -4406,7 +4410,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -4646,7 +4650,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -4664,7 +4668,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -4904,7 +4908,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -4922,7 +4926,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -5162,7 +5166,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -5180,7 +5184,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -5420,7 +5424,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -5438,7 +5442,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -5678,7 +5682,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -5696,7 +5700,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -5936,7 +5940,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -5954,7 +5958,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -6194,7 +6198,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -6212,7 +6216,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -6452,7 +6456,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -6470,7 +6474,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -6710,7 +6714,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -6728,7 +6732,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -6968,7 +6972,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -6986,7 +6990,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -7226,7 +7230,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -7244,7 +7248,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -7484,7 +7488,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -7502,7 +7506,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -7742,7 +7746,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -7760,7 +7764,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -8000,7 +8004,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -8018,7 +8022,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -8258,7 +8262,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -8276,7 +8280,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -8516,7 +8520,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -8534,7 +8538,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -8774,7 +8778,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -8792,7 +8796,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -9032,7 +9036,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -9050,7 +9054,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -9290,7 +9294,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -9308,7 +9312,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -9548,7 +9552,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -9566,7 +9570,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -9806,7 +9810,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -9824,7 +9828,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -10064,7 +10068,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -10082,7 +10086,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -10322,7 +10326,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -10340,7 +10344,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -10580,7 +10584,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -10598,7 +10602,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -10838,7 +10842,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -10856,7 +10860,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -11096,7 +11100,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -11114,7 +11118,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -11354,7 +11358,7 @@ Jn
 Jn
 Jn
 Jn
-ab
+Jn
 ab
 ab
 ac
@@ -11372,7 +11376,7 @@ ac
 ac
 ab
 ab
-ab
+Jn
 Jn
 Jn
 Jn
@@ -26340,7 +26344,7 @@ aE
 by
 by
 by
-bz
+al
 al
 al
 al

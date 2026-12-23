@@ -35,10 +35,10 @@ GLOBAL_DATUM_INIT(captain_announcement, /datum/announcement/minor, new(do_newsca
 	alt_titles = list(JOB_ALT_OVERSEER= /datum/alt_title/overseer, JOB_ALT_FACILITY_DIRECTOR = /datum/alt_title/facility_director, JOB_ALT_CHIEF_SUPERVISOR = /datum/alt_title/chief_supervisor,
 						JOB_ALT_CAPTAIN = /datum/alt_title/captain)
 
-/datum/job/foreman/get_request_reasons()
+/datum/job/captain/get_request_reasons()
 	return list("Engine setup", "Construction project", "Repairs necessary", "Training crew", "Assembling expedition team")
 
-/datum/job/foreman/get_access()
+/datum/job/captain/get_access()
 	return SSaccess.get_all_station_access().Copy()
 
 /datum/alt_title/overseer
