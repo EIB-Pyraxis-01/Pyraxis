@@ -17,7 +17,7 @@
 
 /mob/living/simple_mob/animal/passive/cat/meme/proc/startShow()
 	started = TRUE
-	playsound(src, 'modular_pyraxis/sound/oiiai_rave.ogg', 50, FALSE)
+	playsound(src, 'modular_pyraxis/sound/oiiai_rave.ogg', 25, FALSE)
 
 	cue(0.3, PROC_REF(setSpin), TRUE)
 	cue(1.8, PROC_REF(setSpin), FALSE)
@@ -56,16 +56,18 @@
 
 /mob/living/simple_mob/animal/passive/cat/meme/proc/changeLight()
 	var/list/colors = list("#ff4fd8", "#4fd8ff", "#7dff6a", "#ffd84f")
+	for(var/obj/machinery/light/light in range(5, src))
+		light.flicker(2)
 	set_light(6, 1.5, pick(colors))
 
 /mob/living/simple_mob/animal/passive/cat/meme/proc/kittenBreak()
 	var/second = 0.025
 	setSpin(FALSE)
 	for(var/turf/T in orange(3, src))
-		if(second >= 1.2)
+		if(second >= 1)
 			continue
 		second = second + 0.025
-		if(!T.density && prob(20))
+		if(!T.density && prob(25))
 			cue(second, PROC_REF(spawnKitten), T)
 
 /mob/living/simple_mob/animal/passive/cat/meme/proc/spawnKitten(turf/kittyTurf)

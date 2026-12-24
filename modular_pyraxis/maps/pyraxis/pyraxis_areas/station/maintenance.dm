@@ -2,6 +2,9 @@
 	name = "Maintenance"
 	icon_state = "maint"
 	flags = RAD_SHIELDED | AREA_FORBID_EVENTS | AREA_CRYOPLANET_SHIELDED
+	turf_initializer = new /datum/turf_initializer/maintenance()
+	sound_env = TUNNEL_ENCLOSED
+	ambience = AMBIENCE_MAINTENANCE
 
 /area/pyraxis/station/inside/maintenance/engineering
 	name = "Engineering Maintenance"

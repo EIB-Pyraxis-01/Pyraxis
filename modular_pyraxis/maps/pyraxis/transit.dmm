@@ -155,7 +155,7 @@
 /turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aE" = (
-/turf/unsimulated/mineral,
+/turf/unsimulated/wall/planetary/pyraxis,
 /area/pyraxis/transit/tcomms_tower)
 "aF" = (
 /turf/simulated/wall/r_wall,
@@ -317,7 +317,7 @@
 /turf/simulated/wall/r_wall,
 /area/pyraxis/transit/tcomms_tower/base)
 "ba" = (
-/turf/unsimulated/mineral,
+/turf/unsimulated/wall/planetary/pyraxis,
 /area/pyraxis/transit/tcomms_tower/base)
 "bb" = (
 /turf/simulated/mineral,
@@ -526,7 +526,7 @@
 /turf/simulated/floor,
 /area/pyraxis/transit/near_base)
 "pv" = (
-/turf/unsimulated/mineral,
+/turf/unsimulated/wall/planetary/pyraxis,
 /area/pyraxis/transit/near_town)
 "pC" = (
 /turf/simulated/floor,
@@ -566,7 +566,7 @@
 /turf/simulated/floor/outdoors/snow/pyraxis,
 /area/pyraxis/transit/near_town)
 "rF" = (
-/turf/unsimulated/mineral,
+/turf/unsimulated/wall/planetary/pyraxis,
 /area/pyraxis/transit/near_base)
 "sf" = (
 /obj/machinery/light/bigfloorlamp,
@@ -606,7 +606,7 @@
 /turf/simulated/floor/outdoors/sidewalk,
 /area/pyraxis/transit/near_base)
 "yp" = (
-/turf/unsimulated/mineral,
+/turf/unsimulated/wall/planetary/pyraxis,
 /area/pyraxis/transit)
 "yD" = (
 /obj/structure/cable/orange,

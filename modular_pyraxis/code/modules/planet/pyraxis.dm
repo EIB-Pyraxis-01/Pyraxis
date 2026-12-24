@@ -1,14 +1,44 @@
+#define PYRAXIS_ONE_ATMOSPHERE		92.5
+#define PYRAXIS_AVG_TEMP			243.15 // -30ºC
+
+#define PYRAXIS_PER_N2				0.78
+#define PYRAXIS_PER_O2				0.21
+#define PYRAXIS_PER_N2O				0.00
+#define PYRAXIS_PER_CO2				0.01
+#define PYRAXIS_PER_PHORON			0.00
+
+//Math only beyond this point
+#define PYRAXIS_MOL_PER_TURF	(PYRAXIS_ONE_ATMOSPHERE*CELL_VOLUME/(PYRAXIS_AVG_TEMP*R_IDEAL_GAS_EQUATION))
+#define PYRAXIS_MOL_N2			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_N2)
+#define PYRAXIS_MOL_O2			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_O2)
+#define PYRAXIS_MOL_N2O			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_N2O)
+#define PYRAXIS_MOL_CO2			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_CO2)
+#define PYRAXIS_MOL_PHORON		(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_PHORON)
+
+//Turfmakers
+#define PYRAXIS_SET_ATMOS	nitrogen=PYRAXIS_MOL_N2;oxygen=PYRAXIS_MOL_O2;carbon_dioxide=PYRAXIS_MOL_CO2;phoron=PYRAXIS_MOL_PHORON;temperature=PYRAXIS_AVG_TEMP
+#define PYRAXIS_TURF_CREATE(x)	x/pyraxis/nitrogen=PYRAXIS_MOL_N2;x/pyraxis/oxygen=PYRAXIS_MOL_O2;x/pyraxis/carbon_dioxide=PYRAXIS_MOL_CO2;x/pyraxis/phoron=PYRAXIS_MOL_PHORON;x/pyraxis/temperature=PYRAXIS_AVG_TEMP;x/pyraxis/outdoors=TRUE;x/pyraxis/update_graphic(list/graphic_add = null, list/graphic_remove = null) return 0
+#define PYRAXIS_TURF_CREATE_UN(x)	x/pyraxis/nitrogen=PYRAXIS_MOL_N2;x/pyraxis/oxygen=PYRAXIS_MOL_O2;x/pyraxis/carbon_dioxide=PYRAXIS_MOL_CO2;x/pyraxis/phoron=PYRAXIS_MOL_PHORON;x/pyraxis/temperature=PYRAXIS_AVG_TEMP
+
+/turf/unsimulated/wall/planetary/pyraxis
+	name = "impassable rock"
+	desc = "It's quite impassable"
+	icon = 'icons/turf/walls.dmi'
+	icon_state = "rock-dark"
+	alpha = 0xFF
+	PYRAXIS_SET_ATMOS
+
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/newdirt)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/snow)
+
 GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 
 /datum/planet/pyraxis
 	name = "Pyraxis"
 	desc = "A frigid planet, in the edge of SolGov's controlled space. Some stories talk about anomalous activities in it, but it's yet to be proven."
 	current_time = new /datum/time/pyraxis()
-	planetary_wall_type = /turf/unsimulated/wall/planetary/sif
+	planetary_wall_type = /turf/unsimulated/wall/planetary/pyraxis
 	cryogenic_temp_shift = TRUE
-
-	var/list/chillable_turfs
-	var/list/clearable_turfs
 
 /datum/planet/pyraxis/New()
 	..()
@@ -92,16 +122,6 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 		new_color = rgb(new_r, new_g, new_b)
 
 	update_sun_deferred(new_brightness, new_color)
-
-/datum/planet/pyraxis/proc/buildWeatherLists()
-	chillable_turfs = list()
-	clearable_turfs = list()
-
-	for(var/turf/simulated/floor/outdoors/turf in planet_floors)
-		if(istype(turf, /turf/simulated/floor/outdoors/snow))
-			clearable_turfs.Add(turf)
-		else
-			chillable_turfs.Add(turf)
 
 /datum/time/pyraxis
 	seconds_in_day = 60 * 60 * 27 * 10 // 972000 seconds - 27 hours
