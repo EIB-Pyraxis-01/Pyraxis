@@ -62,7 +62,7 @@
 	var/second = 0.025
 	setSpin(FALSE)
 	for(var/turf/T in orange(3, src))
-		if(second > 1.2)
+		if(second >= 1.2)
 			continue
 		second = second + 0.025
 		if(!T.density && prob(20))
@@ -79,6 +79,7 @@
 	qdel(src)
 
 /mob/living/simple_mob/animal/passive/cat/meme/proc/endShow()
+	new /obj/effect/decal/cleanable/ash(loc)
 	for(var/id in cue_timers)
 		deltimer(id)
 	cue_timers.Cut()
