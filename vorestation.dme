@@ -5176,6 +5176,8 @@
 #include "modular_pyraxis\code\game\objects\effects\step_triggers.dm"
 #include "modular_pyraxis\code\game\objects\items\weapons\id cards\id_stacks.dm"
 #include "modular_pyraxis\code\game\objects\items\weapons\storage\boxes.dm"
+#include "modular_pyraxis\code\game\turfs\flooring\hot_springs.dm"
+#include "modular_pyraxis\code\game\turfs\simulated\outdoors\grass.dm"
 #include "modular_pyraxis\code\modules\events\bluespacelocker.dm"
 #include "modular_pyraxis\code\modules\events\box.dm"
 #include "modular_pyraxis\code\modules\events\event_container.dm"

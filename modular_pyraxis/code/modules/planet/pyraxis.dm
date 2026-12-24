@@ -1,5 +1,6 @@
 #define PYRAXIS_ONE_ATMOSPHERE		92.5
-#define PYRAXIS_AVG_TEMP			243.15 // -30ºC
+#define PYRAXIS_AVG_TEMP			243.15 	// -30ºC
+#define PYRAXIS_CAVE_TEMP			293.15	// 20ºC
 
 #define PYRAXIS_PER_N2				0.78
 #define PYRAXIS_PER_O2				0.21
@@ -28,8 +29,19 @@
 	alpha = 0xFF
 	PYRAXIS_SET_ATMOS
 
+/turf/unsimulated/wall/planetary/pyraxis/cave
+	temperature = PYRAXIS_CAVE_TEMP
+
 PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/newdirt)
 PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/snow)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/rocks)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/road)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/sidewalk)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/grass)
+PYRAXIS_TURF_CREATE(/turf/simulated/mineral/floor)
+
+/turf/simulated/mineral/floor/pyraxis/cave
+	temperature = PYRAXIS_CAVE_TEMP
 
 GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 

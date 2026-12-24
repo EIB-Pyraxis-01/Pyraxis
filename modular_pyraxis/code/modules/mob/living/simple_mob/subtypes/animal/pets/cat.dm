@@ -32,7 +32,7 @@
 	cue(30.2, PROC_REF(kittenBreak))
 	cue(31.4, PROC_REF(endKittenBreak))
 
-	for(var/second in list(34.4, 37.8))
+	for(var/second in list(34.4, 37.6, 40.6))
 		cue(second, PROC_REF(setSpin), FALSE)
 		VARSET_IN(src, dir, WEST, second)
 		cue(second + 0.2, PROC_REF(setSpin), TRUE)
