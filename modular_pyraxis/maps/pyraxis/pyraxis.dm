@@ -2,18 +2,6 @@
 
 	#include "pyraxis_defines.dm"
 
-	#include "pyraxis_areas/station/cargo.dm"
-	#include "pyraxis_areas/station/civilian.dm"
-	#include "pyraxis_areas/station/command.dm"
-	#include "pyraxis_areas/station/elevators.dm"
-	#include "pyraxis_areas/station/engineering.dm"
-	#include "pyraxis_areas/station/maintenance.dm"
-	#include "pyraxis_areas/station/medical.dm"
-	#include "pyraxis_areas/station/security.dm"
-	#include "pyraxis_areas/station/station.dm"
-	#include "pyraxis_areas/town.dm"
-	#include "pyraxis_areas/transit.dm"
-
 	#include "pyraxis_shuttles.dm"
 	#include "pyraxis_telecomms.dm"
 	#include "pyraxis_portals.dm"
