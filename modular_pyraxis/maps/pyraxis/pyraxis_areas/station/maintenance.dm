@@ -121,3 +121,9 @@
 
 /area/pyraxis/station/inside/maintenance/command/upper
 	name = "Upper Command Maintenance"
+
+/area/pyraxis/station/inside/maintenance/ai
+	name = "AI Chamber Maintenance"
+
+/area/pyraxis/station/inside/maintenance/ai/near
+	name = "Near AI Chamber Maintenance"

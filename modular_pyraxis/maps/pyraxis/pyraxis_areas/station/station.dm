@@ -108,6 +108,9 @@
 /area/pyraxis/station/inside/restroom/command/breakroom
 	name = "Command Breakroom Restroom"
 
+/area/pyraxis/station/inside/restroom/ai/breakroom
+	name = "AI Breakroom Restroom"
+
 /area/pyraxis/station/inside/restroom/checkpoint
 	name = "Checkpoint Restroom"
 
@@ -145,6 +148,9 @@
 
 /area/pyraxis/station/inside/breakroom/command
 	name = "Command Breakroom"
+
+/area/pyraxis/station/inside/breakroom/ai
+	name = "AI Breakroom"
 
 // Hallways
 
