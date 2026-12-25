@@ -184,6 +184,13 @@
   - rscadd: Allow squirming from absorbed prey
 2026-12-23:
   Will:
+  - bugfix: Welding material shards back into sheets no longer places the sheet inside
+      the mob's body if done in hand
+2026-12-24:
+  Kashargul:
+  - bugfix: two missing vr pref sets in the vorepanel
+2026-12-23:
+  Will:
   - rscadd: Ports outpost 21 style cliffs
   - bugfix: Welding material shards back into sheets no longer places the sheet inside
       the mob's body if done in hand
