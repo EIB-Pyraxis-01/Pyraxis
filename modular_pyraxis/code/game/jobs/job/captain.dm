@@ -1,12 +1,13 @@
 GLOBAL_DATUM_INIT(captain_announcement, /datum/announcement/minor, new(do_newscast = 1))
 
-/datum/job/foreman
+/datum/job/captain
 	title = JOB_SITE_MANAGER
 	flag = CAPTAIN
-	departments = list(DEPARTMENT_COMMAND, DEPARTMENT_ENGINEERING)
+	departments = list(DEPARTMENT_COMMAND)
+	sorting_order = 3 // Above everyone.
+	departments_managed = list(DEPARTMENT_COMMAND)
 	department_flag = ENGSEC
 	faction = FACTION_STATION
-	sorting_order = 3
 	total_positions = 1
 	spawn_positions = 1
 	supervisors = "company officials and Corporate Regulations"
@@ -16,6 +17,7 @@ GLOBAL_DATUM_INIT(captain_announcement, /datum/announcement/minor, new(do_newsca
 	minimal_access = list() 	//See get_access()
 	minimal_player_age = 14
 	economic_modifier = 20
+
 	minimum_character_age = 25
 	min_age_by_species = list(SPECIES_HUMAN_VATBORN = 14)
 	ideal_character_age = 70 // Old geezer captains ftw
@@ -23,20 +25,33 @@ GLOBAL_DATUM_INIT(captain_announcement, /datum/announcement/minor, new(do_newsca
 	banned_job_species = list(SPECIES_UNATHI, SPECIES_TAJARAN, SPECIES_DIONA, SPECIES_PROMETHEAN, SPECIES_ZADDAT, FBP_MECHANICAL, FBP_DIGITAL)
 
 	disallow_jobhop = TRUE
-	pto_type = PTO_ENGINEERING
+	pto_type = PTO_CIVILIAN
 	dept_time_required = 80 //Pending something more complicated
 
-	outfit_type = /datum/decl/hierarchy/outfit/job/foreman
-	job_description = "The " + JOB_SITE_MANAGER + " manages the Engineering and Command Staff, ensuring the Engineers work oon what needs to be done, handling distribution of manpower and repairs. \
-			The " + JOB_SITE_MANAGER + " is expected to have an understanding of Engineering, and Standard Operating Procedure, and is subject to it, and legal action, in the same way as every other crew member."
+	outfit_type = /datum/decl/hierarchy/outfit/job/captain
+	job_description = "The " + JOB_SITE_MANAGER + " manages the other Command Staff, and through them the rest of the station. Though they have access to everything, \
+						they do not understand everything, and are expected to delegate tasks to the appropriate crew member. The " + JOB_SITE_MANAGER + " is expected to \
+						have an understanding of Standard Operating Procedure, and is subject to it, and legal action, in the same way as every other crew member."
+	alt_titles = list(JOB_ALT_OVERSEER= /datum/alt_title/overseer, JOB_ALT_FACILITY_DIRECTOR = /datum/alt_title/facility_director, JOB_ALT_CHIEF_SUPERVISOR = /datum/alt_title/chief_supervisor,
+						JOB_ALT_CAPTAIN = /datum/alt_title/captain)
 
-	alt_titles = list(JOB_ALT_MAINTENANCE_MANAGER, JOB_ALT_HEAD_ENGINEER)
-
-/datum/job/foreman/get_request_reasons()
+/datum/job/captain/get_request_reasons()
 	return list("Engine setup", "Construction project", "Repairs necessary", "Training crew", "Assembling expedition team")
 
-/datum/job/foreman/get_access()
+/datum/job/captain/get_access()
 	return SSaccess.get_all_station_access().Copy()
+
+/datum/alt_title/overseer
+	title = JOB_ALT_OVERSEER
+
+/datum/alt_title/facility_director
+	title = JOB_ALT_FACILITY_DIRECTOR
+
+/datum/alt_title/chief_supervisor
+	title = JOB_ALT_CHIEF_SUPERVISOR
+
+/datum/alt_title/captain
+	title = JOB_ALT_CAPTAIN
 
 //////////////////////////////////
 //		Head of Personnel

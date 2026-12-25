@@ -1,10 +1,55 @@
+#define PYRAXIS_ONE_ATMOSPHERE		92.5
+#define PYRAXIS_AVG_TEMP			243.15 	// -30ºC
+#define PYRAXIS_CAVE_TEMP			293.15	// 20ºC
+
+#define PYRAXIS_PER_N2				0.78
+#define PYRAXIS_PER_O2				0.21
+#define PYRAXIS_PER_N2O				0.00
+#define PYRAXIS_PER_CO2				0.01
+#define PYRAXIS_PER_PHORON			0.00
+
+//Math only beyond this point
+#define PYRAXIS_MOL_PER_TURF	(PYRAXIS_ONE_ATMOSPHERE*CELL_VOLUME/(PYRAXIS_AVG_TEMP*R_IDEAL_GAS_EQUATION))
+#define PYRAXIS_MOL_N2			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_N2)
+#define PYRAXIS_MOL_O2			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_O2)
+#define PYRAXIS_MOL_N2O			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_N2O)
+#define PYRAXIS_MOL_CO2			(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_CO2)
+#define PYRAXIS_MOL_PHORON		(PYRAXIS_MOL_PER_TURF * PYRAXIS_PER_PHORON)
+
+//Turfmakers
+#define PYRAXIS_SET_ATMOS	nitrogen=PYRAXIS_MOL_N2;oxygen=PYRAXIS_MOL_O2;carbon_dioxide=PYRAXIS_MOL_CO2;phoron=PYRAXIS_MOL_PHORON;temperature=PYRAXIS_AVG_TEMP
+#define PYRAXIS_TURF_CREATE(x)	x/pyraxis/nitrogen=PYRAXIS_MOL_N2;x/pyraxis/oxygen=PYRAXIS_MOL_O2;x/pyraxis/carbon_dioxide=PYRAXIS_MOL_CO2;x/pyraxis/phoron=PYRAXIS_MOL_PHORON;x/pyraxis/temperature=PYRAXIS_AVG_TEMP;x/pyraxis/outdoors=TRUE;x/pyraxis/update_graphic(list/graphic_add = null, list/graphic_remove = null) return 0
+#define PYRAXIS_TURF_CREATE_UN(x)	x/pyraxis/nitrogen=PYRAXIS_MOL_N2;x/pyraxis/oxygen=PYRAXIS_MOL_O2;x/pyraxis/carbon_dioxide=PYRAXIS_MOL_CO2;x/pyraxis/phoron=PYRAXIS_MOL_PHORON;x/pyraxis/temperature=PYRAXIS_AVG_TEMP
+
+/turf/unsimulated/wall/planetary/pyraxis
+	name = "impassable rock"
+	desc = "It's quite impassable"
+	icon = 'icons/turf/walls.dmi'
+	icon_state = "rock-dark"
+	alpha = 0xFF
+	PYRAXIS_SET_ATMOS
+
+/turf/unsimulated/wall/planetary/pyraxis/cave
+	temperature = PYRAXIS_CAVE_TEMP
+
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/newdirt)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/snow)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/rocks)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/road)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/sidewalk)
+PYRAXIS_TURF_CREATE(/turf/simulated/floor/outdoors/grass)
+PYRAXIS_TURF_CREATE(/turf/simulated/mineral/floor)
+
+/turf/simulated/mineral/floor/pyraxis/cave
+	temperature = PYRAXIS_CAVE_TEMP
+
 GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 
 /datum/planet/pyraxis
 	name = "Pyraxis"
 	desc = "A frigid planet, in the edge of SolGov's controlled space. Some stories talk about anomalous activities in it, but it's yet to be proven."
 	current_time = new /datum/time/pyraxis()
-	planetary_wall_type = /turf/unsimulated/wall/planetary/sif
+	planetary_wall_type = /turf/unsimulated/wall/planetary/pyraxis
 	cryogenic_temp_shift = TRUE
 
 /datum/planet/pyraxis/New()
@@ -98,22 +143,37 @@ GLOBAL_DATUM(planet_pyraxis, /datum/planet/pyraxis)
 	var/min_lightning_cooldown = 0
 	var/max_lightning_cooldown = 0
 
+/*
+/datum/weather/pyraxis/proc/changeTurfs(snowing, fail_chance)
+    var/datum/planet/pyraxis/planet = holder.our_planet
+    if(!planet.chillable_turfs)
+        planet.buildWeatherLists()
+
+    var/list/source = snowing ? planet.chillable_turfs : planet.clearable_turfs
+    var/list/destination = snowing ? planet.clearable_turfs : planet.chillable_turfs
+
+    for(var/n in 1 to rand(5, 15))
+        if(prob(fail_chance))
+            continue
+        var/turf/simulated/floor/outdoors/T = pick_n_take(source)
+        if(!istype(T))
+            continue
+        if(!T.is_outdoors())
+            source += T
+            continue
+
+        var/was_snow = istype(T, /turf/simulated/floor/outdoors/snow)
+        if(snowing && !was_snow)
+            T.chill()
+        else if(!snowing && was_snow && LAZYLEN(T.turf_layers))
+            T.demote()
+
+        if(istype(T, /turf/simulated/floor/outdoors/snow) == snowing)
+            destination += T
+
 /datum/weather/pyraxis/proc/snow_effect(fail_chance = 90)
-	if(holder.our_planet.planet_floors.len)
-		var/i = rand(5, 15)
-		while(i-- > 0)
-			if(prob(fail_chance))
-				continue
-			var/turf/T = pick(holder.our_planet.planet_floors)
-			if(T.is_outdoors() && isfloor(T))
-				var/turf/simulated/floor/floor = T
-				floor.chill()
+	changeTurfs(TRUE, fail_chance)
 
 /datum/weather/pyraxis/proc/clear_effect(fail_chance = 90)
-	if(holder.our_planet.planet_floors.len)
-		var/i = rand(5, 15)
-		while(i-- > 0)
-			if(prob(fail_chance))
-				continue
-			var/turf/simulated/floor/outdoors/the_floor = pick(holder.our_planet.planet_floors)
-			the_floor.demote()
+	changeTurfs(FALSE, fail_chance)
+*/

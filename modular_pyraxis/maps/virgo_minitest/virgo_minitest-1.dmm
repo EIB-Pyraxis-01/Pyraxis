@@ -1314,7 +1314,7 @@
 /obj/item/stack/material/phoron,
 /obj/item/stack/material/phoron,
 /obj/structure/table/reinforced,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "cQ" = (
 /obj/machinery/alarm{
@@ -1416,15 +1416,12 @@
 /turf/simulated/floor/tiled,
 /area/medical/medbay)
 "df" = (
-/obj/machinery/light{
-	dir = 1
-	},
 /obj/structure/table/reinforced,
 /obj/item/reagent_containers/glass/beaker/large,
 /obj/item/reagent_containers/glass/beaker/large,
 /obj/item/reagent_containers/glass/beaker/large,
 /obj/item/reagent_containers/dropper,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "dg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -2737,13 +2734,13 @@
 /obj/machinery/alarm{
 	pixel_y = 22
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gh" = (
 /obj/machinery/light{
 	dir = 1
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gi" = (
 /obj/machinery/firealarm{
@@ -2752,7 +2749,7 @@
 	},
 /obj/machinery/chemical_dispenser/full,
 /obj/structure/table/reinforced,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gj" = (
 /obj/machinery/power/apc{
@@ -2765,13 +2762,13 @@
 	},
 /obj/structure/table/reinforced,
 /obj/machinery/reagentgrinder,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gk" = (
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gl" = (
 /obj/structure/cable{
@@ -2779,13 +2776,13 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gm" = (
 /obj/structure/cable{
 	icon_state = "1-8"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gn" = (
 /obj/machinery/requests_console{
@@ -2793,30 +2790,24 @@
 	departmentType = 7;
 	pixel_y = 28
 	},
-/turf/simulated/floor/tiled,
-/area/bridge)
-"go" = (
-/obj/machinery/light{
-	dir = 8
-	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gq" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gr" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gs" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -2825,25 +2816,19 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gt" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gu" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
 	},
-/turf/simulated/floor/tiled,
-/area/bridge)
-"gv" = (
-/obj/machinery/light{
-	dir = 4
-	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gw" = (
 /obj/machinery/light,
@@ -2854,43 +2839,39 @@
 /obj/effect/landmark{
 	name = "JoinLateElevator"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gy" = (
 /obj/effect/landmark{
 	name = "JoinLateGateway"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gz" = (
 /obj/effect/landmark{
 	name = "Observer-Start"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gA" = (
 /obj/structure/grille,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gB" = (
 /obj/effect/landmark{
 	name = "JoinLate"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gC" = (
 /obj/effect/landmark{
 	name = "JoinLateCryo"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "gD" = (
-/turf/simulated/shuttle/wall/voidcraft/blue,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
-"gE" = (
-/obj/machinery/light,
-/turf/simulated/floor/tiled,
-/area/bridge)
 "gF" = (
 /obj/machinery/ntnet_relay,
 /turf/simulated/floor/bluegrid{
@@ -2928,7 +2909,7 @@
 /area/space)
 "gN" = (
 /obj/structure/shuttle/window,
-/turf/simulated/shuttle/plating,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "gO" = (
 /obj/structure/bed/chair{
@@ -2958,7 +2939,7 @@
 	id_tag = "webdemo_docker_hatch";
 	locked = 1
 	},
-/turf/simulated/shuttle/floor,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "gS" = (
 /obj/structure/shuttle/engine/heater,
@@ -3046,7 +3027,7 @@
 /area/shuttle/multidemo)
 "hj" = (
 /obj/structure/table/reinforced,
-/turf/simulated/shuttle/floor,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hk" = (
 /obj/machinery/computer/shuttle_control{
@@ -3054,7 +3035,7 @@
 	name = "ferry-demo shuttle control console";
 	shuttle_tag = "Ferry-Demo"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "hl" = (
 /obj/machinery/computer/shuttle_control/multi{
@@ -3062,7 +3043,7 @@
 	name = "multi-demo shuttle control console";
 	shuttle_tag = "Multi-Demo"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "hm" = (
 /obj/machinery/computer/shuttle_control/multi{
@@ -3098,7 +3079,7 @@
 	layer = 3.1;
 	pixel_y = 28
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "hq" = (
 /obj/effect/shuttle_landmark/transit/webdemo_transit,
@@ -3117,19 +3098,15 @@
 /obj/structure/bed/chair{
 	dir = 1
 	},
-/turf/simulated/shuttle/floor,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "ht" = (
-/obj/machinery/light,
 /obj/machinery/embedded_controller/radio/simple_docking_controller{
 	id_tag = "webdemo_docker";
 	layer = 3.1;
 	pixel_x = -28
 	},
-/turf/simulated/shuttle/floor,
-/area/shuttle/webdemo)
-"hu" = (
-/turf/simulated/shuttle/floor,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hv" = (
 /obj/effect/shuttle_landmark/webdemo_faraway,
@@ -3137,7 +3114,7 @@
 /area/space)
 "hw" = (
 /obj/structure/shuttle,
-/turf/simulated/shuttle/wall/voidcraft/blue,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hx" = (
 /obj/machinery/computer/shuttle_control/web{
@@ -3145,33 +3122,30 @@
 	name = "Web-Demo Console";
 	shuttle_tag = "Web-Demo"
 	},
-/turf/simulated/shuttle/floor,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hy" = (
-/obj/machinery/light{
-	dir = 4
-	},
 /obj/machinery/computer/shuttle_control/web{
 	dir = 8;
 	name = "Web-Demo Remote Control";
 	shuttle_tag = "Web-Demo"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "hz" = (
 /obj/structure/bed/chair{
 	dir = 1
 	},
 /obj/effect/shuttle_landmark/station_inside,
-/turf/simulated/shuttle/floor,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hA" = (
 /obj/structure/shuttle/engine/heater,
-/turf/simulated/shuttle/plating/carry,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hB" = (
 /obj/structure/shuttle/engine/propulsion,
-/turf/simulated/shuttle/plating/carry,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/shuttle/webdemo)
 "hC" = (
 /obj/machinery/shipsensors,
@@ -3537,7 +3511,7 @@
 /area/crew_quarters/kitchen)
 "ix" = (
 /obj/machinery/mecha_part_fabricator_tg,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iy" = (
 /obj/structure/lattice,
@@ -3551,33 +3525,36 @@
 /area/engineering/engine_monitoring)
 "iA" = (
 /obj/machinery/mecha_part_fabricator_tg/prosthetics,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iB" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /obj/machinery/rnd/production/circuit_imprinter,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iC" = (
 /obj/machinery/rnd/production/protolathe,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iD" = (
 /obj/machinery/computer/rdconsole_tg,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iE" = (
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
 /obj/machinery/ore_silo,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iF" = (
 /obj/effect/landmark/anomaly,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
+/area/bridge)
+"iG" = (
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "iJ" = (
 /obj/structure/cable/yellow{
@@ -3669,7 +3646,7 @@
 /area/engineering/workshop)
 "jA" = (
 /obj/machinery/cryopod,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "jC" = (
 /obj/structure/cable/yellow,
@@ -3961,7 +3938,7 @@
 /obj/structure/table/reinforced,
 /obj/item/storage/box/syringes,
 /obj/item/reagent_containers/dropper,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "nk" = (
 /obj/structure/cable/cyan{
@@ -4014,7 +3991,7 @@
 /area/engineering/engine_room)
 "nQ" = (
 /obj/machinery/cryopod/robot,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "nU" = (
 /obj/structure/sign/securearea{
@@ -4173,7 +4150,7 @@
 /obj/machinery/camera/network/civilian{
 	dir = 9
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "pI" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
@@ -4348,7 +4325,7 @@
 /area/engineering/workshop)
 "rn" = (
 /obj/machinery/computer/cryopod,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "rr" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -4486,7 +4463,7 @@
 /obj/effect/landmark{
 	name = "JoinLateCyborg"
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "sC" = (
 /obj/machinery/power/apc{
@@ -5624,7 +5601,7 @@
 /obj/structure/bed/chair/office/light{
 	dir = 1
 	},
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "FA" = (
 /obj/machinery/atmospherics/unary/heat_exchanger{
@@ -5719,7 +5696,7 @@
 /obj/machinery/camera/network/civilian,
 /obj/machinery/chemical_dispenser/biochemistry/full,
 /obj/structure/table/reinforced,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/outdoors/grass/sif/seasonal,
 /area/bridge)
 "GM" = (
 /obj/effect/floor_decal/industrial/warning/corner{
@@ -8654,21 +8631,21 @@ aa
 aa
 aa
 fY
-gf
-go
-gf
-gf
-go
-gf
-gf
-gf
-gf
-go
-gf
-gf
-gf
-go
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -8756,21 +8733,21 @@ aa
 aa
 aa
 fY
-gf
+iG
 rn
 sB
 nQ
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gE
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -8858,21 +8835,21 @@ sA
 Pg
 aa
 fY
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -8961,20 +8938,20 @@ aa
 aa
 fY
 gg
-gf
+iG
 gC
 jA
-gf
+iG
 gx
 gA
 gB
-gf
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -9063,20 +9040,20 @@ aa
 aa
 fY
 cP
-gf
-gf
-gf
-gf
-gf
-go
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -9165,20 +9142,20 @@ aa
 aa
 fY
 df
-gf
+iG
 gq
-gf
-gf
+iG
+iG
 gy
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
 hA
 hB
-gE
+iG
 fY
 aa
 aa
@@ -9269,18 +9246,18 @@ fY
 gi
 Fg
 gr
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
 gD
 gN
 gR
 gN
 hw
-gf
-gf
+iG
+iG
 fY
 aa
 aa
@@ -9369,20 +9346,20 @@ Pg
 aa
 fY
 GC
-gf
+iG
 gr
 iF
-gf
+iG
 gz
-gf
-gf
+iG
+iG
 gN
 hx
 hz
 ht
 gN
-gf
-gf
+iG
+iG
 fY
 aa
 aa
@@ -9473,18 +9450,18 @@ fY
 gj
 ni
 gr
-gf
-gf
+iG
+iG
 gz
-gf
-gf
+iG
+iG
 gN
 hj
 hs
-hu
+gD
 gN
-gf
-gf
+iG
+iG
 fY
 aa
 aa
@@ -9573,20 +9550,20 @@ aa
 aa
 fY
 iE
-gf
+iG
 gr
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
 gD
 gN
 gN
 gN
 gD
-gf
-gf
+iG
+iG
 fY
 aa
 aa
@@ -9675,20 +9652,20 @@ eM
 eM
 fZ
 gk
-gf
+iG
 gr
-gf
-gf
+iG
+iG
 gy
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
 hA
 hB
-gE
+iG
 fY
 aa
 aa
@@ -9779,18 +9756,18 @@ ga
 gl
 gp
 gs
-gf
-gf
-gf
-gv
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -9879,20 +9856,20 @@ eO
 eO
 gb
 gm
-gf
+iG
 gt
-gf
-gf
+iG
+iG
 gx
 gA
 hp
-gf
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -9984,17 +9961,17 @@ gh
 iC
 iB
 ix
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -10083,20 +10060,20 @@ aa
 aa
 fY
 gn
-gf
+iG
 gu
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gf
-gE
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
+iG
 fY
 aa
 aa
@@ -10184,21 +10161,21 @@ aa
 aa
 aa
 fY
-gf
+iG
 iD
-gv
+iG
 iA
-gf
+iG
 pG
-gv
+iG
 hk
 hy
 hl
-gf
-gv
+iG
+iG
 pG
-gf
-gf
+iG
+iG
 fY
 aa
 aa

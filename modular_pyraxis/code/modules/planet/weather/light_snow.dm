@@ -47,4 +47,4 @@
 	. = ..()
 
 /datum/weather/pyraxis/light_snow/handle_weather_events()
-	snow_effect(95)
+	/*snow_effect(95)*/

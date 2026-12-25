@@ -1,4 +1,5 @@
 /datum/rem_event
+	var/name = DEVELOPER_WARNING_NAME
 	var/min_mode = REM_CALM
 	var/max_mode = REM_ANOMALOUS
 	var/extra_value = 0

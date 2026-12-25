@@ -52,4 +52,4 @@
 	. = ..()
 
 /datum/weather/pyraxis/overcast/handle_weather_events()
-	clear_effect(85)
+	/*clear_effect(85)*/
