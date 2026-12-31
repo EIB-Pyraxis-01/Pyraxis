@@ -13,6 +13,9 @@
 /obj/machinery/door/airlock/angled_bay/external/glass,
 /turf/space,
 /area/shuttle/escape)
+"e" = (
+/turf/simulated/floor/outdoors/newdirt/pyraxis,
+/area/pyraxis/town)
 "h" = (
 /obj/structure/bed/chair/shuttle_padded{
 	dir = 4
@@ -88,39 +91,10 @@
 /obj/effect/map_effect/portal/line/side_b{
 	dir = 1
 	},
-/turf/simulated/floor/outdoors/sidewalk,
-/area/pyraxis/town)
-"w" = (
-/obj/effect/map_effect/portal/line/side_b{
-	dir = 1
-	},
-/turf/simulated/floor/outdoors/road,
-/area/pyraxis/town)
-"x" = (
-/obj/effect/floor_decal/road/center{
-	dir = 8;
-	pixel_x = -1
-	},
-/obj/effect/map_effect/portal/line/side_b{
-	dir = 1
-	},
-/turf/simulated/floor/outdoors/road,
+/turf/simulated/floor/outdoors/newdirt/pyraxis,
 /area/pyraxis/town)
 "y" = (
 /turf/simulated/floor/outdoors/snow/pyraxis,
-/area/pyraxis/town)
-"z" = (
-/turf/simulated/floor/outdoors/sidewalk,
-/area/pyraxis/town)
-"A" = (
-/turf/simulated/floor/outdoors/road,
-/area/pyraxis/town)
-"B" = (
-/obj/effect/floor_decal/road/center{
-	dir = 8;
-	pixel_x = -1
-	},
-/turf/simulated/floor/outdoors/road,
 /area/pyraxis/town)
 "C" = (
 /obj/structure/cable/ender{
@@ -128,10 +102,6 @@
 	id = "town"
 	},
 /turf/simulated/floor/outdoors/snow/pyraxis,
-/area/pyraxis/town)
-"D" = (
-/obj/machinery/light/bigfloorlamp,
-/turf/simulated/floor/outdoors/sidewalk,
 /area/pyraxis/town)
 "E" = (
 /obj/structure/cable/heavyduty{
@@ -50527,17 +50497,17 @@ y
 y
 y
 y
-D
+e
 y
 y
 y
+e
+e
+e
 y
 y
-y
-y
-y
-D
-y
+e
+e
 u
 "}
 (196,1,1) = {"
@@ -50785,17 +50755,17 @@ y
 y
 y
 y
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
 v
 "}
 (197,1,1) = {"
@@ -51042,19 +51012,19 @@ y
 y
 y
 y
-y
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-w
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+v
 "}
 (198,1,1) = {"
 a
@@ -51300,19 +51270,19 @@ y
 y
 y
 y
-y
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-x
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+v
 "}
 (199,1,1) = {"
 a
@@ -51559,17 +51529,17 @@ y
 y
 y
 y
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
-z
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
 v
 "}
 (200,1,1) = {"
@@ -51817,18 +51787,18 @@ y
 y
 y
 y
-D
-y
-y
-y
-y
-y
-y
-y
-y
-D
-y
-u
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+v
 "}
 (201,1,1) = {"
 a
@@ -52078,15 +52048,15 @@ y
 y
 y
 y
+e
+e
+e
+e
+e
+e
 y
 y
-y
-y
-y
-y
-y
-y
-u
+v
 "}
 (202,1,1) = {"
 a
