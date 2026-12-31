@@ -218,3 +218,6 @@
 2026-12-30:
   Kashargul:
   - bugfix: missing copy in nightshift subsystem
+2026-12-31:
+  Kashargul:
+  - refactor: moves belly data to datum holders
