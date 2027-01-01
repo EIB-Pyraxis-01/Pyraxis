@@ -1,0 +1,11 @@
+2027-01-01:
+  Guti:
+  - bugfix: Fixed borgs being able to tilt/until vending machines at a distance
+  - bugfix: Fixed ghosts being crushed by vending machines
+  Poojawa:
+  - rscadd: Armory equipment lockers, complete with visible sprites, auto-scoop on
+      round start, and a large array of pre-made sprites with a very easy process
+      to 'register' new ones.
+  - rscadd: Armory lockers come in firearm and armor flavors, with a Security specific
+      override to allow access to regular officers. They are accessible automatically
+      on Red or higher threat levels.
