@@ -303,5 +303,23 @@
 /area/pyraxis/station/outside/expanse
 	name = "EIB Pyraxis 01 - Expanse"
 
+/area/pyraxis/station/outside/expanse/south
+	name = "EIB Pyraxis 01 - Southern Expanse"
+
+/area/pyraxis/station/outside/mountain
+	name = "EIB Pyraxis 01 - Mountain"
+
+/area/pyraxis/station/outside/mountain/south
+	name = "EIB Pyraxis 01 - Southern Mountains"
+
+/area/pyraxis/station/outside/mountain/south/upper
+	name = "EIB Pyraxis 01 - Upper Southern Mountains"
+
+/area/pyraxis/station/outside/mountain/east
+	name = "EIB Pyraxis 01 - Eastern Mountains"
+
+/area/pyraxis/station/outside/mountain/east/upper
+	name = "EIB Pyraxis 01 - Upper Eastern Mountains"
+
 /area/pyraxis/station/inside/caverns
 	name = "Pyraxis Caverns"
