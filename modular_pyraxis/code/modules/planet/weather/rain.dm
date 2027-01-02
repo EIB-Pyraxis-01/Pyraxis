@@ -78,4 +78,4 @@
 			to_chat(L, effect_message)
 
 /datum/weather/pyraxis/rain/handle_weather_events()
-	clear_effect(75)
+	/*clear_effect(75)*/

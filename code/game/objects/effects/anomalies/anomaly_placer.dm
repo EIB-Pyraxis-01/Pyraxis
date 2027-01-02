@@ -52,7 +52,9 @@
 		/area/tcommsat
 	)
 
-	allowed_areas = get_station_areas(safe_area_types)
+	// PY EDIT - Only Pyraxis Areas
+	allowed_areas = GLOB.areas
+	// PY End
 
 	for(var/area/check_area in allowed_areas)
 		if(!(check_area.z in using_map.station_levels) || check_area.flag_check(AREA_FORBID_EVENTS))

@@ -1,3 +1,68 @@
+//////////////////////////////////
+//		Chief Engineer
+//////////////////////////////////
+/datum/job/chief_engineer
+	title = JOB_CHIEF_ENGINEER
+	flag = CHIEF
+	departments_managed = list(DEPARTMENT_ENGINEERING)
+	departments = list(DEPARTMENT_ENGINEERING, DEPARTMENT_COMMAND)
+	sorting_order = 2
+	department_flag = ENGSEC
+	faction = FACTION_STATION
+	total_positions = 1
+	spawn_positions = 1
+	supervisors = "the "+ JOB_SITE_MANAGER
+	selection_color = "#7F6E2C"
+	req_admin_notify = 1
+	economic_modifier = 10
+
+	minimum_character_age = 25
+	min_age_by_species = list(SPECIES_UNATHI = 70, FBP_MECHANICAL = 10, SPECIES_HUMAN_VATBORN = 14)
+	ideal_character_age = 50
+	ideal_age_by_species = list(SPECIES_UNATHI = 140, FBP_MECHANICAL = 20, SPECIES_HUMAN_VATBORN = 20)
+	banned_job_species = list(SPECIES_TESHARI, SPECIES_DIONA, SPECIES_PROMETHEAN, SPECIES_ZADDAT, FBP_DIGITAL)
+
+	disallow_jobhop = TRUE
+	pto_type = PTO_ENGINEERING
+	dept_time_required = 60
+
+	access = list(ACCESS_ENGINE, ACCESS_ENGINE_EQUIP, ACCESS_TECH_STORAGE, ACCESS_MAINT_TUNNELS,
+							ACCESS_TELEPORTER, ACCESS_EXTERNAL_AIRLOCKS, ACCESS_ATMOSPHERICS, ACCESS_EMERGENCY_STORAGE, ACCESS_EVA,
+							ACCESS_HEADS, ACCESS_CONSTRUCTION,
+							ACCESS_CE, ACCESS_RC_ANNOUNCE, ACCESS_KEYCARD_AUTH, ACCESS_TCOMSAT, ACCESS_AI_UPLOAD, ACCESS_GATEWAY)
+
+	minimal_access = list(ACCESS_ENGINE, ACCESS_ENGINE_EQUIP, ACCESS_TECH_STORAGE, ACCESS_MAINT_TUNNELS,
+							ACCESS_TELEPORTER, ACCESS_EXTERNAL_AIRLOCKS, ACCESS_ATMOSPHERICS, ACCESS_EMERGENCY_STORAGE, ACCESS_EVA,
+							ACCESS_HEADS, ACCESS_CONSTRUCTION,
+							ACCESS_CE, ACCESS_RC_ANNOUNCE, ACCESS_KEYCARD_AUTH, ACCESS_TCOMSAT, ACCESS_AI_UPLOAD, ACCESS_GATEWAY)
+	alt_titles = list(JOB_ALT_HEAD_ENGINEER = /datum/alt_title/head_engineer, JOB_ALT_FOREMAN = /datum/alt_title/foreman, JOB_ALT_MAINTENANCE_MANAGER = /datum/alt_title/maintenance_manager)
+	minimal_player_age = 7
+
+	outfit_type = /datum/decl/hierarchy/outfit/job/engineering/chief_engineer
+	job_description = "The " + JOB_CHIEF_ENGINEER + " manages the Engineering Department, ensuring that the Engineers work on what needs to be done, handling distribution \
+						of manpower as much as they handle hands-on operations and repairs. They are also expected to keep the rest of the station informed of \
+						any structural threats to the station that may be hazardous to health or disruptive to work."
+
+/datum/job/chief_engineer/get_request_reasons()
+	return list("Engine setup", "Construction project", "Repairs necessary", "Training crew", "Assembling expedition team")
+
+/* PY edit - Disable engineering wire cheat
+/datum/job/chief_engineer/equip(mob/living/carbon/human/H, alt_title)
+	. = ..()
+	ADD_TRAIT(H, TRAIT_CAN_SEE_WIRES, JOB_TRAIT)
+	if(H.mind)
+		ADD_TRAIT(H.mind, TRAIT_CAN_SEE_WIRES, JOB_TRAIT)
+*/
+
+/datum/alt_title/head_engineer
+	title = JOB_ALT_HEAD_ENGINEER
+
+/datum/alt_title/foreman
+	title = JOB_ALT_FOREMAN
+
+/datum/alt_title/maintenance_manager
+	title = JOB_ALT_MAINTENANCE_MANAGER
+
 /datum/job/mechatronic_engineer
 	title = JOB_MECHATRONIC_ENGINEER
 	flag = MECHENG

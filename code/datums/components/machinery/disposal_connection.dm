@@ -91,6 +91,12 @@
 	packet.active = TRUE
 	packet.set_dir(DOWN)
 	packet.move()
+
+	// PY EDIT - Septic tank tags toilet flushed things
+	if(istype(disposal_owner, /obj/structure/toilet))
+		packet.destinationTag = "Septic"
+	// PY EDIT End
+
 	return TRUE
 
 

@@ -54,4 +54,4 @@
 	. = ..()
 
 /datum/weather/pyraxis/blizzard/handle_weather_events()
-	snow_effect(40)
+	/* snow_effect(40) */
